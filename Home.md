@@ -22,7 +22,10 @@ Welcome to the WebAuditing wiki!
 * Redirection
 * DoS
 * Directory listing
-* 
+* Using vulnerable components
+
+# Defense
+* Insufficient attack protection
 
 
 TODO - read OWASP TOP 10
