@@ -11,7 +11,8 @@ Welcome to the WebAuditing wiki!
 * Path transversal (?)
 * LFI / RFI
 * XPath Injection 
-* CORS violations
+* CORS violations - TODO
+* Access control violations - TODO
 * Insecure storage/transmission of sensitive data
   * passwords must be hashed, preferably salted
   * sensitive data must be encrypted
@@ -20,3 +21,5 @@ Welcome to the WebAuditing wiki!
 * DoS
 * Directory listing
 
+
+TODO - read OWASP TOP 10
