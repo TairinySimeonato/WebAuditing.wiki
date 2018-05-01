@@ -28,7 +28,7 @@ Welcome to the WebAuditing wiki!
 * Insufficient attack protection
 
 # Questions
-* What are they?
+* What are the vulns classes?
 * How to find the vuln?
 * How to exploit?
 * How to mitigate?
