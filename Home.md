@@ -13,6 +13,8 @@ Welcome to the WebAuditing wiki!
 * XPath Injection 
 * CORS violations - TODO
 * Access control violations - TODO
+* Broken Authentication and Session Management - TODO
+* Security misconfiguration - TODO
 * Insecure storage/transmission of sensitive data
   * passwords must be hashed, preferably salted
   * sensitive data must be encrypted
@@ -20,6 +22,7 @@ Welcome to the WebAuditing wiki!
 * Redirection
 * DoS
 * Directory listing
+* 
 
 
 TODO - read OWASP TOP 10
