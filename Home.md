@@ -27,5 +27,10 @@ Welcome to the WebAuditing wiki!
 # Defense
 * Insufficient attack protection
 
+# Questions
+* What are they?
+* How to find the vuln?
+* How to exploit?
+* How to mitigate?
 
 TODO - read OWASP TOP 10
