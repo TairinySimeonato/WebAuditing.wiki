@@ -1,6 +1,9 @@
+# Description
+
 XSS attacks occur when:
 * Data enters a Web app through an untrusted source.
 * The data is sent to a user without being validated.
+
 
 ```
 data:[mediatype][;base64],data
