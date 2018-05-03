@@ -3,6 +3,14 @@
 * Relevant HTTP headers - TODO
   * Origin
   * Access-Control-Allow-Origin
+```
+Access-Control-Allow-Origin,
+Access-Control-Allow-Credentials,
+Access-Control-Expose-Headers,
+Access-Control-Max-Age,
+Access-Control-Allow-Methods,
+Access-Control-Allow-Headers
+```
 * What does a wildcard (*) CORS policy allows an attacker to do? - TODO
 
 
@@ -50,3 +58,4 @@ Victim
 
 # Resources
 * liveoverflow [CSRF + same origin policy](https://www.youtube.com/watch?v=KaEj_qZgiKY)
+https://en.wikipedia.org/wiki/List_of_HTTP_header_fields
