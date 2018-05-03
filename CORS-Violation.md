@@ -14,4 +14,4 @@ CORS is a mechanism that allows resources on a web page to be requested from ano
 For example, if ```www.test.com``` wants to access data in ```www.example.com```, the Origin HTTP header sent to ```www.example.com``` would be : ```Origin: http://www.test.com```
 
 # Resources
-* live overflow [CSRF + same origin policy](https://www.youtube.com/watch?v=KaEj_qZgiKY)
+* liveoverflow [CSRF + same origin policy](https://www.youtube.com/watch?v=KaEj_qZgiKY)
