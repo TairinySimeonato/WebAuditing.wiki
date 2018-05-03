@@ -44,3 +44,7 @@ data:text/html;base64,PHNjcmlwdD5hbGVydCgiSGVsbG8iKTs8L3NjcmlwdD4=
 
 <object data="data:text/html;base64,PHNjcmlwdD5hbGVydCgiSGVsbG8iKTs8L3NjcmlwdD4="></object>
 ```
+
+
+References
+https://www.owasp.org/index.php/Cross-site_Scripting_(XSS)
