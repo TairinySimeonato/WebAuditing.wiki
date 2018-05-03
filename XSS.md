@@ -26,8 +26,8 @@ DOM Based XSS is a form of XSS where the entire tainted data flow from source to
 CONTENT="0;url=data:text/html;base64,PHNjcmlwdD5hbGVydCgndGVzdDMnKTwvc2NyaXB0Pg">
 ```
 
-Characters such as ```˂˃```, ```‹›```, ```≤≥```, ```＜＞```, may get mapped to <> by a server and then not get encoded as &lt; &gt;
-```
+Characters such as ```˂˃```, ```‹›```, ```≤≥```, ```＜＞```, may get mapped to ```<> ``` by a server and then not get encoded as ```&lt; &gt;```
+
 # XSS via error page 
 
 ```http://testsite.test/file_which_not_exist```
@@ -37,6 +37,7 @@ Now we will try to force the error page to include our code:
 
 
 # XSS via data
+```
 data:[mediatype][;base64],data
 
 data:text/html;base64,PHNjcmlwdD5hbGVydCgiSGVsbG8iKTs8L3NjcmlwdD4=
