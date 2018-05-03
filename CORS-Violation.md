@@ -26,6 +26,26 @@ Example:
 # Wildcard CORS policy
 A wildcard same-origin policy is appropriately used when a page or API response is considered completely public content and it is intended to be accessible to everyone. 
 
+CORS
+
+1. Components
+Vulnerable site
+Attacker controlled website
+Victim
+
+
+2. Action
+* Victim visits attacker controlled website
+* The site has malicious HTML code that is triggered when the victim access it
+  * For example, a hidden form transferring money from victim to attacker account
+  * if the attacker is able to successfully send this request, it may be a CSRF
+  * if the attacker is able to see the response, this is a violation of CORS
+  * If the attacker is not able to see the response of that request, this is NOT a CORS violation
+
+
+  * Wildcard CORS vs CSRF - TODO
+
+  
 
 
 # Resources
