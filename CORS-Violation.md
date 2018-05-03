@@ -19,6 +19,8 @@ For example, if ```www.test.com``` wants to access data in ```www.example.com```
   * 2.1) A response with an ```Access-Control-Allow-Origin```  (ACAO) header showing the origin websites allowed.
   * 2.2) If the server does not allow the cross origin request, it can give an error page.
   * 2.3) An ACAO header with a wildcard ```*```, allowing every domain.
+
+Example:
 ``` Access-Control-Allow-Origin: * ```
 
 # Resources
