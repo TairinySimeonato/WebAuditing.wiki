@@ -54,8 +54,34 @@ Victim
   * Wildcard CORS vs CSRF - TODO
 
   
-
+# CSP Directives
+```
+CSP: base-uri
+CSP: block-all-mixed-content
+CSP: child-src
+CSP: connect-src
+CSP: default-src
+CSP: font-src
+CSP: form-action
+CSP: frame-ancestors
+CSP: frame-src
+CSP: img-src
+CSP: manifest-src
+CSP: media-src
+CSP: object-src
+CSP: plugin-types
+CSP: referrer
+CSP: report-uri
+CSP: require-sri-for
+CSP: sandbox
+CSP: script-src
+CSP: style-src
+CSP: upgrade-insecure-requests
+CSP: worker-src
+report-to
+```
 
 # Resources
 * liveoverflow [CSRF + same origin policy](https://www.youtube.com/watch?v=KaEj_qZgiKY)
-https://en.wikipedia.org/wiki/List_of_HTTP_header_fields
+* https://en.wikipedia.org/wiki/List_of_HTTP_header_fields
+* https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS
