@@ -23,5 +23,10 @@ For example, if ```www.test.com``` wants to access data in ```www.example.com```
 Example:
 ``` Access-Control-Allow-Origin: * ```
 
+# Wildcard CORS policy
+A wildcard same-origin policy is appropriately used when a page or API response is considered completely public content and it is intended to be accessible to everyone. 
+
+
+
 # Resources
 * liveoverflow [CSRF + same origin policy](https://www.youtube.com/watch?v=KaEj_qZgiKY)
