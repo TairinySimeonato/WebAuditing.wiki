@@ -55,6 +55,7 @@ Victim
 
   
 # CSP Directives
+* https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy/base-uri
 ```
 CSP: base-uri
 CSP: block-all-mixed-content
