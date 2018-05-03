@@ -8,6 +8,7 @@ XSS attacks occur when:
 * Stored attacks are those where the injected script is permanently stored on the target servers
 * Reflected attacks are those where the injected script is reflected off the web server
 * DOM Based XSS is a form of XSS where the entire tainted data flow from source to sink takes place in the browser
+  * TODO - understand DOM better
 
 
 
