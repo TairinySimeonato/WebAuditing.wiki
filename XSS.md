@@ -47,5 +47,11 @@ data:text/html;base64,PHNjcmlwdD5hbGVydCgiSGVsbG8iKTs8L3NjcmlwdD4=
 ```
 
 
-References
-https://www.owasp.org/index.php/Cross-site_Scripting_(XSS)
+# References
+* https://www.owasp.org/index.php/Cross-site_Scripting_(XSS)
+* https://www.owasp.org/index.php/Types_of_Cross-Site_Scripting#DOM_Based_XSS_.28AKA_Type-0.29
+* https://www.owasp.org/index.php/Testing_for_Reflected_Cross_site_scripting_(OTG-INPVAL-001)
+* https://www.owasp.org/index.php/Testing_for_Stored_Cross_site_scripting_(OTG-INPVAL-002)
+* https://www.owasp.org/index.php/Testing_for_DOM-based_Cross_site_scripting_(OTG-CLIENT-001)
+* https://www.owasp.org/index.php/Reviewing_Code_for_Cross-site_scripting
+* https://www.owasp.org/index.php/Content_Spoofing
