@@ -1,7 +1,9 @@
 
 # Registration Process
 
-* Password needs to be complex --> Special characters, minimum number of characters, uppercase, lowercase and numbers
+* Password needs to be complex
+  * minimum length
+  * special characters, uppercase, lowercase and numbers
 * Web App sends an email and a SMS to authenticate new account --> ensure the account owner also owns the email and phone device (mitigate spam, allow 2 factor possibility)
 * Passwords should never be stored in clear text. They need to be salted and hashed and be stored in another server, not the main one. Database server (passwords should be stored here) and application server should be separated.
 * Web page should be HTTPS, not HTTP 
