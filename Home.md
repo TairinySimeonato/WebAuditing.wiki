@@ -2,7 +2,7 @@ Welcome to the WebAuditing wiki!
 
 # Vulns
 
-* XSS
+* [XSS](https://github.com/TairinySimeonato/WebAuditing/wiki/XSS)
 * CSRF/XSRF
 * File Upload
 * SQL Injection
