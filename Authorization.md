@@ -4,7 +4,9 @@
 * Password needs to be complex
   * minimum length
   * special characters, uppercase, lowercase and numbers
-* Web App sends an email and a SMS to authenticate new account --> ensure the account owner also owns the email and phone device (mitigate spam, allow 2 factor possibility)
+* Web App sends an email and a SMS to authenticate new account
+  * ensure the account owner also owns the email and phone device 
+    * mitigate spam, allow 2 factor possibility
 * Passwords should never be stored in clear text. 
   * salted and hashed
   * stored in database server (application server should be separate)
