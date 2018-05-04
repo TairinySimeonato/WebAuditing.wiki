@@ -4,9 +4,9 @@ Access control is how a web app gives access to functionalities to some users an
 
 # Authentication x Authorization
 
-**Authorization** is the process where requests to access a particular resource should be granted or denied. It should be noted that authorization is not equivalent to authentication - as these terms and their definitions are frequently confused. 
-**Authentication** is providing and validating identity. Authorization includes the execution rules that determines what functionality and data the user (or Principal) may access, ensuring the proper allocation of access rights after authentication is successful.
+**Authorization** is the process where requests to access a particular resource should be granted or denied.  Authorization includes the execution rules that determines what functionality and data the user (or Principal) may access
 
+**Authentication** is providing and validating identity.
 
 
 # Access Control Issues
