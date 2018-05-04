@@ -86,3 +86,9 @@ report-to
 * liveoverflow [CSRF + same origin policy](https://www.youtube.com/watch?v=KaEj_qZgiKY)
 * https://en.wikipedia.org/wiki/List_of_HTTP_header_fields
 * https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS
+* https://en.wikipedia.org/wiki/Cross-origin_resource_sharing
+* https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS
+* https://spring.io/understanding/CORS
+* https://www.codecademy.com/articles/what-is-cors
+* https://supportcenter.checkpoint.com/supportcenter/portal?eventSubmit_doGoviewsolutiondetails=&solutionid=sk119372
+*
