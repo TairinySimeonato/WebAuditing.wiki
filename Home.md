@@ -13,7 +13,7 @@ Welcome to the WebAuditing wiki!
 * XPath Injection 
 * [CORS Violation](https://github.com/TairinySimeonato/WebAuditing/wiki/CORS-Violation)
 * [Access Control](https://github.com/TairinySimeonato/WebAuditing/wiki/Access-Control)
-* Broken Authentication and Session Management - TODO
+* [Authentication and Session Management](https://github.com/TairinySimeonato/WebAuditing/wiki/Authentication-and-Session-Management)
 * Security misconfiguration - TODO
 * Insecure storage/transmission of sensitive data
   * passwords must be hashed, preferably salted
