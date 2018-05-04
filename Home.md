@@ -11,7 +11,7 @@ Welcome to the WebAuditing wiki!
 * Path transversal (?)
 * LFI / RFI
 * XPath Injection 
-* CORS violations - TODO
+* [CORS Violation](https://github.com/TairinySimeonato/WebAuditing/wiki/CORS-Violation)
 * Access control violations - TODO
 * Broken Authentication and Session Management - TODO
 * Security misconfiguration - TODO
