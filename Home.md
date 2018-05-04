@@ -4,7 +4,7 @@ Welcome to the WebAuditing wiki!
 
 * [XSS](https://github.com/TairinySimeonato/WebAuditing/wiki/XSS)
 * CSRF/XSRF
-* File Upload
+* [File Upload](https://github.com/TairinySimeonato/WebAuditing/wiki/File-Upload)
 * SQL Injection
 * Command Injection
 * Deserialization
