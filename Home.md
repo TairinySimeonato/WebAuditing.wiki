@@ -12,7 +12,7 @@ Welcome to the WebAuditing wiki!
 * LFI / RFI
 * XPath Injection 
 * [CORS Violation](https://github.com/TairinySimeonato/WebAuditing/wiki/CORS-Violation)
-* Access control violations - TODO
+* [Access Control](https://github.com/TairinySimeonato/WebAuditing/wiki/Access-Control)
 * Broken Authentication and Session Management - TODO
 * Security misconfiguration - TODO
 * Insecure storage/transmission of sensitive data
