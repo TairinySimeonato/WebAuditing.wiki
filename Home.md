@@ -14,7 +14,7 @@ Welcome to the WebAuditing wiki!
 * [CORS Violation](https://github.com/TairinySimeonato/WebAuditing/wiki/CORS-Violation)
 * [Access Control](https://github.com/TairinySimeonato/WebAuditing/wiki/Access-Control)
 * [Authentication and Session Management](https://github.com/TairinySimeonato/WebAuditing/wiki/Authentication-and-Session-Management)
-* Security misconfiguration - TODO
+* Security misconfiguration - TODO-  specific to the app
 * Insecure storage/transmission of sensitive data
   * passwords must be hashed, preferably salted
   * sensitive data must be encrypted
