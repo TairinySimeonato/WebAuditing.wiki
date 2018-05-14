@@ -30,6 +30,20 @@ Other ways to attack:
 * Scan the uploaded files before opening them
 * Web app should rename the files
 
+
+# Example attacks
+
+.jsp file - jsp code executed as the web user
+huge files - file space denial of service
+file using malicious path or name - overwrite a critical file
+file containing sensitive information - other users  can see it
+file containing "tags" - tags get executed in a web page
+.exe file - victims download trojaned executable
+file with virus  - machines get infected
+.html file containing script - Cross-site Scripting 
+.jpg file containing a Flash object - victim experiences Cross-site Content Hijacking.
+
+
 # Content-Type
 ```
 # images
