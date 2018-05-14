@@ -5,7 +5,6 @@ Attacker can bypass the protection by adding two file extensions.
 There are basically two ways a web application can be attacked by a malicious file upload. 
 
 **1) Type of file uploaded:** 
-A file could overwrite another file that already exists with the exact same name on the server. If this were a critical file, the new file could cause the website to function incorrectly, or not at all. The new file could be used to deface the website by replacing an existing page, or it could be used to edit the list of allowed file types in order to make further attacks simpler.
 
 # How to mitigate?
 
