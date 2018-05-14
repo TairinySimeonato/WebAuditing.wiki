@@ -4,10 +4,27 @@ Attacker can bypass the protection by adding two file extensions.
 
 There are basically two ways a web application can be attacked by a malicious file upload. 
 
-**1) Type of file uploaded:** 
+**1) Type of file:** 
 
-# How to mitigate?
+A file might be able overwrite an existing file with the same name on the server. 
+If this is an important file, the new file can cause the web app's to malfunction. Also,  the new file can be used to replace a page or edit the application's settings so the further attacks can be done more easily.
 
+**2) Content of file: **
+An uploaded file into a web app can have malicious code in the form of an exploit, etc, for example, which could be used to control the server. The file could contain JavaScript scripts or tags that may exploit other vulnerabilities, such as XSS, for example.
+
+Other ways to attack:
+* By uploading a huge file, the server could be exhausted.
+* If a file can be accessed with a URL path, the file can be executed right after being uploaded.
+
+
+# Defense
+
+* File extension whitelist
+* Validation of user input (for example: do not allow 2 file extensions or space or dots in the filename)
+* filename should have a maximum length and the file should have a maximum size
+* The directory for uploaded files should be outside of the root
+* Scan the uploaded files before opening them
+* Web app should rename the files
 
 # Content-Type
 ```
@@ -22,6 +39,8 @@ application/javascript
 text/html
 application/xhtml+xml
 ```
+
+# Resources
 
 * https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/MIME_types/Complete_list_of_MIME_types
 * https://stackoverflow.com/questions/23714383/what-are-all-the-possible-values-for-http-content-type-header
