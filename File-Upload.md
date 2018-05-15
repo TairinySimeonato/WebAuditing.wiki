@@ -33,6 +33,10 @@ Other ways to attack:
 
 # Example attacks
 
+
+* server-side code attack: jsp file, ASP, ASP.NET, PHP, python
+* client-side code attack: html, javascript, ajax
+* miscellaneous: millions of small files, one huge file, overwriting configuration files
 * .jsp file - jsp code executed as the web user
 * huge files - file space denial of service
 * file using malicious path or name - overwrite a critical file
