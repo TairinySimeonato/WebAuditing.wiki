@@ -34,7 +34,7 @@ Other ways to attack:
 # Example attacks
 
 
-* server-side code attack: jsp file, ASP, ASP.NET, PHP, python
+* server-side code attack: jsp file, ASP, ASP.NET, PHP, py, jspx, aspx
 * client-side code attack: html, javascript, ajax
 * miscellaneous: millions of small files, one huge file, overwriting configuration files
 * .jsp file - jsp code executed as the web user
