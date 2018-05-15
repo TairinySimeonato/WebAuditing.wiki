@@ -33,19 +33,24 @@ Other ways to attack:
 
 # Example attacks
 
+FILE EXTENSIONS:
+# server-side code attack: 
 
-* server-side code attack: jsp file, ASP, ASP.NET, PHP, py, jspx, aspx
-* client-side code attack: html, javascript, ajax
-* miscellaneous: millions of small files, one huge file, overwriting configuration files
-* .jsp file - jsp code executed as the web user
+* JSP, JSPX, ASP, ASPX, PHP, py
+
+
+# client-side code attack: 
+
+* HTML, HTM, js
+
+# miscellaneous:
+
 * huge files - file space denial of service
 * file using malicious path or name - overwrite a critical file
 * file containing sensitive information - other users  can see it
 * file containing "tags" - tags get executed in a web page
 * .exe file - victims download trojaned executable
 * file with virus  - machines get infected
-* .html file containing script - Cross-site Scripting 
-* .jpg file containing a Flash object - victim experiences Cross-site Content Hijacking.
 
 
 # Content-Type
