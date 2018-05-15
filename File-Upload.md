@@ -43,7 +43,7 @@ Other ways to attack:
 * HTML, HTM, js
 
 # miscellaneous
-
+* tons of small files - can lead to DoS
 * huge files - file space denial of service
 * file using malicious path or name - overwrite a critical file
 * .exe file - victims download trojaned executable
