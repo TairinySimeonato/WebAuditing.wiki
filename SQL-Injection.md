@@ -1,17 +1,27 @@
 Any web application that has a SQL database can be vulnerable to SQL injection attacks, if the user input isn't validated.
-Via client input, the attacker can injects a SQL statement and access the application's database.
+Via client input, the attacker can injects a SQL statement and access the application's database. 
+This attack is more attach in older applications that use PHP or ASP.
 
 # Impacts
 
-* Read sensitive data (usernames and passwords, for example)
+* Read sensitive data (spoof identities, for example)
 * Modify information (Insert/Update/Delete)
 * Perform administration operations
 * In some cases, execute commands in the OS
 
-Example
+# Examples
+
 ```
 txtUserId = getRequestString("UserId");
 txtSQL = "SELECT * FROM Users WHERE UserId = " + txtUserId;
+```
+
+UserId: 105 OR 1=1
+
+The SQL statement will look like this:
+
+```
+SELECT * FROM Users WHERE UserId = 105 OR 1=1;
 ```
 
 
