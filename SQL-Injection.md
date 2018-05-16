@@ -18,6 +18,7 @@ txtSQL = "SELECT * FROM Users WHERE UserId = " + txtUserId;
 
 UserId: 105 OR 1=1
 
+**OR 1=1 is always TRUE**
 The SQL statement will look like this:
 
 ```
