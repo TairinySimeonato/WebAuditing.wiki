@@ -29,6 +29,7 @@ __________________________________________________________________
 ```
 User Name: " or ""="
 ```
+***OR ""="" is always TRUE***
 
 The code at the server will create a valid SQL statement like this:
 
@@ -36,6 +37,17 @@ The code at the server will create a valid SQL statement like this:
 SELECT * FROM Users WHERE Name ="" or ""=""
 ```
 __________________________________________________________________
+```
+User id: 105; DROP TABLE Suppliers
+```
+
+The SQL statement would look like this:
+
+```
+SELECT * FROM Users WHERE UserId = 105; DROP TABLE Suppliers;
+```
+__________________________________________________________________
+
 
 # Resources
 
@@ -43,3 +55,4 @@ __________________________________________________________________
 * https://www.owasp.org/index.php/SQL_Injection
 * https://www.w3schools.com/sql/sql_injection.asp
 * https://www.acunetix.com/websitesecurity/sql-injection/
+
