@@ -15,7 +15,7 @@ This attack is more attach in older applications that use PHP or ASP.
 txtUserId = getRequestString("UserId");
 txtSQL = "SELECT * FROM Users WHERE UserId = " + txtUserId;
 ```
-
+__________________________________________________________________
 UserId: 105 OR 1=1
 
 **OR 1=1 is always TRUE**
@@ -25,7 +25,17 @@ The SQL statement will look like this:
 ```
 SELECT * FROM Users WHERE UserId = 105 OR 1=1;
 ```
+__________________________________________________________________
+```
+User Name: " or ""="
+```
 
+The code at the server will create a valid SQL statement like this:
+
+```
+SELECT * FROM Users WHERE Name ="" or ""=""
+```
+__________________________________________________________________
 
 # Resources
 
