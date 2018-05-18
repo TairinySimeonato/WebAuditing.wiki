@@ -54,8 +54,11 @@ Username: admin'--
 __________________________________________________________________
 
 Both of them work by getting rid of stuff at the end of the query
+
 ID: 10; DROP TABLE members /* 
+
 ID:  10; DROP TABLE members --
+
 __________________________________________________________________
 
 If Statements are very important for  Blind SQL Injection:
@@ -75,5 +78,7 @@ _________________________________________________________________________
 * https://www.owasp.org/index.php/SQL_Injection
 * https://www.w3schools.com/sql/sql_injection.asp
 * https://www.acunetix.com/websitesecurity/sql-injection/
+
+Cheatsheets:
 * https://www.netsparker.com/blog/web-security/sql-injection-cheat-sheet/
 * http://pentestmonkey.net/cheat-sheet/sql-injection/mysql-sql-injection-cheat-sheet
