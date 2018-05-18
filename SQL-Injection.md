@@ -94,18 +94,18 @@ je
 Here, the attacker will compare the TRUE or FALSE results of different queries.
 
 Example:
-
+```
 www.example.com/test.php?id=4234
-
+```
 If the attacker craft this URL to contain a FALSE statement, it will look like this:
-
+```
 www.example.com/test.php?id=4234 and 1=3
-
+```
 To make sure that there is a SQL injection vulnerability, the attacker now makes a TRUE statement in the URL, such as:
 
-
+```
 www.example.com/test.php?id=4234 and 1=1
-
+```
 
 If the website proceeds normally, it means it is vulnerable to Blind SQL injection.
 
