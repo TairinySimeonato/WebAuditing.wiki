@@ -78,6 +78,8 @@ _________________________________________________________________________
 * https://www.owasp.org/index.php/SQL_Injection
 * https://www.w3schools.com/sql/sql_injection.asp
 * https://www.acunetix.com/websitesecurity/sql-injection/
+* https://www.guru99.com/learn-sql-injection-with-practical-example.html
+* http://sqlfiddle.com
 
 Cheatsheets:
 * https://www.netsparker.com/blog/web-security/sql-injection-cheat-sheet/
