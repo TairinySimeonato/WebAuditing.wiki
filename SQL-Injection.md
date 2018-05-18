@@ -75,21 +75,20 @@ _________________________________________________________________________
 # QUESTIONS
 
 
-* What queries/input do you use to figure out if there might be a SQL injection vuln?
+**What queries/input do you use to figure out if there might be a SQL injection vuln?**
 
 A: We can start injecting ' or ", also inserting an always-true condition such as ```1' or '1' = '1``` can work as well
 
 
-* How do you know their might be a SQL vuln? hint: error messages can help. 
+**How do you know their might be a SQL vuln?**
 
 Error message like ‘Internal Server Error‘ as a search result, or if a blank page loaded, or the page does not react to the input, or if malicious code is executed it shows the app can be susceptible to sQLi.
 
 
-* For "blind sql injection" they don't display error messages. How can you determine if their might be SQL vuln?
+**For "blind sql injection" they don't display error messages. How can you determine if their might be SQL vuln?**
 
 There are two ways an attacker can test for blind SQL injection:  Content-based Blind SQL Injection and Time-based Blind SQL Injection
-je
-1) Content-based Blind SQL Injection: 
+* **Content-based Blind SQL Injection:**
 
 Here, the attacker will compare the TRUE or FALSE results of different queries.
 
@@ -110,7 +109,7 @@ www.example.com/test.php?id=4234 and 1=1
 If the website proceeds normally, it means it is vulnerable to Blind SQL injection.
 
  
-2) Time Based Blind SQL Injection:  use ```sleep``` to pause database for a specific amount of time
+* **Time Based Blind SQL Injection**:  use ```sleep``` to pause database for a specific amount of time
 
 Example:
 
@@ -121,9 +120,9 @@ http://www.shop.local/item.php?id=34 and if(1=1, sleep(10), false)
 This will delay the app for 10 seconds.
 
 
-* What can you do with a SQL injection? hint: what does attacker want to achieve as end-goal?
+*What can you do with a SQL injection? hint: what does attacker want to achieve as end-goal?**
+
 SQL database systems typically have an export mechanism which can write arbitrary files on the server, e. g. SELECT ... INTO OUTFILE in MySQL. If an attacker is able to assemble such a query and isn't stopped by restrictive permissions, they can in fact create PHP scripts. Now they still need to get the server to execute the script. In the easiest case, they have write access to a web directory. If they request the script, the webserver will happily execute it.
-Steps:
 
 * Steps
 
