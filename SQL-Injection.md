@@ -72,6 +72,23 @@ ps: This will divide by zero  if logged user is not "sa" or "dbo".
 _________________________________________________________________________
 
 
+# QUESTIONS
+
+
+* What queries/input do you use to figure out if there might be a SQL injection vuln?
+
+A: We can start injecting ' or ", also inserting an always- true condition such as ```1' or '1' = '1``` can work as well
+
+
+* How do you know their might be a SQL vuln? hint: error messages can help. 
+
+Error message like ‘Internal Server Error‘ as a search result, or if a blank page loaded, or the page does not react to the input, or if malicious code is executed it shows the app can be susceptible to sQLi.
+
+
+* for "blind sql injection" they don't display error messages. How can you determine if their might be SQL vuln?
+* what can you do with a SQL injection? hint: what does attacker want to achieve as end-goal?
+
+and for "what can you do with a SQL injection", I'm looking for answers like "RCE" - and you should document how you can achieve that
 # Resources
 
 * https://www.veracode.com/security/sql-injection
