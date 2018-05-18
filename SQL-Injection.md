@@ -77,7 +77,7 @@ _________________________________________________________________________
 
 * What queries/input do you use to figure out if there might be a SQL injection vuln?
 
-A: We can start injecting ' or ", also inserting an always- true condition such as ```1' or '1' = '1``` can work as well
+A: We can start injecting ' or ", also inserting an always-true condition such as ```1' or '1' = '1``` can work as well
 
 
 * How do you know their might be a SQL vuln? hint: error messages can help. 
@@ -85,7 +85,42 @@ A: We can start injecting ' or ", also inserting an always- true condition such 
 Error message like ‘Internal Server Error‘ as a search result, or if a blank page loaded, or the page does not react to the input, or if malicious code is executed it shows the app can be susceptible to sQLi.
 
 
-* for "blind sql injection" they don't display error messages. How can you determine if their might be SQL vuln?
+* For "blind sql injection" they don't display error messages. How can you determine if their might be SQL vuln?
+
+There are two ways an attacker can test for blind SQL injection:  Content-based Blind SQL Injection and Time-based Blind SQL Injection
+je
+1) Content-based Blind SQL Injection: 
+
+Here, the attacker will compare the TRUE or FALSE results of different queries.
+
+Example:
+
+www.example.com/test.php?id=4234
+
+If the attacker craft this URL to contain a FALSE statement, it will look like this:
+
+www.example.com/test.php?id=4234 and 1=3
+
+To make sure that there is a SQL injection vulnerability, the attacker now makes a TRUE statement in the URL, such as:
+
+
+www.example.com/test.php?id=4234 and 1=1
+
+
+If the website proceeds normally, it means it is vulnerable to Blind SQL injection.
+
+ 
+2) Time Based Blind SQL Injection:  use ```sleep``` to pause database for a specific amount of time
+
+Example:
+
+```
+http://www.shop.local/item.php?id=34 and if(1=1, sleep(10), false)
+```
+
+This will delay the app for 10 seconds.
+
+
 * what can you do with a SQL injection? hint: what does attacker want to achieve as end-goal?
 
 and for "what can you do with a SQL injection", I'm looking for answers like "RCE" - and you should document how you can achieve that
