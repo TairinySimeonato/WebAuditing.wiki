@@ -121,9 +121,17 @@ http://www.shop.local/item.php?id=34 and if(1=1, sleep(10), false)
 This will delay the app for 10 seconds.
 
 
-* what can you do with a SQL injection? hint: what does attacker want to achieve as end-goal?
+* What can you do with a SQL injection? hint: what does attacker want to achieve as end-goal?
+SQL database systems typically have an export mechanism which can write arbitrary files on the server, e. g. SELECT ... INTO OUTFILE in MySQL. If an attacker is able to assemble such a query and isn't stopped by restrictive permissions, they can in fact create PHP scripts. Now they still need to get the server to execute the script. In the easiest case, they have write access to a web directory. If they request the script, the webserver will happily execute it.
+Steps:
 
-and for "what can you do with a SQL injection", I'm looking for answers like "RCE" - and you should document how you can achieve that
+* Steps
+
+1. Identify the vulnerability.
+2. Fingerprint server.
+3. Enumerate data from the database.
+4. Upload a backdoor.
+
 # Resources
 
 * https://www.veracode.com/security/sql-injection
@@ -132,6 +140,8 @@ and for "what can you do with a SQL injection", I'm looking for answers like "RC
 * https://www.acunetix.com/websitesecurity/sql-injection/
 * https://www.guru99.com/learn-sql-injection-with-practical-example.html
 * http://sqlfiddle.com
+* https://security.stackexchange.com/questions/77039/can-sql-injection-lead-to-remote-code-execution
+* http://www.introtobackdoors.com/defcon23hackingsqlionlamp.pdf
 
 Cheatsheets:
 * https://www.netsparker.com/blog/web-security/sql-injection-cheat-sheet/
