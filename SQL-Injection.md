@@ -71,7 +71,7 @@ ps: This will divide by zero  if logged user is not "sa" or "dbo".
 
 _________________________________________________________________________
 
-#DVWA examples
+# DVWA examples
 
 **LFI via SQL injection**
 
