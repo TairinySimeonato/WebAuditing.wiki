@@ -138,7 +138,7 @@ If the website proceeds normally, it means it is vulnerable to Blind SQL injecti
 Example:
 
 ```
-http://www.shop.local/item.php?id=34 and if(1=1, sleep(10), false)
+http://www.example.com/item.php?id=34 and if(1=1, sleep(5), false)
 ```
 
 This will delay the app for 10 seconds.
