@@ -146,7 +146,7 @@ The techniques present here will be:
 * Sending emails
 * Uploading files
  
-**The proc/self/environ file**
+* **The proc/self/environ file**
 
 The file located under /proc/self/environ holds many environment variables, such as REMOTE_PORT, **HTTP_USER_AGENT**, etc. 
 
@@ -166,6 +166,7 @@ http://localhost/DVWA-master/vulnerabilities/lfi/page=/proc/self/environ&cmd=ls
 This will make the server list files.
 
 
+* 
 # Resources
 * https://www.getastra.com/blog/cms/your-guide-to-defending-against-lfi-and-rfi-attacks/
 * https://www.owasp.org/index.php/Testing_for_Local_File_Inclusion
