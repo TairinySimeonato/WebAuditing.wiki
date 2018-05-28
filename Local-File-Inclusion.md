@@ -62,6 +62,9 @@ If trying all above you still cannot access the server, you can try the followin
 php://filter/read=convert.base64-encode/resource=FILETOREAD” 
 ```
 
+This displays the contents of the index.php file encrypted with Base64, but it can be easily decoded with online tools. The attacker can read the content of database names, port numbers, credentials, etc.
+
+
 # Remediation
 
 * Eliminate or avoid passing user input to URL
