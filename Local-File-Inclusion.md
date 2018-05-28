@@ -1,14 +1,28 @@
+# Difference between LFI and RFI
+
+Both of them are injection attacks and very easy to prevent. 
+
+**RFI**
+
+RFI allows an attacker to use a script to include a remotely hosted file, such as a external URL, on the web server. RFI occurs when a URI of a file located on a different server is passed to as a parameter to the PHP function "include", "include_once", "require" or "require_once". PHP incorporates the content into the web pages.
+If the parameter content is PHP code, the application will execute the file.
+
+**LFI**
+
+LFI happens when an attacker uses or output local files. The flaw can easily lead to RCE if the attacker includes a file that contains controlled-data, such as web server access logs.
+
+
 # What is LFI?
 
 LFI is a vulnerability where the attacker can display file contents already locally saved in the server, but can also lead to code execution (server-side and client-side), sensitive information disclosure and denial of service. If the user input is not sanitized or validated, the attacker can inject a file path (such s ../../../).
 
-Example:
+**Example:**
 
 ```
 www.test.com/index.php?file=filename.html
 ```
 
-LFI PoC:
+**LFI PoC:**
 
 ```
 www.test.com/index.php?file=../../../../../../etc/passwd
@@ -34,6 +48,14 @@ www.test.com/index.php?file=../../../../../../etc/passwd%00jpg
 ```
 
 
+# Remediation
+
+* Eliminate or avoid passing user input to URL
+* Whitelist of files with an identifier (index number, for example)
+* Reject any request that contains a non valid identifier
+
+
+# 
 # From LFI to RCE
 
 
