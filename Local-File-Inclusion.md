@@ -55,8 +55,11 @@ www.test.com/index.php?file=../../../../../../etc/passwd%00jpg
 * Reject any request that contains a non valid identifier
 
 
-# 
-# From LFI to RCE
+# File Inclusion on DVWA
+
+**Low Security**
+
+* **RFI**
 
 
 # Resources
