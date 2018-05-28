@@ -141,14 +141,14 @@ it should show the users in the system.
 
 Sometimes, it is possible to get a shell out of LFI, by injecting PHP code inside the server and executing it through LFI.
 The techniques present here will be:
-* proc/self/environ file
+* /proc/self/environ file
 * SSH logs
 * Sending emails
 * Uploading files
  
 
 
- **The proc/self/environ file**
+ **The /proc/self/environ file**
 
 The file located under /proc/self/environ holds many environment variables, such as REMOTE_PORT, **HTTP_USER_AGENT**, etc. 
 
