@@ -168,7 +168,7 @@ http://host/DVWA-master/vulnerabilities/lfi/page=/proc/self/environ&cmd=ls
 This will make the server list files.
 
 
-** Sending Emails**
+**Sending Emails**
 
 The ```/var/mail``` directory is where a mail server keeps the emails. Every user has a file under this directory with username being the filename.
 For example, ```www-data``` user access his/her emails through  ```/var/log/www-data```.
