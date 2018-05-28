@@ -168,7 +168,22 @@ http://host/DVWA-master/vulnerabilities/lfi/page=/proc/self/environ&cmd=ls
 This will make the server list files.
 
 
-* 
+** Sending Emails**
+
+The ```/var/mail``` directory is where a mail server keeps the emails. Every user has a file under this directory with username being the filename.
+For example, ```www-data``` user access his/her emails through  ```/var/log/www-data```.
+
+An attack can send a malicious crafted email to www-data user and then include the log file via the web application. 
+If the message is : ```<?php phpinfo(); >``` and we try access the emails from www-data via LFI, we see the message being executed.
+
+
+Example:
+```
+http://host/dvwa/vulnerabilities/fi/?page=../../../../var/log/www-data
+```
+When we try it, the page page is redirected to php info page, indicating the RCE via LFI worked.
+
+
 # Resources
 * https://www.getastra.com/blog/cms/your-guide-to-defending-against-lfi-and-rfi-attacks/
 * https://www.owasp.org/index.php/Testing_for_Local_File_Inclusion
@@ -176,4 +191,4 @@ This will make the server list files.
 * https://www.owasp.org/index.php/Testing_for_Remote_File_Inclusion
 * https://resources.infosecinstitute.com/local-file-inclusion-code-execution/#gref
 * https://dzone.com/articles/what-is-local-file-inclusion-lfi
-
+* https://hydrasky.com/network-security/local-file-inclusion-sending-emails-to-remote-code-execution/
