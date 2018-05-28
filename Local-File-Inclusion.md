@@ -146,7 +146,9 @@ The techniques present here will be:
 * Sending emails
 * Uploading files
  
-* **The proc/self/environ file**
+
+
+ **The proc/self/environ file**
 
 The file located under /proc/self/environ holds many environment variables, such as REMOTE_PORT, **HTTP_USER_AGENT**, etc. 
 
