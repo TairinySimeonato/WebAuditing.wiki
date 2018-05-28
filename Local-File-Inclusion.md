@@ -5,11 +5,11 @@ Both of them are injection attacks and very easy to prevent.
 **RFI**
 
 RFI allows an attacker to use a script to include a remotely hosted file, such as a external URL, on the web server. RFI occurs when a URI of a file located on a different server is passed to as a parameter to the PHP function "include", "include_once", "require" or "require_once". PHP incorporates the content into the web pages.
-If the parameter content is PHP code, the application will execute the file.
+If the parameter content is PHP code, the application will execute the file. The damages of RFI go from file display to possibly RCE.
 
 **LFI**
 
-LFI happens when an attacker uses or output local files. The flaw can easily lead to RCE if the attacker includes a file that contains controlled-data, such as web server access logs.
+LFI happens when an attacker uses or output local files. The flaw can easily lead to RCE if the attacker includes a file that contains controlled-data, such as web server access logs. The impacts of this flaw range from directory transversal, information disclosure and eventually, RCE.
 
 
 # What is LFI?
@@ -138,6 +138,25 @@ it should show the users in the system.
 
 
 # How to evolve a LFI to a RCE
+
+Sometimes, it is possible to get a shell out of LFI, by injecting PHP code inside the server and executing it through LFI.
+The techniques present here will be:
+* proc/self/environ file
+* SSH logs
+* Sending emails
+* Uploading files
+ 
+**The proc/self/environ file**
+
+The file located under /proc/self/environ holds many environment variables, such as REMOTE_PORT, **HTTP_USER_AGENT**, etc. 
+
+
+One example pf attack is if we change HTTP_USER_AGENT to  
+
+```<?php system($_GET[‘cmd’]);?>```
+
+
+
 
 # Resources
 * https://www.getastra.com/blog/cms/your-guide-to-defending-against-lfi-and-rfi-attacks/
