@@ -110,3 +110,5 @@ Now, after the victim access this page and submits this request, the new value o
 * https://www.owasp.org/images/2/26/CSRF_062209.pdf
 * https://www.owasp.org/index.php/Testing_for_CSRF_(OTG-SESS-005)
 * https://stackoverflow.com/questions/37853473/html-elements-that-could-trigger-an-http-request
+* https://www.owasp.org/index.php/Session_Timeout
+
