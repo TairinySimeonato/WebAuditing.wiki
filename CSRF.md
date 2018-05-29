@@ -7,7 +7,7 @@ CSRF can occur via invisible img tags ```(GET)``` and forms ```(POST) and (GET)`
 
 # CSRF mitigation for users
 
-* Disconnect the account after browsing a site
+* Log out the account after finish browsing the page
 * Use multiple browsers (one for sensitive data sites, one for browse freely)
 
 # CSRF mitigation for developers
