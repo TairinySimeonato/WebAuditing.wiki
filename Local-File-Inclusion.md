@@ -9,12 +9,12 @@ If the parameter content is PHP code, the application will execute the file. The
 
 **LFI**
 
-LFI happens when an attacker uses or output local files. The flaw can easily lead to RCE if the attacker includes a file that contains controlled-data, such as web server access logs. The impacts of this flaw range from directory transversal, information disclosure and eventually, RCE.
+LFI happens when an attacker is able to output local files. The flaw can easily lead to RCE if the attacker includes a file that contains controlled-data, such as web server access logs. The impacts of this flaw range from directory transversal, information disclosure and possibly, RCE.
 
 
 # What is LFI?
 
-LFI is a vulnerability where the attacker can display file contents already locally saved in the server, but can also lead to code execution (server-side and client-side), sensitive information disclosure and denial of service. If the user input is not sanitized or validated, the attacker can inject a file path (such s ../../../).
+LFI is a vulnerability where the attacker can display file contents already locally saved in the server, but can also lead to code execution (server-side and client-side), sensitive information disclosure and denial of service. If the user input is not sanitized or validated, the attacker can inject a file path (such as ../../../).
 
 **Example:**
 
