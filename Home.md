@@ -9,7 +9,7 @@ Welcome to the WebAuditing wiki!
 * Command Injection
 * Deserialization
 * Path transversal (?)
-* LFI / RFI
+* [File Inclusion](https://github.com/TairinySimeonato/WebAuditing/wiki/File-Inclusion)
 * XPath Injection 
 * [CORS Violation](https://github.com/TairinySimeonato/WebAuditing/wiki/CORS-Violation)
 * [Access Control](https://github.com/TairinySimeonato/WebAuditing/wiki/Access-Control)
