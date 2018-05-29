@@ -1,8 +1,8 @@
 # What is a CSRF?
 
-CSRF is when a attacker forces the victim's authenticated browser to send a forged request to a vulnerable aaplication. This way, the vulnerable application "thinks" that the attacker's request is actually a legit request from the victim.
-Since the attacker is not able to see the response of that malicious request, CSRF is not used to steal sensitive data. However, the attacker still can transfer funds, change user email, and if the account is an admin one, CSRF can compromise the whole application. CSRF causes a **state** change in the server. This flaw can also be stored on the website itself. When it happens, the severity increases substantially as the victim is more propense to access the webpage with CRSF and the victim is authenticated automatically in the web application.
-CSRF can occur via invisible img tags ```(GET)``` and forms ```(POST)```.
+CSRF is when a attacker forces the victim's authenticated browser to send a forged request to a vulnerable aplication. This way, the vulnerable application "thinks" that the attacker's request is actually a legit request from the victim.
+Since the attacker is not able to see the response of that malicious request, CSRF is not used to steal sensitive data, unless the application has a wildcard CORS policy. However, the attacker still can transfer funds, change user email, and if the account is an admin one, CSRF can compromise the whole application. CSRF causes a **state** change in the server. This flaw can also be stored on the website itself. When it happens, the severity increases substantially as the victim is more propense to access the webpage with CRSF and the victim is authenticated automatically in the web application.
+CSRF can occur via invisible img tags ```(GET)``` and forms ```(POST) and (GET)```.
 
 
 # CSRF mitigation for users
@@ -14,11 +14,11 @@ CSRF can occur via invisible img tags ```(GET)``` and forms ```(POST)```.
 
 * Application should have more actions accepting ```POST``` requests instead of ```GET```
 * Check and validate the Referer header
-* Disconnect after period of inactivity 
+* Disconnect after period of inactivity - session timeout
 * Confirmation pages, where the user has to interact with the application to execute an action 
 * CAPTCHA
 * Make URLs with session related information. This way is harder for the attacker guess the URL
-* Forms with random and unique tokens
+* Unique and random CSRF tokens
 * URL should be impossible to identify.
 
 
