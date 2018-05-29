@@ -89,7 +89,7 @@ Look at the page source, we can see this piece of code:
 
 ```
 
-Now, all an attacker needs to do is change this form and send it to victim.
+Now, all an attacker needs to do change this form, save it as a HTML file (example: csrf.html)  and send it to victim.
 
 
 ```
@@ -105,6 +105,8 @@ Now, all an attacker needs to do is change this form and send it to victim.
 ```
 
 Now, after the victim access this page and submits this request, the new value of the password will be **hacker123**
+
+
 # Resources
 
 * https: //www.owasp.org/index.php/Cross-Site_Request_Forgery_(CSRF)
