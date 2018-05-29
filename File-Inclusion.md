@@ -239,3 +239,4 @@ http://host/DVWA-master/vulnerabilities/fi/?page=../../hackable/uploads/rce_test
 * https://resources.infosecinstitute.com/local-file-inclusion-code-execution/#gref
 * https://dzone.com/articles/what-is-local-file-inclusion-lfi
 * https://hydrasky.com/network-security/local-file-inclusion-sending-emails-to-remote-code-execution/
+* https://www.owasp.org/index.php/Path_Traversal
