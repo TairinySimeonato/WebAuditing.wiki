@@ -19,8 +19,6 @@ CSRF can occur via invisible img tags ```(GET)``` and forms ```(POST) and (GET)`
 * CAPTCHA
 * Make URLs with session related information. This way is harder for the attacker guess the URL
 * Unique and random CSRF tokens
-* URL should be impossible to identify.
-
 
 
 CSRF relies on:
