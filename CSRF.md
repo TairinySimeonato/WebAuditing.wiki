@@ -17,7 +17,7 @@ CSRF can occur via invisible img tags ```(GET)``` and forms ```(POST) and (GET)`
 * Disconnect after period of inactivity - session timeout
 * Confirmation pages, where the user has to interact with the application to execute an action 
 * CAPTCHA
-* Unique and random CSRF tokens
+* Forms should contain unique and random CSRF tokens
 
 
 CSRF relies on:
