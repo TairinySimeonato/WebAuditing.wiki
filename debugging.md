@@ -4,4 +4,4 @@ use console.log(function name) right after function definition
 
 end sentences with ;
 
-use console to understand code
+use javascript console to understand code
