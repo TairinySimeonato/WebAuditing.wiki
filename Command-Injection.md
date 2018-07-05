@@ -13,7 +13,7 @@
 
 
 * $() makes a command a function and will return the result of that command. It is called command substitution and it invokes a subshell.
-* # makes a comment, and everything after will not matter
+* ```#``` makes a comment, and everything after will not matter
 
 
 
