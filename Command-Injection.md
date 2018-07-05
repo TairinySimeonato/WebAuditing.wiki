@@ -10,3 +10,10 @@
  There was other examples:
 * | → inserts the 1st result of the 1st command into the result of the 2nd command
 * & →  background process
+
+
+* $() makes a command a function and will return the result of that command. It is called command substitution and it invokes a subshell.
+* # makes a comment, and everything after will not matter
+
+
+
