@@ -33,7 +33,7 @@ Other ways to attack:
 
 # Example attacks
 
-# server-side code attack 
+# server-side code attack  - rce
 
 * JSP, JSPX, ASP, ASPX, PHP, py
 
