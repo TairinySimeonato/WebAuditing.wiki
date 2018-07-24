@@ -16,3 +16,4 @@ Insecure Deserialization is about abusing the trust developers have in objects t
 * https://www.acunetix.com/blog/articles/what-is-insecure-deserialization/
 * https://www.owasp.org/index.php/Deserialization_Cheat_Sheet
 * https://www.youtube.com/watch?v=EzOquQNQAUs
+* https://www.nccgroup.trust/uk/about-us/newsroom-and-events/blogs/2018/june/finding-deserialisation-issues-has-never-been-easier-freddy-the-serialisation-killer/
