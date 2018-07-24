@@ -23,7 +23,7 @@ Welcome to the WebAuditing wiki!
 * [Denial of Service](https://github.com/TairinySimeonato/WebAuditing/wiki/Denial-of-Service)
 * Directory listing
 * Using vulnerable components
-* Deserialization
+* [Deserialization](https://github.com/TairinySimeonato/WebAuditing/wiki/Deserialization)
 
 # Defense
 * Insufficient attack protection
