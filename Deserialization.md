@@ -9,7 +9,24 @@ from byte stream back to object, an attacker is able to maliciously input data, 
 
 Insecure Deserialization is about abusing the trust developers have in objects that are often not considered as dangerous.
 
+# Example
 
+Natas26 PHP source code:
+
+***Serialization:***
+ 
+```
+        $drawing[]=$new_object;
+        setcookie("drawing",base64_encode(serialize($drawing)));
+
+```
+***Deserialization:***
+
+```
+  if (array_key_exists("drawing", $_COOKIE)){
+            $drawing=unserialize(base64_decode($_COOKIE["drawing"]));
+
+```
 
 # Resources
 * https://www.youtube.com/watch?v=nkTBwbnfesQ
