@@ -34,3 +34,5 @@ Natas26 PHP source code:
 * https://www.owasp.org/index.php/Deserialization_Cheat_Sheet
 * https://www.youtube.com/watch?v=EzOquQNQAUs
 * https://www.nccgroup.trust/uk/about-us/newsroom-and-events/blogs/2018/june/finding-deserialisation-issues-has-never-been-easier-freddy-the-serialisation-killer/
+* https://securitycafe.ro/2015/01/05/understanding-php-object-injection/
+* https://www.notsosecure.com/remote-code-execution-via-php-unserialize/
