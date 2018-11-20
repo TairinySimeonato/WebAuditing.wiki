@@ -24,6 +24,15 @@ Welcome to the WebAuditing wiki!
 * Using vulnerable components
 * [Deserialization](https://github.com/TairinySimeonato/WebAuditing/wiki/Deserialization)
 
+# Tools
+* Burp
+* Dir buster / dirb
+* nikto
+* sqlmap
+* hydra
+* nmap
+
+
 # Defense
 * Insufficient attack protection
 
