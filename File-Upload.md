@@ -37,6 +37,8 @@ Other ways to attack:
 
 * JSP, JSPX, ASP, ASPX, PHP, py
 
+attacker uploads webshell
+
 
 # client-side code attack 
 
