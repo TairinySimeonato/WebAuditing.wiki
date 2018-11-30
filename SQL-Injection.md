@@ -10,7 +10,17 @@ This attack is more attach in older applications that use PHP or ASP.
 * In some cases, execute commands in the OS
 
 # Examples
+For Windows computers:
+```
+"or 1=1--"
+' or 1=1--'
+```
 
+For Linux machines:
+```
+'or 1 --'
+"or 1 --"
+```
 ```
 txtUserId = getRequestString("UserId");
 txtSQL = "SELECT * FROM Users WHERE UserId = " + txtUserId;
