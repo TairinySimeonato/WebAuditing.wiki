@@ -42,4 +42,10 @@ Welcome to the WebAuditing wiki!
 * How to exploit?
 * How to mitigate?
 
+
+# Virtual Host Enumeration
+* What is the target's hostname?
+* What are the target's domain?
+
+
 TODO - read OWASP TOP 10
