@@ -10,7 +10,14 @@ XSS attacks occur when:
 * DOM Based XSS is a form of XSS where the entire tainted data flow from source to sink takes place in the browser
   * TODO - understand DOM better
 
+# DOM XSS
 
+DOM (Document Object Model) is a Javascript class that defines HTML elements as objects, supporting properties, methods and events. 
+DOM XSS happens when malicious input is inserted in the URL. The difference between Reflected XSS and DOM XSS is that the payload for DOM XSS isn't shown in the source code. DOM XSS payload is embedded client-side, while Reflected XSS is embedded server-side. DOM XSS can only be found at runtime or by checking the webpage's DOM. 
+
+
+common sources
+common sinks
 
 # XSS Payloads without script tags
 
@@ -55,3 +62,5 @@ data:text/html;base64,PHNjcmlwdD5hbGVydCgiSGVsbG8iKTs8L3NjcmlwdD4=
 * https://www.owasp.org/index.php/Testing_for_DOM-based_Cross_site_scripting_(OTG-CLIENT-001)
 * https://www.owasp.org/index.php/Reviewing_Code_for_Cross-site_scripting
 * https://www.owasp.org/index.php/Content_Spoofing
+* https://www.owasp.org/index.php/DOM_Based_XSS
+* https://github.com/wisec/domxsswiki/wiki/sources
