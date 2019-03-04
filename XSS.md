@@ -12,8 +12,10 @@ XSS attacks occur when:
 
 # DOM XSS
 
-DOM (Document Object Model) is a Javascript class that defines HTML elements as objects, supporting properties, methods and events. 
-DOM XSS happens when malicious input is inserted in the URL. The difference between Reflected XSS and DOM XSS is that the payload for DOM XSS isn't shown in the source code. DOM XSS payload is embedded client-side, while Reflected XSS is embedded server-side. DOM XSS can only be found at runtime or by checking the webpage's DOM. 
+* DOM (Document Object Model) is a Javascript class that defines HTML elements as objects, supporting properties, methods and events. 
+* DOM XSS happens when malicious input is inserted in the URL. 
+* The difference between Reflected XSS and DOM XSS is that the payload for DOM XSS isn't shown in the source code. * DOM XSS payload is embedded client-side, while Reflected XSS is embedded server-side. 
+* DOM XSS can only be found at runtime or by checking the webpage's DOM. 
 
 
 common sources
