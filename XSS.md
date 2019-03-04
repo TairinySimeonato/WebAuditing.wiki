@@ -19,8 +19,44 @@ XSS attacks occur when:
 * DOM XSS can only be found at runtime or by checking the webpage's DOM. 
 
 
-common sources
-common sinks
+<b> Sources </b>
+
+* Sources are entry point for user input brought into DOM.
+
+**_Common Sources_**
+
+* document.URL
+* document.referrer
+* document.documentURI
+* document.baseURI
+* location
+* location.href
+* location.search
+* location.hash
+* location.pathname
+* window.location
+
+<b> Sinks </b>
+
+* The place where data depending from sources is used in a potentially malicious way. Location in which input can be executed in the DOM.
+
+**_Common Sinks_**
+
+* eval
+* setTimeout
+* setInterval
+* document.write
+* document.writeIn
+* element.innerHTML
+* HTMLButton.value
+* Function
+* setImmediate
+* execScript
+* crypto.generateCRMFRequest
+* ScriptElement.src
+* ScriptElement.textContent
+* ScriptElement.innerText
+* anyTag.onEventName
 
 # XSS Payloads without script tags
 
