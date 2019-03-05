@@ -1,4 +1,4 @@
-# What is a CSRF?
+# What is a CSRF? 
 
 CSRF is when a attacker forces the victim's authenticated browser to send a forged request to a vulnerable aplication. This way, the vulnerable application "thinks" that the attacker's request is actually a legit request from the victim.
 Since the attacker is not able to see the response of that malicious request, CSRF is not used to steal sensitive data, unless the application has a wildcard CORS policy. However, the attacker still can transfer funds, change user email, and if the account is an admin one, CSRF can compromise the whole application. CSRF causes a **state** change in the server. An attacker can abuse a CSRF to send malicious controlled data to a site, which can be stored on the vulnerable website. When it happens, the severity increases substantially as the victim is more likely to access the webpage with CRSF and the victim is authenticated automatically in the web application.
@@ -111,4 +111,4 @@ Now, after the victim access this page and submits this request, the new value o
 * https://www.owasp.org/index.php/Testing_for_CSRF_(OTG-SESS-005)
 * https://stackoverflow.com/questions/37853473/html-elements-that-could-trigger-an-http-request
 * https://www.owasp.org/index.php/Session_Timeout
-
+* https://github.com/OWASP/CheatSheetSeries/blob/master/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.md
