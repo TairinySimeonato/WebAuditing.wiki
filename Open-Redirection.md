@@ -3,6 +3,12 @@ Open Redirection happens when an attacker redirects a user to an untrusted site 
 
 # The attack
 
+An attacker can modify the untrusted URL input to an attacker controlled website, then the attacker can phish users to his/her webpage and steal user credentials, for example.
+
+Because the server name in the modified link is identical to the original site, phishing attempts may have a more trustworthy appearance. Unvalidated redirect and forward attacks can also be used to maliciously craft a URL that would pass the application’s access control check and then forward the attacker to privileged functions that they would normally not be able to access.
+
+# Example
+```www.ebay.com```
 # Prevention
 
 * Avoid the use of redirects and forwards.
