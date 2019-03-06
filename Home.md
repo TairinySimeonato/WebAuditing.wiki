@@ -18,7 +18,7 @@ Welcome to the WebAuditing wiki!
   * passwords must be hashed, preferably salted
   * sensitive data must be encrypted
   * sensitive data should not be transferred over GET
-* Redirection
+* [Open Redirection](https://github.com/TairinySimeonato/WebAuditing/wiki/Open-Redirection)
 * [Denial of Service](https://github.com/TairinySimeonato/WebAuditing/wiki/Denial-of-Service)
 * Directory listing
 * Using vulnerable components
