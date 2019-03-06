@@ -1,16 +1,35 @@
+# What is it?
 Open Redirection happens when an attacker redirects a user to an untrusted site when the user visits a link located on a trusted page. 
 
-
+# The attack
 
 # Prevention
 
 * Avoid the use of redirects and forwards.
 * Do not allow the url as user input for the destination or have a method to validate URL.
-* Make sure that the supplied value is valid, appropriate for the application, and is authorized for the user.
-* It is recommended that any such destination input be mapped to a value, rather than the actual URL or portion of the URL, and that server side code translate this value to the target URL.
-* Sanitize input by creating a list of trusted URL's (lists of hosts or a regex).
-* Force all redirects to first go through a page notifying users that they are going off of your site, and have them click a link to confirm.
+* Make sure that the user supplied input is valid, appropriate for the application, and is authorized for the user.
+* Make any destination input be mapped to a value, rather than inserting in the URL and that server side code translate this value to the target URL.
+* Sanitize input by creating a list of trusted URL's (whitelist).
+* Force all redirects to first go through a page telling users that they are being redirect to another page, and make them click a link to confirm the action.
+* Ensure that the URL is being explicitly declared in the code and cannot be modified by an attacker.
 
+**Java**
+```
+response.sendRedirect("http://www.mysite.com");
+```
+
+**PHP**
+```
+<?php
+/* Redirect browser */
+header("Location: http://www.mysite.com");
+?>
+```
+
+**ASP.NET**
+```
+Response.Redirect("~/folder/Login.aspx")
+```
 
 
 
