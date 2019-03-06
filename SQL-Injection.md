@@ -121,7 +121,7 @@ A: We can start injecting ' or ", also inserting an always-true condition such a
 Error message like ‘Internal Server Error‘ as a search result, or if a blank page loaded, or the page does not react to the input, or if malicious code is executed it shows the app can be susceptible to sQLi.
 
 
-**For "blind sql injection" they don't display error messages. How can you determine if their might be SQL vuln?**
+**For "blind sql injection" they don't display error messages. How can you determine if there might be SQLi vuln?**
 
 There are two ways an attacker can test for blind SQL injection:  Content-based Blind SQL Injection and Time-based Blind SQL Injection
 * **Content-based Blind SQL Injection:**
@@ -156,8 +156,16 @@ http://www.example.com/item.php?id=34 and if(1=1, sleep(5), false)
 This will delay the app for 10 seconds.
 
 
-*What can you do with a SQL injection? hint: what does attacker want to achieve as end-goal?**
+*What can you do with a SQL injection? hint: what does attacker want to achieve as end-goal?**'
 
+**What are the best way to prevent agains SQLi?**
+* Use of Prepared Statements (with Parameterized Queries)
+* Use of Stored Procedures
+* White List Input Validation
+* Escaping All User Supplied Input
+Secondary defenses:
+* Enforcing Least Privilege
+* Performing White List Input Validation as a Secondary Defense
 
 ```
 # uploading webshell
