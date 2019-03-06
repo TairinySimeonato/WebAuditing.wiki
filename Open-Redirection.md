@@ -8,7 +8,9 @@ An attacker can modify the untrusted URL input to an attacker controlled website
 Because the server name in the modified link is identical to the original site, phishing attempts may have a more trustworthy appearance. Unvalidated redirect and forward attacks can also be used to maliciously craft a URL that would pass the application’s access control check and then forward the attacker to privileged functions that they would normally not be able to access.
 
 # Example
-```www.ebay.com``` accepts attacker to insert the malicious url ```www.fakeebay.com``` and redirects user to ```www.fakeebay.com```. So when user sees the link, it looks like ```www.ebay.com/redirect=www.fakeebay.com```. User thinks the ebay page is being accessed, since fakeebay website looks identical to ebay.com, when in fact user is performing action on attacker website ```www.fakeebay.com```.
+* ```www.ebay.com``` accepts attacker to insert the malicious url ```www.fakeebay.com``` and redirects user to ```www.fakeebay.com```. 
+* When user sees the link, it looks like ```www.ebay.com/redirect=www.fakeebay.com```. 
+* User thinks the ebay page is being accessed, since fakeebay website looks identical to ebay.com, when in fact user is performing action on attacker website ```www.fakeebay.com```.
 
 
 # Prevention
