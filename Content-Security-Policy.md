@@ -8,7 +8,13 @@
    * Non-restrictive policies
 
 # Threats
-* XSS Attacks
+**Mitigating XSS Attacks**
+
+* CSP has as primary objective to mitigate and report XSS attacks. 
+* XSS attacks exploit the browser's trust of the content received from the server. 
+* CSP specifies the domains that the browser should consider to be valid sources of executable scripts.
+* A CSP compatible browser will then only execute scripts loaded in source files received from those whitelisted domains.
+* Sites can opt to completely disallow script execution.
 
 # Tools
 w3af audit tools contain plugin to automatically audit web application to check if they correctly implement CSP policies. 
