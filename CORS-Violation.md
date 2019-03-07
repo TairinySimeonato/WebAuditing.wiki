@@ -1,3 +1,5 @@
+# What is CORS?
+
 * CORS allows a website to access resources in other websites. 
 * CORS uses HTTP headers to tell browser to let a page have permission to access selected content from another domain.
 * CORS is a mechanism that allows restricted resources on a website to be requested from another domain. 
