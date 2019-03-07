@@ -3,9 +3,9 @@
 * CORS is a mechanism that allows restricted resources on a website to be requested from another domain. 
 * CORS define a way which browser and server can interact to determine wether or not it is safe to allow the cross origin request.
 
-#How does CORS work?
+# How does CORS work?
 
-#Relevant HTTP headers
+# Relevant HTTP headers
   * Origin
   * Access-Control-Allow-Origin
 ```
