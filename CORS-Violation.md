@@ -3,8 +3,6 @@
 * CORS is a mechanism that allows restricted resources on a website to be requested from another domain. 
 * CORS define a way which browser and server can interact to determine wether or not it is safe to allow the cross origin request.
 
-# How does CORS work?
-
 # Relevant HTTP headers
 
 **Request**
@@ -20,11 +18,7 @@
 * Access-Control-Allow-Methods
 * Access-Control-Allow-Header
 
-* What does a wildcard (*) CORS policy allows an attacker to do? - TODO
-
-
-# What is CORS?
-CORS is a mechanism that allows resources on a web page to be requested from another domain.
+# What does a wildcard (*) CORS policy allows an attacker to do? - TODO
 
 # How CORS works?
 
