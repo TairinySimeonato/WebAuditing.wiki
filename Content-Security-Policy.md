@@ -4,8 +4,14 @@
 * If CSP is enabled, it means some Javascript code is limited (there are others too):
 * ```<script>```, DOM event handlers as HTML attributes (e.g. ```onclick```)and ```javascript:``` links are blocked.
 * The risk with CSP can have 2 main sources:
-   * Policies misconfiguration,
-   * Non-restrictive policies.
+   * Policies misconfiguration
+   * Non-restrictive policies
+
+# Threats
+* XSS Attacks
+
+# Tools
+w3af audit tools contain plugin to automatically audit web application to check if they correctly implement CSP policies. 
 
 # Sources
 * https://en.wikipedia.org/wiki/Content_Security_Policy
