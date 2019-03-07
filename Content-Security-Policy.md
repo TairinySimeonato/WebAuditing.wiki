@@ -1,4 +1,8 @@
-
+* CSP is an extra security layer aiming to mitigate data injection, clickjacking and cross-site scripting attacks resulting from execution of malicious input in the trusted web page. 
+* It instructs the client browser from which location and/or which type of resources are allowed to be loaded, whitelisting sources of script, style, and other resources. 
+* To enable CSP, the web server has to be configured to return the Content-Security-Policy HTTP response header.
+* If CSP is enabled, it means some Javascript code is limited (there are others too):
+* ```<script>```, DOM event handlers as HTML attributes (e.g. ```onclick```)and ```javascript:``` links are blocked.
 
 # Sources
 * https://en.wikipedia.org/wiki/Content_Security_Policy
