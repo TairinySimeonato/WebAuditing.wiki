@@ -17,6 +17,13 @@
 * A CSP compatible browser will only execute scripts loaded in source files received from those whitelisted domains. 
 * Sites can opt to completely disallow script execution.
 
+**Mitigating packet sniffing attacks**
+
+* The server can specify which protocols are allowed to be used
+* The server can specify that all content must be loaded using HTTPS. A complete data transmission security strategy includes not only enforcing HTTPS for data transfer, but also marking all cookies with the secure flag and providing automatic redirects from HTTP pages to their HTTPS counterparts. 
+* Sites may also use the Strict-Transport-Security HTTP header to ensure that browsers connect to them only over an encrypted channel.
+
+
 # Tools
 w3af audit tools contain plugin to automatically audit web application to check if they correctly implement CSP policies. 
 
