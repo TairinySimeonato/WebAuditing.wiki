@@ -10,7 +10,6 @@ Welcome to the WebAuditing wiki!
 * Path transversal (?)
 * [LFI/RFI](https://github.com/TairinySimeonato/WebAuditing/wiki/File-Inclusion)
 * XPath Injection 
-* [Access Control](https://github.com/TairinySimeonato/WebAuditing/wiki/Access-Control)
 * [Authentication and Session Management](https://github.com/TairinySimeonato/WebAuditing/wiki/Authentication-and-Session-Management)
 * Security misconfiguration - TODO-  specific to the app
 * Insecure storage/transmission of sensitive data
@@ -26,7 +25,8 @@ Welcome to the WebAuditing wiki!
 # Security Policies
 * [CORS Violation](https://github.com/TairinySimeonato/WebAuditing/wiki/CORS-Violation)
 * [Content Security Policy](https://github.com/TairinySimeonato/WebAuditing/wiki/Content-Security-Policy)
-* 
+* [Access Control](https://github.com/TairinySimeonato/WebAuditing/wiki/Access-Control)
+
 
 # Tools
 * Burp
