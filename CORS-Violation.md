@@ -20,7 +20,10 @@
 * Access-Control-Allow-Methods
 * Access-Control-Allow-Header
 
-# What does a wildcard (*) CORS policy allows an attacker to do? - TODO
+# What does a wildcard (*) CORS policy allows an attacker to do?
+* If you validate the website has a wildcard for CORS, you can change the value of Origin in the request to an attacker controlled website. 
+* If backend server code has something like ```*example.com```, it should enable cross origin between all the subdomains of example.com. However, if the attacker possesses an website called ```attackerexample.com```, this would accepted as well.
+* Using XSS  
 
 # How CORS works?
 
