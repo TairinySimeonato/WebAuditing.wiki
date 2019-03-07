@@ -3,6 +3,9 @@
 * To enable CSP, the web server has to be configured to return the Content-Security-Policy HTTP response header.
 * If CSP is enabled, it means some Javascript code is limited (there are others too):
 * ```<script>```, DOM event handlers as HTML attributes (e.g. ```onclick```)and ```javascript:``` links are blocked.
+* The risk with CSP can have 2 main sources:
+   * Policies misconfiguration,
+   * Non-restrictive policies.
 
 # Sources
 * https://en.wikipedia.org/wiki/Content_Security_Policy
