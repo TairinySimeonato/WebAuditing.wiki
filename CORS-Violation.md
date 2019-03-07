@@ -1,6 +1,11 @@
-# Cross Origin Resource Sharing
-* Same Origin Policy - TODO
-* Relevant HTTP headers - TODO
+* CORS allows a website to access resources in other websites. 
+* CORS uses HTTP headers to tell browser to let a page have permission to access selected content from another domain.
+* CORS is a mechanism that allows restricted resources on a website to be requested from another domain. 
+* CORS define a way which browser and server can interact to determine wether or not it is safe to allow the cross origin request.
+
+#How does CORS work?
+
+#Relevant HTTP headers
   * Origin
   * Access-Control-Allow-Origin
 ```
@@ -53,35 +58,6 @@ Victim
 
   * Wildcard CORS vs CSRF - TODO
 
-  
-# CSP Directives
-* https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy/base-uri
-```
-CSP: base-uri
-CSP: block-all-mixed-content
-CSP: child-src
-CSP: connect-src
-CSP: default-src
-CSP: font-src
-CSP: form-action
-CSP: frame-ancestors
-CSP: frame-src
-CSP: img-src
-CSP: manifest-src
-CSP: media-src
-CSP: object-src
-CSP: plugin-types
-CSP: referrer
-CSP: report-uri
-CSP: require-sri-for
-CSP: sandbox
-CSP: script-src
-CSP: style-src
-CSP: upgrade-insecure-requests
-CSP: worker-src
-report-to
-```
-
 # Resources
 * liveoverflow [CSRF + same origin policy](https://www.youtube.com/watch?v=KaEj_qZgiKY)
 * https://en.wikipedia.org/wiki/List_of_HTTP_header_fields
@@ -91,4 +67,4 @@ report-to
 * https://spring.io/understanding/CORS
 * https://www.codecademy.com/articles/what-is-cors
 * https://supportcenter.checkpoint.com/supportcenter/portal?eventSubmit_doGoviewsolutiondetails=&solutionid=sk119372
-*
+* https://en.wikipedia.org/wiki/Cross-origin_resource_sharing
