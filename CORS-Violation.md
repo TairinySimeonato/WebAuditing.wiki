@@ -6,16 +6,20 @@
 # How does CORS work?
 
 # Relevant HTTP headers
-  * Origin
-  * Access-Control-Allow-Origin
-```
-Access-Control-Allow-Origin,
-Access-Control-Allow-Credentials,
-Access-Control-Expose-Headers,
-Access-Control-Max-Age,
-Access-Control-Allow-Methods,
-Access-Control-Allow-Headers
-```
+
+**Request**
+* Origin
+* Access-Control-Request-Method
+* Access-Control-Request-Headers
+
+**Response**
+* Access-Control-Allow-Origin
+* Access-Control-Allow-Credentials
+* Access-Control-Expose-Headers
+* Access-Control-Max-Ag
+* Access-Control-Allow-Methods
+* Access-Control-Allow-Header
+
 * What does a wildcard (*) CORS policy allows an attacker to do? - TODO
 
 
