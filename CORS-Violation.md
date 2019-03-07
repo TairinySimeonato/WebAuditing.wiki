@@ -68,3 +68,4 @@ Victim
 * https://www.codecademy.com/articles/what-is-cors
 * https://supportcenter.checkpoint.com/supportcenter/portal?eventSubmit_doGoviewsolutiondetails=&solutionid=sk119372
 * https://en.wikipedia.org/wiki/Cross-origin_resource_sharing
+* https://www.we45.com/blog/3-ways-to-exploit-misconfigured-cross-origin-resource-sharing-cors
