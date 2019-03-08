@@ -6,12 +6,10 @@ Two URLs have the same origin if the scheme/host/port tuple are the same for bot
 
 Example:
 
-``` http://www.example.com/dir/index.html```
+```http://www.example.com```
 
 ```http://www.example.com/dir2/other.html``` --> Same origin (Only the path differs)
-
 ```https://www.example.com/``` --> Failure (Different protocol)
-
 ```http://www.example.com:81/dir/page.html``` --> Failure (Different port)
 ```http://test.example.com``` --> Failure (Different host)
 
