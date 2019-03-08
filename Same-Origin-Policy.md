@@ -1,4 +1,4 @@
-**Same-origin policy** is a security mechanism that restricts how a script loaded from one origin can interact with a script from another origin. It can reduce attack vectors by isolating potentially malicious documents.
+**Same-origin policy** is a security mechanism that restricts how a resource loaded from one origin can interact with a resource from another origin. It can reduce attack vectors by isolating potentially malicious documents.
 
 
 # What is Origin?
