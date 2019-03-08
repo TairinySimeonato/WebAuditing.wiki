@@ -10,7 +10,7 @@ Example:
 
 ```http://www.example.com/dir2/other.html``` --> Same origin (Only the path differs)
 ```https://www.example.com/``` --> Failure (Different protocol)
-```http://www.example.com:81/dir/page.html``` --> Failure (Different port)
+```http://www.example.com:81``` --> Failure (Different port)
 ```http://test.example.com``` --> Failure (Different host)
 
 
