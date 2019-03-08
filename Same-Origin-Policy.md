@@ -15,6 +15,9 @@ Example:
 * ```http://test.example.com``` --> Failure (Different host)
 
 
+# Security Applications
+The same-origin policy aims to protect web applications that use authenticated sessions.
+Let's say a victim is using a bank website and does not log out. The user visits another page containing malicious JavaScript that requests data from the bank site. The user is still logged in the bank, so the attacker code could do anything in the bank site. This is possible because the browser can send and receive session cookies to the bank based on the domain of the bank site.
 
 # Sources
 * https://en.wikipedia.org/wiki/Same-origin_policy
