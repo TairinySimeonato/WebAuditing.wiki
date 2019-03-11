@@ -31,7 +31,7 @@ This is the default policy of the web and **prevents the user's data from being 
 
 CORS allows the Same Origin Policy to be relaxed for a domain. For example, ```test.org``` could set a policy to say it will allow the origin ```https://test.com``` to read responses made by AJAX. This is possible if both ```example.com``` and ```example.org``` are ran by the same company and data sharing between the origins is to be allowed in the user's browser. It only affects the client-side of things, not the server-side.
 
-CSPs on the other hand set a policy of what content can run on the current site. For example, if JavaScript can be executed inline, or which domains .js files can be loaded from. This can be beneficial to act as another line of defence against XSS attacks, where the attacker will try and inject script into the HTML page. Normally output would be encoded, however say the developer had forgotten only on one output field. Because the policy is preventing in-line script from executing, the attack is thwarted.
+CSPs on the other hand set a policy of what content can run on the current site. For example, if JavaScript can be executed inline, CSP can defend against XSS attacks, where the attacker will try and inject script into the HTML page. CSP prevents in-line script from executing, the XSS attack is blocked.
 
 
 # Tools
