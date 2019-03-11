@@ -6,7 +6,7 @@ Welcome to the WebAuditing wiki!
 * [CSRF/XSRF](https://github.com/TairinySimeonato/WebAuditing/wiki/CSRF)
 * [File Upload](https://github.com/TairinySimeonato/WebAuditing/wiki/File-Upload)
 * [SQL Injection](https://github.com/TairinySimeonato/WebAuditing/wiki/SQL-Injection)
-* Command Injection
+* [Command Injection](https://github.com/TairinySimeonato/WebAuditing/wiki/Command-Injection)
 * Path transversal (?)
 * [LFI/RFI](https://github.com/TairinySimeonato/WebAuditing/wiki/File-Inclusion)
 * XPath Injection 
