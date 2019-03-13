@@ -10,6 +10,7 @@ Welcome to the WebAuditing wiki!
 * [SSRF](https://github.com/TairinySimeonato/WebAuditing/wiki/SSRF)
 * Path transversal (?)
 * [LFI/RFI](https://github.com/TairinySimeonato/WebAuditing/wiki/File-Inclusion)
+* XXE
 * XPath Injection 
 * [Authentication and Session Management](https://github.com/TairinySimeonato/WebAuditing/wiki/Authentication-and-Session-Management)
 * Security misconfiguration - TODO-  specific to the app
