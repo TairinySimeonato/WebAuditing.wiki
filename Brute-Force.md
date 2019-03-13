@@ -1,5 +1,8 @@
 # Brute Force and Enumeration
-* goal is to gain access to a site or server that is protected by a password by trying characters combinations until the correct password is found
+* The end goal is to gain access to a site or server that is protected by a password by trying characters combinations until the correct password is found
+* These attacks are usually sent via GET and POST requests to the server
+* When a webpage has no password policy, an attacker can use lists of common username and passwords to brute forc until successful authentication
+* 
 
 # Prevention
 **Password Length and Complexity**
@@ -40,9 +43,15 @@ For users, there are some more ways to prevent brute force:
 
 # Typical threats related with Brute-force attacks
 
-* Attacker script can beat a password-based authentication system at least.
+* Attacker script can beat a password-based authentication system
+  * Disclosure of private/personal information
+  * Administration panels - admins can modify, delete, add web application content, manage user provisioning, assign different privileges to the users, etc
+  * Availability of further attack vectors - web page can contain hidden pages with functionalities not public to users and contain vulnerabilities 
 * Risk of flood on your site with unnecessary traffic.
 
+# Defensive Tools
+* Brute force tools - WFuzz, OWASP DirBuster and 
+* Vulnerability scanners - Nessus, Nikto, Acunetix,etc 
 
 # Sources
 * https://www.cloudways.com/blog/what-is-brute-force-attack/
