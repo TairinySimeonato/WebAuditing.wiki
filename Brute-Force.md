@@ -2,7 +2,6 @@
 * The end goal is to gain access to a site or server that is protected by a password by trying characters combinations until the correct password is found
 * These attacks are usually sent via GET and POST requests to the server
 * When a webpage has no password policy, an attacker can use lists of common username and passwords to brute forc until successful authentication
-* 
 
 # Prevention
 **Password Length and Complexity**
@@ -48,6 +47,17 @@ For users, there are some more ways to prevent brute force:
   * Administration panels - admins can modify, delete, add web application content, manage user provisioning, assign different privileges to the users, etc
   * Availability of further attack vectors - web page can contain hidden pages with functionalities not public to users and contain vulnerabilities 
 * Risk of flood on your site with unnecessary traffic.
+
+# Testing
+
+First of all, it is important to find out the type of authentication method used by the application.
+
+The two most commonly seen methods are:
+
+* 1. HTTP Authentication;
+  * 1.1 Basic Access Authentication
+  * 1.2 Digest Access Authentication
+* 2. HTML Form-based Authentication;
 
 # Defensive Tools
 * Brute force tools - WFuzz, OWASP DirBuster and 
