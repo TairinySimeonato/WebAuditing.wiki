@@ -49,3 +49,4 @@ For users, there are some more ways to prevent brute force:
 * https://www.owasp.org/index.php/Brute_force_attack
 * https://www.joomshaper.com/blog/simple-powerful-brute-force-protection
 * https://authanvil.com/blog/2fa-double-your-defense-against-hackers
+# https://www.owasp.org/index.php/Testing_for_Brute_Force_(OWASP-AT-004)
