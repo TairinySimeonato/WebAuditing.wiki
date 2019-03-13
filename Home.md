@@ -8,6 +8,7 @@ Welcome to the WebAuditing wiki!
 * [SQL Injection](https://github.com/TairinySimeonato/WebAuditing/wiki/SQL-Injection)
 * [Command Injection](https://github.com/TairinySimeonato/WebAuditing/wiki/Command-Injection)
 * [SSRF](https://github.com/TairinySimeonato/WebAuditing/wiki/SSRF)
+* [Brute Force](https://github.com/TairinySimeonato/WebAuditing/wiki/Brute-Force)
 * Path transversal (?)
 * [LFI/RFI](https://github.com/TairinySimeonato/WebAuditing/wiki/File-Inclusion)
 * XXE
