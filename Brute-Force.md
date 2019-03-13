@@ -59,10 +59,10 @@ The two most commonly seen methods are:
   * Digest Access Authentication
 * HTML Form-based Authentication;
 
-** HTTP Authentication**
+**HTTP Authentication**
 There are two ways of HTTP Access Authentication: Basic and Digest.
 
-* **__Basic Access Authentication__**
+* **_Basic Access Authentication_**
 
 This assumes clients will use a username/password to be authenticated in the webpage.  When a client access the site, the server responds with a 401 response and a “WWW-Authenticate” header, containing a value of “Basic” and the name of the protected page.
 The client then responds to the server with an “Authorization” header, with the value “Basic” and the base64-encoded concatenation of the login name, a colon, and the password. The authentication reply can be easily decoded if there is an attacker sniffing the connection.
