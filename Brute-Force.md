@@ -54,10 +54,37 @@ First of all, it is important to find out the type of authentication method used
 
 The two most commonly seen methods are:
 
-* 1. HTTP Authentication;
-  * 1.1 Basic Access Authentication
-  * 1.2 Digest Access Authentication
-* 2. HTML Form-based Authentication;
+* HTTP Authentication;
+  * Basic Access Authentication
+  * Digest Access Authentication
+* HTML Form-based Authentication;
+
+** HTTP Authentication**
+There are two ways of HTTP Access Authentication: Basic and Digest.
+
+* **__Basic Access Authentication__**
+
+This assumes clients will use a username/password to be authenticated in the webpage.  When a client access the site, the server responds with a 401 response and a “WWW-Authenticate” header, containing a value of “Basic” and the name of the protected page.
+The client then responds to the server with an “Authorization” header, with the value “Basic” and the base64-encoded concatenation of the login name, a colon, and the password. The authentication reply can be easily decoded if there is an attacker sniffing the connection.
+
+Steps:
+1. Client sends a request to a server
+2. Server states that the page should only be allowed to authenticated users
+3. Server sends response with HTTP 401 Authorization Required
+4. Browser shows username/password input fields to the client
+5. Client resubmits HTTP Request with credentials included
+6. Server compares the information provided by users with its database
+7. If credentials are right, client is able to access page content
+8. If credentials fail, servers resends the HTTP 401 Authorization Required response
+
+The attacker can either get the credentials by sniffing the connection and then simply decoding the value of Authorization header or using Brute force attacks, if intercepting the connection isn't possible.
+
+
+
+
+
+
+* **__Digest Access Authentication__**
 
 # Defensive Tools
 * Brute force tools - WFuzz, OWASP DirBuster and 
