@@ -118,9 +118,9 @@ Try to cover all possible combinations of a given character set and a given pass
 Attacker knows which rules the passwords in a website are based on.
 Example: Jhon the ripper and PasswordsPro
 
-# Bruteforcing Tools
+# Bruteforcing Techniques
 
-** Hydra**
+**Hydra**
 
 https://null-byte.wonderhowto.com/how-to/hack-like-pro-crack-online-web-form-passwords-with-thc-hydra-burp-suite-0160643/
 
