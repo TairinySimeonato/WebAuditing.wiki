@@ -33,6 +33,10 @@ Welcome to the WebAuditing wiki!
 * [Same Origin Policy](https://github.com/TairinySimeonato/WebAuditing/wiki/Same-Origin-Policy)
 * [Access Control](https://github.com/TairinySimeonato/WebAuditing/wiki/Access-Control)
 
+# HTTP Headers
+* Cookies
+* HTTP Headers Attacks
+
 
 # Tools
 * Burp
