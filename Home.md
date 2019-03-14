@@ -14,6 +14,8 @@ Welcome to the WebAuditing wiki!
 * XXE
 * XPath Injection 
 * [Authentication and Session Management](https://github.com/TairinySimeonato/WebAuditing/wiki/Authentication-and-Session-Management)
+* [HTTP Headers Injection](https://github.com/TairinySimeonato/WebAuditing/wiki/HTTP-Headers-Attack)
+
 * Security misconfiguration - TODO-  specific to the app
 * Insecure storage/transmission of sensitive data
   * passwords must be hashed, preferably salted
