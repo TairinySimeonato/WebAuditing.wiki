@@ -12,20 +12,6 @@ The longer and the more complex a password (which means, using a variation of sp
 
 If a web app receives a certain amount of failed login attempts, it should block that IP for a period of time to stop further attempts being made. The goal here is also delay the time to attacker to find the password.
 
-**Modifying .htaccess file**
-
-Allow access to admin to only specific IP addresses listed in .htaccess file.
-To do so, open your .htaccess file and modify it like:
-```
-<Files /login>
- order deny,allow
- allow from IP1
- allow from IP2
- deny from all
- </Files>
-```
-IP1 and IP2 will be the IPs admin is allowed access to.
-
 **Using Captcha**
 
 Prevent bots from executing automated scripts
@@ -34,6 +20,10 @@ Prevent bots from executing automated scripts
 
 2FA is a verification process that adds one more layer of credential confirmation to a login process.
 2FA requires a second piece of information that can only be provided by the authorized individual (despite the username + password)
+
+**Cloudfare**
+
+The Cloudflare Firewall contains a Protect Your Login button that creates a rule that protecting login pages against brute force attacks. Clients trying to log in more than 5 times in 5 minutes will be blocked for 15 minutes.
 
 For users, there are some more ways to prevent brute force:
 * Unique password for each account
@@ -46,7 +36,7 @@ For users, there are some more ways to prevent brute force:
   * Disclosure of private/personal information
   * Administration panels - admins can modify, delete, add web application content, manage user provisioning, assign different privileges to the users, etc
   * Availability of further attack vectors - web page can contain hidden pages with functionalities not public to users and contain vulnerabilities 
-* Risk of flood on your site with unnecessary traffic.
+* DoS - Risk of flood on your site with unnecessary traffic.
 
 # Testing
 
@@ -143,3 +133,4 @@ https://support.portswigger.net/customer/portal/articles/1964020-using-burp-to-b
 * https://docs.oracle.com/cd/E19798-01/821-1841/bncbq/index.html
 * https://hashcat.net/wiki/doku.php?id=rule_based_attack
 * https://null-byte.wonderhowto.com/how-to/hack-like-pro-crack-online-web-form-passwords-with-thc-hydra-burp-suite-0160643/
+* https://support.cloudflare.com/hc/en-us/articles/115000237031-What-does-Protect-Your-Login-do-
