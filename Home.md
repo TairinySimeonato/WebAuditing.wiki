@@ -62,5 +62,16 @@ Welcome to the WebAuditing wiki!
 * What is the target's hostname?
 * What are the target's domain?
 
+# Interview Questions
 
-TODO - read OWASP TOP 10
+# OWASP Top 10 2017
+* Injection
+* Broken Authentication
+* Sensitive Data Exposure
+* XML External Entities (XXE)
+* Broken Access Control
+* Security Misconfiguration
+* XSS
+* Insecure Deserialization
+* Using components with known vulnerabilities
+* Insufficient Logging and Monitoring
