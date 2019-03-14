@@ -20,14 +20,22 @@ Upgrade-Insecure-Requests: 1
 ```
 
 * ```GET```: method;  ```/index.html```: path;  ```HTTP/1.1```: protocol
+
 * ```Host```: Request header that specifies the server domain name (for virtual hosting). 
+
 * ```User-Agent```: Request Header containing a string that identifies the application type, OS, software vendor or software version of the requesting software user agent (browser). 
+
 * ```Accept```: Request header that tells the server which content types (a.k.a MIME types) the client can understand. The server selects one option and informs the client with the ```Content-Type``` response header. 
+
 * ```Accept-Language```: Request HTTP header that informs which natural languages the client can understand. The server selects one of the languages, uses it and tells the client its choice with the ```Content-Language``` response header.
+
 * ```Accept-Encoding```: Request HTTP header that tell the server which content encoding, usually a compression algorithm, the user can understand. The server picks one of the proposals and informs the client of its choice with the ```Content-Encoding``` response header.
+
 * ```Referer```: Request header containing the address of the previous web page where a link to the currently requested page was followed. The Referer header allows servers to identify where people are visiting them from and may use that data for analytics, logging, or optimized caching, etc.
-* ```Connection```: The Connection general header controls whether or not the network connection stays open after the current transaction finishes. If the value sent is keep-alive, the connection is persistent and not closed, allowing for subsequent requests to the same server to be done.
-* ```Upgrade-Insecure-Requests```:  request header sends a signal to the server expressing the client’s preference for an encrypted and authenticated response, and that it can successfully handle the upgrade-insecure-requests CSP directive.
+
+* ```Connection```: General header that controls whether or not the connection stays open after the current transaction finishes. If the value is ```keep-alive```, the connection is not closed, allowing for subsequent requests to the same server to be done.
+
+* ```Upgrade-Insecure-Requests```:  Request header that tells the server the client prefers an encrypted and authenticated response.
  
 # Response Request
 
@@ -46,3 +54,4 @@ Upgrade-Insecure-Requests: 1
 * https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Accept-Encoding
 * https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Referer
 * https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Connection
+* https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Upgrade-Insecure-Requests
