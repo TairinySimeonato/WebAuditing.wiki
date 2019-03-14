@@ -34,6 +34,7 @@ Welcome to the WebAuditing wiki!
 * [Access Control](https://github.com/TairinySimeonato/WebAuditing/wiki/Access-Control)
 
 # HTTP Headers
+* [HTTP Headers](https://github.com/TairinySimeonato/WebAuditing/wiki/HTTP-Headers)
 * [Cookies](https://github.com/TairinySimeonato/WebAuditing/wiki/Cookies)
 * HTTP Headers Attacks
 
