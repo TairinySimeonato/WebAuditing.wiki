@@ -75,3 +75,5 @@ Welcome to the WebAuditing wiki!
 * Insecure Deserialization
 * Using components with known vulnerabilities
 * Insufficient Logging and Monitoring
+
+https://www.owasp.org/images/7/72/OWASP_Top_10-2017_%28en%29.pdf.pdf
