@@ -70,6 +70,19 @@ Location: /index.html
 1. To ask a web browser to load a different web page (URL redirection).
 2. To provide information about the location of a newly created resource.
 
+
+# Security Headers
+
+* X-XSS-Protection
+* HTTP Strict Transport Security
+* X-Frame-Options
+* X-Content-Type-Options
+* HTTP Public Key Pinning
+* Content Security Policy
+* X-Permitted-Cross-Domain-Policies
+* Referrer Policy
+* Expect-CT
+
 # Sources
 * https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers
 * https://developer.mozilla.org/en-US/docs/Glossary/Response_header
@@ -92,3 +105,6 @@ Location: /index.html
 * https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Expires
 * https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Location
 * https://en.wikipedia.org/wiki/HTTP_location
+* https://geekflare.com/http-header-implementation/
+* https://scotthelme.co.uk/hardening-your-http-response-headers/
+* https://www.templarbit.com/blog/2018/07/24/top-http-security-headers-and-how-to-deploy-them/
