@@ -5,7 +5,7 @@ HTTP headers can be identified by their context:
 * **Response Header**: These headers are used to give a more detailed context of the response and doesn't relate to the content of the message. Example:  ```Age```, ```Location``` and ```Server```.
 * **Entity Header**: Headers describing the body of the message, like its content length or its MIME-type. Entity headers are used in both, HTTP requests and responses. Example: ```Content-Length```, ```Content-Language```, ```Content-Encoding``` are entity headers.
 
-# GET Request
+# GET Request Headers
 
 ```
 GET /index.html HTTP/1.1
