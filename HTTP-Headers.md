@@ -37,7 +37,7 @@ Upgrade-Insecure-Requests: 1
 
 * ```Upgrade-Insecure-Requests```:  Request header that tells the server the client prefers an encrypted and authenticated response.
  
-# Response Request
+# GET Response Headers
 
 ```
 200 OK
@@ -56,18 +56,19 @@ Location: /index.html
 
 * ```Access-Control-Allow-Origin```: Access-Control-Allow-Origin is a CORS and response header. When site A tries to retrieve content from site B, site B sends an Access-Control-Allow-Origin response header to tell the browser that the content of the page is accessible to certain origins. For requests without credentials, the literal value ```*``` can be specified, as a wildcard. The value tells browsers to allow requesting code from any origin to access the resource.
 
-* ```Content-Encoding```: 
+* ```Content-Encoding```: Entity header  used to compress the media-type.
 
-* ```Content-Type```: 
+* ```Content-Type```: Entity header used to indicate the media type of the resource. 
 
-* ```Date```: 
+* ```Date```:  General HTTP header with the date and time at which the message was originated.
 
-* ```Server```:
+* ```Server```: Response header containing info about the server. Detailed Server values should be avoided as they can reveal internal implementation details that might make it easier for attackers to find and exploit known server vulnerabilities.
 
-* ```Expires```: 
+* ```Expires```: Response header contains the date/time that the response is considered obsolete.
 
-* ```Location```: 
-
+* ```Location```: Response header indicates the URL to redirect a page to. Location header is returned in responses under two circumstances:
+1. To ask a web browser to load a different web page (URL redirection).
+2. To provide information about the location of a newly created resource.
 
 # Sources
 * https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers
@@ -90,3 +91,4 @@ Location: /index.html
 * https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Server
 * https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Expires
 * https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Location
+* https://en.wikipedia.org/wiki/HTTP_location
