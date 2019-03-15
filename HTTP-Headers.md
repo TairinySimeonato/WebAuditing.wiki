@@ -1,7 +1,7 @@
 HTTP headers can be identified by their context:
 
 * **General Header**: These headers are found both in request and response requests. The most common general headers are ```Date```, ```Cache-Control``` or ```Connection```.
-* **Request Header**: These headers possess more info about the content to be retrieved to the client or info about the user itself. Example: ```Host```, ```User-Agent```, ```Referer```,  ```Accept```, etc
+* **Request Header**: These headers possess more info about the content to be retrieved to the client or info about the user itself. Example: ```Host```, ```User-Agent```, ```Referer```, ```Set-Cookie```, ```Accept```, etc
 * **Response Header**: These headers are used to give a more detailed context of the response and doesn't relate to the content of the message. Example:  ```Age```, ```Location``` and ```Server```.
 * **Entity Header**: Headers describing the body of the message, like its content length or its MIME-type. Entity headers are used in both, HTTP requests and responses. Example: ```Content-Length```, ```Content-Language```, ```Content-Encoding``` are entity headers.
 
