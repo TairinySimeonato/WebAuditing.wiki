@@ -2,7 +2,7 @@ HTTP headers can be identified by their context:
 
 * **General Header**: These headers are found both in request and response requests. The most common general headers are ```Date```, ```Cache-Control``` or ```Connection```.
 * **Request Header**: These headers possess more info about the content to be retrieved to the client or info about the user itself. Example: ```Host```, ```User-Agent```, ```Referer```,  ```Accept```, etc
-* **Response Header**: These headers are used to give a more detailed context of the response and doesn't relate to the content of the message
+* **Response Header**: These headers are used to give a more detailed context of the response and doesn't relate to the content of the message. Example:  ```Age```, ```Location``` and ```Server```.
 * **Entity Header**: Headers describing the body of the message, like its content length or its MIME-type. Entity headers are used in both, HTTP requests and responses. Example: ```Content-Length```, ```Content-Language```, ```Content-Encoding``` are entity headers.
 
 # GET Request
@@ -40,8 +40,30 @@ Upgrade-Insecure-Requests: 1
 # Response Request
 
 ```
-
+200 OK
+Access-Control-Allow-Origin: *
+Connection: Keep-Alive ***
+Content-Encoding: gzip ***
+Content-Type: text/html; charset=utf-8 ***
+Date: Mon, 18 Jul 2016 16:06:00 GMT ***
+Last-Modified: Mon, 18 Jul 2016 02:36:04 GMT
+Server: Apache ***
+Expires: Thu, 20 Oct 2018 21:00:00 GMT
+Location: /index.html
 ```
+
+``` 200 OK``` :  status code
+```Access-Control-Allow-Origin```: Response header indicates whether the response can be shared with requesting code from the given origin. Access-Control-Allow-Origin is a CORS (Cross-Origin Resource Sharing) header.
+When Site A tries to fetch content from Site B, Site B can send an Access-Control-Allow-Origin response header to tell the browser that the content of this page is accessible to certain origins. (An origin is a domain, plus a scheme and port number.) By default, Site B's pages are not accessible to any other origin; using the Access-Control-Allow-Origin header opens a door for cross-origin access by specific requesting origins. For requests without credentials, the literal value "*" can be specified, as a wildcard; the value tells browsers to allow requesting code from any origin to access the resource. Attempting to use the wildcard with credentials will result in an error.
+
+```Content-Encoding```: 
+```Content-Type```: 
+```Date```: 
+```Server```:
+```Expires```: 
+```Location```: 
+
+
 # Sources
 * https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers
 * https://developer.mozilla.org/en-US/docs/Glossary/Response_header
@@ -55,3 +77,5 @@ Upgrade-Insecure-Requests: 1
 * https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Referer
 * https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Connection
 * https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Upgrade-Insecure-Requests
+* https://stackoverflow.com/questions/10636611/how-does-access-control-allow-origin-header-work
+* https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Access-Control-Allow-Origin
