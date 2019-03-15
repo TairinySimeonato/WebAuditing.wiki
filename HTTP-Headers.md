@@ -52,16 +52,21 @@ Expires: Thu, 20 Oct 2018 21:00:00 GMT
 Location: /index.html
 ```
 
-``` 200 OK``` :  status code
-```Access-Control-Allow-Origin```: Response header indicates whether the response can be shared with requesting code from the given origin. Access-Control-Allow-Origin is a CORS (Cross-Origin Resource Sharing) header.
-When Site A tries to fetch content from Site B, Site B can send an Access-Control-Allow-Origin response header to tell the browser that the content of this page is accessible to certain origins. (An origin is a domain, plus a scheme and port number.) By default, Site B's pages are not accessible to any other origin; using the Access-Control-Allow-Origin header opens a door for cross-origin access by specific requesting origins. For requests without credentials, the literal value "*" can be specified, as a wildcard; the value tells browsers to allow requesting code from any origin to access the resource. Attempting to use the wildcard with credentials will result in an error.
+* ``` 200 OK``` :  status code
 
-```Content-Encoding```: 
-```Content-Type```: 
-```Date```: 
-```Server```:
-```Expires```: 
-```Location```: 
+* ```Access-Control-Allow-Origin```: Access-Control-Allow-Origin is a CORS and response header. When site A tries to retrieve content from site B, site B sends an Access-Control-Allow-Origin response header to tell the browser that the content of the page is accessible to certain origins. For requests without credentials, the literal value ```*``` can be specified, as a wildcard. The value tells browsers to allow requesting code from any origin to access the resource.
+
+* ```Content-Encoding```: 
+
+* ```Content-Type```: 
+
+* ```Date```: 
+
+* ```Server```:
+
+* ```Expires```: 
+
+* ```Location```: 
 
 
 # Sources
@@ -79,3 +84,9 @@ When Site A tries to fetch content from Site B, Site B can send an Access-Contro
 * https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Upgrade-Insecure-Requests
 * https://stackoverflow.com/questions/10636611/how-does-access-control-allow-origin-header-work
 * https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Access-Control-Allow-Origin
+* https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Encoding
+* https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Type
+* https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Date
+* https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Server
+* https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Expires
+* https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Location
