@@ -108,3 +108,4 @@ Location: /index.html
 * https://geekflare.com/http-header-implementation/
 * https://scotthelme.co.uk/hardening-your-http-response-headers/
 * https://www.templarbit.com/blog/2018/07/24/top-http-security-headers-and-how-to-deploy-them/
+* https://www.owasp.org/index.php/OWASP_Secure_Headers_Project#tab=Headers
