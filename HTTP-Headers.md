@@ -77,14 +77,15 @@ Location: /index.html
 
 * ```HTTP Strict Transport Security``` (HSTS): response header where the website tell the user browser it only allows secure connections over HTTPS, excluding HTTP. This prevents MITM attacks.
 
-* ```X-Frame-Options```
+* ```X-Frame-Options```:  This response header indicates if a browser is allowed to render a page in a ```<frame>```, ```<iframe>```, ```<embed>``` or ```<object>``` or not. This feature helps to prevent clickjacking attacks, by ensuring that their content is not embedded into other pages. 
 
-* X-Content-Type-Options
-* HTTP Public Key Pinning
-* Content Security Policy
-* X-Permitted-Cross-Domain-Policies
-* Referrer Policy
-* Expect-CT
+* ```HTTP Public Key Pinning```: Prevent attackers to use fraudulent digital certificates.
+
+* ```Content Security Policy```:  Response header that prevents XSS by controlling the resources the client can load in a page. 
+
+* ```X-Permitted-Cross-Domain-Policies```
+
+* ```Expect-CT```
 
 # Sources
 * https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers
@@ -114,3 +115,5 @@ Location: /index.html
 * https://www.owasp.org/index.php/OWASP_Secure_Headers_Project#tab=Headers
 * https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Strict-Transport-Security
 * https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-XSS-Protection
+* https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Frame-Options
+* https://en.wikipedia.org/wiki/HTTP_Public_Key_Pinning
