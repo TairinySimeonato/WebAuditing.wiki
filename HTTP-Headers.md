@@ -73,9 +73,12 @@ Location: /index.html
 
 # Security Headers
 
-* X-XSS-Protection
-* HTTP Strict Transport Security
-* X-Frame-Options
+* ```X-XSS-Protection```: Response header used in IE, Chrome and Safari  that prevent websites from loading when a reflected XSS attack is detected by sanitizing the page (remove the malicious content).
+
+* ```HTTP Strict Transport Security``` (HSTS): response header where the website tell the user browser it only allows secure connections over HTTPS, excluding HTTP. This prevents MITM attacks.
+
+* ```X-Frame-Options```
+
 * X-Content-Type-Options
 * HTTP Public Key Pinning
 * Content Security Policy
@@ -109,3 +112,5 @@ Location: /index.html
 * https://scotthelme.co.uk/hardening-your-http-response-headers/
 * https://www.templarbit.com/blog/2018/07/24/top-http-security-headers-and-how-to-deploy-them/
 * https://www.owasp.org/index.php/OWASP_Secure_Headers_Project#tab=Headers
+* https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Strict-Transport-Security
+* https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-XSS-Protection
