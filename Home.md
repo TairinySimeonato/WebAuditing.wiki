@@ -64,11 +64,11 @@
 # Interview Questions
 
 # OWASP Top 10 2017
-* **Injection**
+1. **Injection**
 * OS, SQL, LDAP etc
 *  untrusted data is sent to the application as part of a command or query
 
-* **Broken Authentication**
+2. **Broken Authentication**
 
 
 * Sensitive Data Exposure
