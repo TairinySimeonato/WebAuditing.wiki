@@ -64,8 +64,13 @@
 # Interview Questions
 
 # OWASP Top 10 2017
-* Injection
-* Broken Authentication
+* **Injection**
+* OS, SQL, LDAP etc
+*  untrusted data is sent to the application as part of a command or query
+
+* **Broken Authentication**
+
+
 * Sensitive Data Exposure
 * XML External Entities (XXE)
 * Broken Access Control
