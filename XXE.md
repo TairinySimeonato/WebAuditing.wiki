@@ -9,11 +9,11 @@
 * XML allows people to create documents easily rad both by computers and humans
 * The contents of XML are kept inside <body> and </body> tags
 * Usually characters are escaped:
-  * < -> &lt
-  * > --> &gt
-  * & --> &amp
-  * ' --> &apos
-  * " --> &quote
+  * ```<``` -> &lt
+  * ```>``` --> &gt
+  * ```&``` --> &amp
+  * ```'``` --> &apos
+  * ```"``` --> &quote
 * However, it is still possible to perform XXE without these chars
 * A misconfigured parser might allow a malicious user to input a file path instead of a string. The parser can display the contents of the file.
 
@@ -62,8 +62,8 @@ The attacker can request internal web servers, scan for open ports and map the i
 
 
 # Tools
-**XXEserv** is a FTP/HTTP server used to identify XXE requests
-**SAST** helps to identify XXE in source code
+* **XXEserv** is a FTP/HTTP server used to identify XXE requests
+* **SAST** helps to identify XXE in source code
 
 
 # Sources
