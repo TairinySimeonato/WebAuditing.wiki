@@ -16,7 +16,7 @@
 * Use ```X-Frame-Options: SAMEORIGIN```
 
 
-# Source
+# Sources
 * https://www.owasp.org/index.php/Clickjacking
 * https://en.wikipedia.org/wiki/Clickjacking
 * https://github.com/OWASP/CheatSheetSeries/blob/master/cheatsheets/Clickjacking_Defense_Cheat_Sheet.md
