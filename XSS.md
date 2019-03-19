@@ -8,7 +8,32 @@ XSS attacks occur when:
 * Stored attacks are those where the injected script is permanently stored on the target servers
 * Reflected attacks are those where the injected script is reflected off the web server
 * DOM Based XSS is a form of XSS where the entire tainted data flow from source to sink takes place in the browser
-  * TODO - understand DOM better
+
+# Reflected XSS
+
+1. User logs in an application.
+2. Attacker sends a malicious crafted URL to the user.
+3. User requests the attacker URL.
+4. Server responds with attacker JavaScript.
+5. Attacker's . JavaScript is executed in user's browser.
+6. User's browser sends session token to the attacker.
+7. Attacker hijacks the user session.
+
+# Stored XSS
+
+1. Attacker submits input with malicious JavaScript.
+2. User logs in an application.
+3. User sees attacker input.
+4. Server responds with attacker JavaScript.
+5. User's browser executes attacker JavaScript.
+6. User's browser sends session token to attacker. 
+7. Attacker hijacks user session.
+
+# Difference between Stored and Reflected XSS
+
+* Stored is more dangerous than reflected
+* Reflected - attacker lure the victims to his crafted URL. Victims may not be logged in the application.
+* Stored-  attacker just waits until user browses the page with his JavaScript. When XSS is triggered, victims are already logged in. 
 
 # DOM XSS
 
@@ -17,7 +42,16 @@ XSS attacks occur when:
 * The difference between Reflected XSS and DOM XSS is that the payload for DOM XSS isn't shown in the source code.
 * DOM XSS payload is embedded client-side, while Reflected XSS is embedded server-side. 
 * DOM XSS can only be found at runtime or by checking the webpage's DOM. 
+* Attack payload is not necessarily returned in the server's response 
+* Payload might be retained in the DOM and can be accessed by client-side JavaScript.
 
+1. User logs in
+2. Attacker sends a crafted URL to user
+3. User requests the attacker URL
+4. Server responds with a page containing hard-coded JavaScript
+5. Attacker URL is processed by JavaScript, triggering the XSS payload
+6. User's browser sends session token to attacker
+7. Attacker hijacks session
 
 <b> Sources </b>
 
@@ -57,6 +91,41 @@ XSS attacks occur when:
 * ScriptElement.textContent
 * ScriptElement.innerText
 * anyTag.onEventName
+
+# XSS Impacts
+
+* take user account ownership
+* virtual defacement
+* inject trojan
+* induce user actions
+* exploit trust relationships
+* escalate the client side attack
+
+# Reflect and DOM XSS delivery mechanism
+
+* attacker sends a crafted URL via email, instant message, etc
+* via GET, an attacker can have a img tag on a 3rd party website targeting a vulnerable page
+* Attacker has his own website containing XSS payloads to a vulnerable application. Works if victim access vulnerable site and attacker website at the same time.
+
+# Stored XSS delivery mechanisms
+
+* 2 methods: out-of-band and in-band
+
+** In-band**
+
+* happens when data is supplied to the page via its own main interface. 
+* Common locations are:
+  * personal info fields
+  * questions/feedbacks for admins
+  * names of files
+  * messages, comments, questions fields
+  * anything recorded in the logs and displayed in the browser
+  * contents of file shared between users
+
+**Out-of-band**
+
+* XSS payload is supplied to the app through another channel.
+
 
 # XSS Payloads without script tags
 
