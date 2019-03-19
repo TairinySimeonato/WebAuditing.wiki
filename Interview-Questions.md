@@ -17,7 +17,7 @@ it is possible, not best practice, any vuln in google script would be in faceboo
 
 6. Explain SQL injection
 
-7. Difference between enconding, 
+7. Difference between encoding, hashing and encrypting.
 
 8. How would you test a website for security flaws?  
 
@@ -65,6 +65,46 @@ it is possible, not best practice, any vuln in google script would be in faceboo
 33. Describe the basics of input and output of a block cipher. @jstnkndy
 34. How does the Heartbleed vulnerability work? @webbreacher
 35. How do you exploit the Shellshock vulnerability and what can an attacker do with it? @webbreacher
+36. What could attackers do with HTTP Header Injection vulnerability?
+
+Carriage returns and line feeds (or %0D & %0A) are means to an end that would allow attackers to control HTTP headers
+Attackers could inject XSS via Referer header
+Attackers could set cookie to a value known by the attacker (session fixation)
+Attackers could redirect to a malicious server
 
 
+37. How would you implement a secure login field on a high traffic website where performance is a consideration?
 
+TLS (regardless of performance) is a must
+Also, reducing 3rd party library dependencies could improve performance and reduce security risks (https://hackernoon.com/im-harvesting-credit-card-numbers-and-passwords-from-your-site-here-s-how-9a8cb347c5b5)
+Content-Security Policy (CSP) to enforce stricter execution rules around JS and CSS (https://en.wikipedia.org/wiki/Content_Security_Policy)
+Subresource Integrity (SRI) to ensure only known, trusted resource files are loaded from 3rd-party servers/CDNs (https://en.wikipedia.org/wiki/Subresource_Integrity)
+What are the various ways to handle brute forcing?
+
+Account Lockouts/timeouts
+API rate limiting
+IP restrictions
+Fail2ban
+...etc
+What is Cross-Site Request Forgery? And how to defend against it?
+
+When an attacker gets a victim's browser to make requests with the victim's credentials
+Example: if an image tag (<img>) points to a URL with an associated action, e.g. https://foo.com/logout
+Defense includes but are not limited to:
+check origins header & referer header
+check CSRF tokens or nonce
+What is Cross-Site Scripting? What are the different types of XSS? How to defend against XSS?
+
+XSS is when attackers get victim's browsers to execute some code (usually JavaScript) within their browser
+Traditionally, types have been categorized into Stored and Reflected XSS attacks.
+Stored XSS is some code that an attacker was able to persist in a database and gets retrieved and presented to victims (e.g. forum)
+Reflected XSS is usually in the form of a maliciously crafted URL which includes the malicious code. When the user clicks on the link, the code runs in their browser
+Recently there has been discussions around DOM-based XSS, which occurs when attackers can control DOM elements, thus achieve XSS without sending any requests to the server
+XSS categories tend to overlap, therefore it's much better to describe XSS in terms like Server Stored XSS, Server Reflected XSS, Client Stored XSS (e.g. stored DOM-based XSS), or Client Reflected XSS (e.g. reflected DOM-based XSS)
+Defense includes:
+Output encoding (more important)
+Input validation (less important)
+How does HTTP handle state?
+
+HTTP is stateless
+State is stored in cookies
