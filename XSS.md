@@ -111,7 +111,7 @@ XSS attacks occur when:
 
 * 2 methods: out-of-band and in-band
 
-** In-band**
+**In-band**
 
 * happens when data is supplied to the page via its own main interface. 
 * Common locations are:
@@ -160,7 +160,6 @@ data:text/html;base64,PHNjcmlwdD5hbGVydCgiSGVsbG8iKTs8L3NjcmlwdD4=
 
 <object data="data:text/html;base64,PHNjcmlwdD5hbGVydCgiSGVsbG8iKTs8L3NjcmlwdD4="></object>
 ```
-
 
 # References
 * https://www.owasp.org/index.php/Cross-site_Scripting_(XSS)
