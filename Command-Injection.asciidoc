@@ -1,3 +1,4 @@
+
 # COMMAND CHAINING
 
 || , && and ; → ways to break out of command injection.executing commands in sequence in linux
