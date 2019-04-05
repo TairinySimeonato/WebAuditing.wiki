@@ -24,6 +24,9 @@
 # Tools
 * Netsparker
 
+# RCE via SSRF
+* How?
+
 # Sources
 * https://www.owasp.org/index.php/Server_Side_Request_Forgery
 * https://www.acunetix.com/blog/articles/server-side-request-forgery-vulnerability/
