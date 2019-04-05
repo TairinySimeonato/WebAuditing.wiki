@@ -6,14 +6,14 @@
 
 # XML - External Markup Language
 
-* XML allows people to create documents easily rad both by computers and humans
+* XML allows people to create documents easily read both by computers and humans
 * The contents of XML are kept inside <body> and </body> tags
 * Usually characters are escaped:
-  * ```<``` -> &lt
-  * ```>``` --> &gt
-  * ```&``` --> &amp
-  * ```'``` --> &apos
-  * ```"``` --> &quote
+  * ```<``` -> &lt;
+  * ```>``` --> &gt;
+  * ```&``` --> &amp;
+  * ```'``` --> &apos;
+  * ```"``` --> &quote;
 * However, it is still possible to perform XXE without these chars
 * A misconfigured parser might allow a malicious user to input a file path instead of a string. The parser can display the contents of the file.
 
@@ -24,6 +24,9 @@
 can be changed to:
 
 ```<!ENTITY body SYSTEM "file:///etc/passwd" > ```
+
+* QUESTION
+ XXE --> LFI --> RCE ??
 
 Some parses might display contents of /etc/passwd
 
@@ -56,6 +59,7 @@ The attacker can request internal web servers, scan for open ports and map the i
 ```
 
 # Prevention
+* Disallow XXE in XML parser or server configuration (double-check)
 * if possible use less complex data formats, such JSON
 * XML parser should use a local static DTD (document type definition)
 * Server-side whitelist for input validation, filtering, or sanitization
