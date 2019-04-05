@@ -17,7 +17,7 @@
 * However, it is still possible to perform XXE without these chars
 * A misconfigured parser might allow a malicious user to input a file path instead of a string. The parser can display the contents of the file.
 
-# XXE via LFI
+# LFI via XXE
 
 ```<!ENTITY body "Example here" >```
 
