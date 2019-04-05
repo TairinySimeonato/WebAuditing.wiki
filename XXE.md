@@ -1,4 +1,4 @@
-* XEE is an attack against an application that parses XML input
+* XXE is an attack against an application that parses XML input
 * XML input containing reference to an external entity (file path or URL, for example) is processed by a misconfigured XML parser
 * The attack can cause DoS, SSRF, disclosure of sensitive data, RCE, LFI, port scanning and internal network mapping, etc.
 * Extend XML file can load local files and external URLs 
@@ -17,7 +17,7 @@
 * However, it is still possible to perform XXE without these chars
 * A misconfigured parser might allow a malicious user to input a file path instead of a string. The parser can display the contents of the file.
 
-# XEE via LFI
+# XXE via LFI
 
 ```<!ENTITY body "Example here" >```
 
