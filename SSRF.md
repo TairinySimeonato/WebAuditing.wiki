@@ -12,7 +12,12 @@
 * Scan ports and IP addresses. How?
 * Interact with some protocols.
 * Discover the IP addresses of servers running behind a reverse proxy.
-* RCE. How?
+* RCE. 
+
+# RCE via SSRF
+
+* RCE can be achieved y pushing asynchronous jobs on a Redis (key:value database) queue that then get executed by an application using the gopher:// protocol. 
+* Many Redis instances don’t use any form of authentication, which makes the attacker easier.
 
 # Mitigation
 
