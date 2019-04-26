@@ -8,7 +8,7 @@ It is possible to check if the application is properly validating input fields d
 
 Another way to discover if the application is vulnerable is to verify the presence of pages with extension .stm, .shtm and .shtml.
 
-Linux examples:
+# Linux examples:
 
 List files of directory:
 
