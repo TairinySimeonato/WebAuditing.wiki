@@ -18,3 +18,16 @@
 * ``cmd``
 
 
+# PHP
+## Sources
+```
+$_POST['example']
+$_GET["example"]
+$_REQUEST["example"]
+$_COOKIE["example"]
+$_SERVER['example'] // example: HTTP_USER_AGENT, if it starts with HTTP_ it is controlled by the user
+
+```
+
+## Sinks
+*
