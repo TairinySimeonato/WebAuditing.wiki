@@ -39,6 +39,7 @@ shell_exec     - Returns commands output
 popen          - Opens read or write pipe to process of a command
 proc_open      - Similar to popen() but greater degree of control
 pcntl_exec     - Executes a program
+escapeshellarg() and escapeshellcmd() -  which can help harden functions such as exec(), shell_exec(), passthru() and system().
 ```
 
 # References
