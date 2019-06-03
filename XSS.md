@@ -161,6 +161,13 @@ data:text/html;base64,PHNjcmlwdD5hbGVydCgiSGVsbG8iKTs8L3NjcmlwdD4=
 <object data="data:text/html;base64,PHNjcmlwdD5hbGVydCgiSGVsbG8iKTs8L3NjcmlwdD4="></object>
 ```
 
+Php code review
+XSS
+* What's the best way to find? Start at the "source" and see how it's used.
+* $_GET["data"] - search "$_GET"
+sink - print
+source - user input
+
 # References
 * https://www.owasp.org/index.php/Cross-site_Scripting_(XSS)
 * https://www.owasp.org/index.php/Types_of_Cross-Site_Scripting#DOM_Based_XSS_.28AKA_Type-0.29
