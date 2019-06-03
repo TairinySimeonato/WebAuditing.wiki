@@ -41,6 +41,10 @@ Response.Redirect("~/folder/Login.aspx")
 ```
 
 
+php
+
+$redirect_url = $_GET['url'];
+header("Location: " . $redirect_url)
 
 # Sources
 * https://portswigger.net/kb/issues/00500100_open-redirection-reflected
