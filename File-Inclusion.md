@@ -231,10 +231,10 @@ http://host/DVWA-master/vulnerabilities/fi/?page=../../hackable/uploads/rce_test
 ```
 
 
-PHP SINK FUNCTION
-File Inclusion - DONE
-include
-require
+# PHP SINK FUNCTION
+
+* include
+* require
 
 # Resources
 * https://www.getastra.com/blog/cms/your-guide-to-defending-against-lfi-and-rfi-attacks/
