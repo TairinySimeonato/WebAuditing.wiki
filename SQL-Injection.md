@@ -179,12 +179,12 @@ Secondary defenses:
 * Performing White List Input Validation as a Secondary Defense
 
 # PHP SQLi sinks
-* sinks: 
-sql_query, mysqli_query, query, prepare, execute, mysql_query
-pg_query
-pg_shadow
-odbc_exec
-mssql_query
+* Sinks: 
+* sql_query, mysqli_query, query, prepare, execute, mysql_query
+* pg_query
+* pg_shadow
+* odbc_exec
+* mssql_query
 * difference between mysql, mssql and postgres
 
 
