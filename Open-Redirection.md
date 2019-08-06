@@ -22,6 +22,8 @@ Since the URL looks legit (it starts with the trusted website),it is easier to p
 * Force all redirects to first go through a page telling users that they are being redirect to another page, and make them click a link to confirm the action.
 * Ensure that the URL is being explicitly declared in the code and cannot be modified by an attacker.
 
+
+# Safe Redirects
 **Java**
 ```
 response.sendRedirect("http://www.mysite.com");
