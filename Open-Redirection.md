@@ -11,6 +11,9 @@ Since the URL looks legit (it starts with the trusted website),it is easier to p
 * When user sees the link, it looks like ```www.ebay.com/redirect=www.fakeebay.com```. 
 * User thinks the ebay page is being accessed, since fakeebay website looks identical to ebay.com, when in fact user is performing action on attacker website ```www.fakeebay.com```.
 
+# How does a website redirect a user?
+* Location header
+* JavaScript code
 
 # Prevention
 
