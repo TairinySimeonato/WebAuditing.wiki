@@ -43,12 +43,8 @@ Response.Redirect("~/folder/Login.aspx")
 ```
 
 
-php
-
-$redirect_url = $_GET['url'];
-header("Location: " . $redirect_url)
-
 # Sources
+* https://cheatsheetseries.owasp.org/cheatsheets/Unvalidated_Redirects_and_Forwards_Cheat_Sheet.html
 * https://portswigger.net/kb/issues/00500100_open-redirection-reflected
 * https://www.youtube.com/watch?v=-nOih7rolX8
 * https://github.com/OWASP/CheatSheetSeries/blob/master/cheatsheets/Unvalidated_Redirects_and_Forwards_Cheat_Sheet.md
