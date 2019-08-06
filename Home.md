@@ -1,6 +1,6 @@
 # Vulns
 * [XSS](https://github.com/TairinySimeonato/WebAuditing/wiki/XSS)
-* [Open Redirection] (https://github.com/TairinySimeonato/WebAuditing/wiki/Open-Redirection)
+* [Open Redirection](https://github.com/TairinySimeonato/WebAuditing/wiki/Open-Redirection)
 * [CSRF/XSRF](https://github.com/TairinySimeonato/WebAuditing/wiki/CSRF)
 * [File Upload](https://github.com/TairinySimeonato/WebAuditing/wiki/File-Upload)
 * [SQL Injection](https://github.com/TairinySimeonato/WebAuditing/wiki/SQL-Injection)
