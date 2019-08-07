@@ -19,3 +19,4 @@
 
 # References
 * https://www.owasp.org/index.php/Testing_for_Insecure_Direct_Object_References_(OTG-AUTHZ-004)
+* https://www.owasp.org/index.php/Top_10_2013-A4-Insecure_Direct_Object_References
