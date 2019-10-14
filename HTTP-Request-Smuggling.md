@@ -129,14 +129,14 @@ Transfer-Encoding
         * This will cause an observable time delay.
 
 
-POST / HTTP/1.1
+``POST / HTTP/1.1
 Host: vulnerable-website.com
 Transfer-Encoding: chunked
 Content-Length: 4
 
 1
 A
-X
+X``
 
 
    * **Finding TE.CL vulnerabilities using timing techniques**
