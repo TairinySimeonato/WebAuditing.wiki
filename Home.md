@@ -21,7 +21,7 @@
   * sensitive data should not be transferred over GET
 * [Open Redirection](https://github.com/TairinySimeonato/WebAuditing/wiki/Open-Redirection)
 * [Denial of Service](https://github.com/TairinySimeonato/WebAuditing/wiki/Denial-of-Service)
-* [HTTP Request Smuggling](https://github.com/TairinySimeonato/WebAuditing/wiki/HTTP-Request-Smuggling))
+* [HTTP Request Smuggling](https://github.com/TairinySimeonato/WebAuditing/wiki/HTTP-Request-Smuggling)
 * Directory listing
 * Using vulnerable components
 * [Deserialization](https://github.com/TairinySimeonato/WebAuditing/wiki/Deserialization)
