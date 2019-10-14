@@ -65,6 +65,66 @@ q=smuggling
 * **TE.TE** --< both front-end and back-end servers both support the Transfer-Encoding header. One of them can be induced not to process it by obfuscating the header in some way.
 
 # CL.TE Vulnerabilities
+```
+POST / HTTP/1.1
+Host: vulnerable-website.com
+Content-Length: 13
+Transfer-Encoding: chunked
+
+0
+
+SMUGGLED
+```
+
+* The back-end server processes the Transfer-Encoding header, and uses chunked encoding to process the message body. 
+* It processes the first chunk (0) and ends the request. 
+* The following bytes, **SMUGGLED**, are left unprocessed, and the back-end server will treat these as being the start of the next request in the sequence.
+
+# TE.CL Vulnerabilities
+
+```
+POST / HTTP/1.1
+Host: vulnerable-website.com
+Content-Length: 3
+Transfer-Encoding: chunked
+
+8
+SMUGGLED
+0
+```
+
+* The front-end server processes the Transfer-Encoding header, and so treats the message body as using chunked encoding. It processes the first chunk, which is stated to be 8 bytes long, up to the start of the line following SMUGGLED. It processes the second chunk, which is stated to be zero length, and so is treated as terminating the request. This request is forwarded on to the back-end server.
+
+The back-end server processes the Content-Length header and determines that the request body is 3 bytes long, up to the start of the line following 8. The following bytes, starting with SMUGGLED, are left unprocessed, and the back-end server will treat these as being the start of the next request in the sequence.
+
+# TE.TE behavior: obfuscating the TE header
+Here, the front-end and back-end servers both support the Transfer-Encoding header, but one of the servers can be induced not to process it by obfuscating the header in some way.
+
+There are potentially endless ways to obfuscate the Transfer-Encoding header. For example:
+
+Transfer-Encoding: xchunked
+
+Transfer-Encoding : chunked
+
+Transfer-Encoding: chunked
+Transfer-Encoding: x
+
+Transfer-Encoding:[tab]chunked
+
+[space]Transfer-Encoding: chunked
+
+X: X[\n]Transfer-Encoding: chunked
+
+Transfer-Encoding
+: chunked
+Each of these techniques involves a subtle departure from the HTTP specification. Real-world code that implements a protocol specification rarely adheres to it with absolute precision, and it is common for different implementations to tolerate different variations from the specification. To uncover a TE.TE vulnerability, it is necessary to find some variation of the Transfer-Encoding header such that only one of the front-end or back-end servers processes it, while the other server ignores it.
+
+Depending on whether it is the front-end or the back-end server that can be induced not to process the obfuscated Transfer-Encoding header, the remainder of the attack will take the same form as for the CL.TE or TE.CL vulnerabilities already described.
+
+# Prevention
+* Disable reuse of back-end connections, so that each back-end request is sent over a separate network connection.
+* Use HTTP/2 for back-end connections, as this protocol prevents ambiguity about the boundaries between requests.
+* Use exactly the same web server software for the front-end and back-end servers, so that they agree about the boundaries between requests.
 
 
 # Reports
