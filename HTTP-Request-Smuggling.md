@@ -22,6 +22,10 @@
 * In the example above, the attacker causes a portion of his request to be interpreted by the back-end server as the beginning of the next request.
 
 
+# How does this vulnerability happen?
+
+*
+
 # Reports
 * https://hackerone.com/reports/526880
 * https://hackerone.com/reports/510152
