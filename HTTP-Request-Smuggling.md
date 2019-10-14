@@ -24,7 +24,7 @@
 
 # How does this vulnerability happen?
 
-*
+* HTTP provides two different ways to specify where a request ends: the **Content-Length** header and the **Transfer-Encoding** header.
 
 # Reports
 * https://hackerone.com/reports/526880
