@@ -25,6 +25,16 @@
 # How does this vulnerability happen?
 
 * HTTP provides two different ways to specify where a request ends: the **Content-Length** header and the **Transfer-Encoding** header.
+* **Content-Length** header specifies the length of the message body in bytes. For example:
+
+```
+POST /search HTTP/1.1
+Host: normal-website.com
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 11
+
+q=smuggling
+```
 
 # Reports
 * https://hackerone.com/reports/526880
@@ -38,5 +48,7 @@
 * https://www.owasp.org/index.php/Testing_for_HTTP_Splitting/Smuggling_(OTG-INPVAL-016)
 * http://projects.webappsec.org/w/page/13246928/HTTP%20Request%20Smuggling
 * https://www.cgisecurity.com/lib/HTTP-Request-Smuggling.pdf
+--
 * https://www.slideshare.net/apijay/http-requesting-smuggling
 * https://portswigger.net/daily-swig/ancient-technique-tears-a-hole-through-modern-web-stacks-at-black-hat-2019
+* https://en.wikipedia.org/wiki/Chunked_transfer_encoding
