@@ -62,6 +62,9 @@ q=smuggling
 * The attack will depend on the behavior of the two servers:
 * **CL.TE** --> front-end: Content-Length and back-end: Transfer-Encoding 
 * **TE.CL** --> front-end:Transfer-Encoding and back-end: Content-Length 
+* **TE.TE** --< both front-end and back-end servers both support the Transfer-Encoding header. One of them can be induced not to process it by obfuscating the header in some way.
+
+# CL.TE Vulnerabilities
 
 
 # Reports
