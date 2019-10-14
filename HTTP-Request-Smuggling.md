@@ -120,7 +120,7 @@ Transfer-Encoding
 Each of these techniques involves a subtle departure from the HTTP specification. Real-world code that implements a protocol specification rarely adheres to it with absolute precision, and it is common for different implementations to tolerate different variations from the specification. To uncover a TE.TE vulnerability, it is necessary to find some variation of the Transfer-Encoding header such that only one of the front-end or back-end servers processes it, while the other server ignores it.
 
 Depending on whether it is the front-end or the back-end server that can be induced not to process the obfuscated Transfer-Encoding header, the remainder of the attack will take the same form as for the CL.TE or TE.CL vulnerabilities already described.
-
+# Finding 
 # Prevention
 * Disable reuse of back-end connections, so that each back-end request is sent over a separate network connection.
 * Use HTTP/2 for back-end connections, as this protocol prevents ambiguity about the boundaries between requests.
@@ -139,7 +139,7 @@ Depending on whether it is the front-end or the back-end server that can be indu
 * https://www.owasp.org/index.php/Testing_for_HTTP_Splitting/Smuggling_(OTG-INPVAL-016)
 * http://projects.webappsec.org/w/page/13246928/HTTP%20Request%20Smuggling
 * https://www.cgisecurity.com/lib/HTTP-Request-Smuggling.pdf
---
+* https://portswigger.net/web-security/request-smuggling/finding
 * https://www.slideshare.net/apijay/http-requesting-smuggling
 * https://portswigger.net/daily-swig/ancient-technique-tears-a-hole-through-modern-web-stacks-at-black-hat-2019
 * https://en.wikipedia.org/wiki/Chunked_transfer_encoding
