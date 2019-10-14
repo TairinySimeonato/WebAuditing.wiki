@@ -120,7 +120,24 @@ Transfer-Encoding
 ```
 
 # Finding 
-* https://portswigger.net/web-security/request-smuggling/finding
+* Techniques:
+    * Timing
+    * Differential responses
+* **Finding HTTP request smuggling vulnerabilities using timing techniques**
+    * Finding CL.TE vulnerabilities using timing techniques
+        * front end uses Content-Length header, so the X is going to be out of the request. 
+        * The back-end server uses the Transfer-Encoding header, processes the first chunk, and then waits for the next chunk to come. 
+        * This will cause an observable time delay.
+
+```POST / HTTP/1.1
+Host: vulnerable-website.com
+Transfer-Encoding: chunked
+Content-Length: 4
+
+1
+A
+X
+```
 
 # Prevention
 * Each back-end request is sent over a separate network connection.
