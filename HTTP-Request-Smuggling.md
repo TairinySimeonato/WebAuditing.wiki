@@ -1,0 +1,38 @@
+# What is HTTP request smuggling?
+
+* HTTP request smuggling targets the way a web page processes sequences of HTTP requests (received from one or more users).
+* It's a result of a device failure to properly handle deformed HTTP requests
+* Attacker can smuggle a request to a device without that device knowing it
+* **Critical**: attacker can bypass security controls, compromise other users, etc.
+* Commonly, websites use chains of HTTP servers between users and the ultimate application logic. 
+* Users send requests to a front-end server and this server forwards requests to one or more back-end servers. 
+* This is very common and unavoidable in cloud-based websites.
+* An HTTP request smuggling attack is trigged by a malicious actor sending messages that are **chunked** and also specify a **content-length**
+* Messages must be interpreted differently by the front end and back end systems in order for the attack to work.
+* HTTP requests are sent one after another, and the receiving server parses the HTTP request headers to determine where one request ends and the next one begins:
+
+![](https://portswigger.net/web-security/images/forwarding-http-requests-to-back-end-server.svg) 
+
+* The front-end and back-end systems need to have boundaries between requests.
+* An attacker can send a crafted request and the back-end might interpret that as two different requests.
+* The attacker can include arbitrary content at the start of the next legit user's request.
+
+![](https://portswigger.net/web-security/images/smuggling-http-request-to-back-end-server.svg)
+
+* In the example above, the attacker causes a portion of his request to be interpreted by the back-end server as the beginning of the next request.
+
+
+# Reports
+* https://hackerone.com/reports/526880
+* https://hackerone.com/reports/510152
+* https://hackerone.com/reports/498052
+* https://hackerone.com/reports/488147
+
+# References
+* https://portswigger.net/web-security/request-smuggling
+* https://portswigger.net/research/http-desync-attacks-request-smuggling-reborn
+* https://www.owasp.org/index.php/Testing_for_HTTP_Splitting/Smuggling_(OTG-INPVAL-016)
+* http://projects.webappsec.org/w/page/13246928/HTTP%20Request%20Smuggling
+* https://www.cgisecurity.com/lib/HTTP-Request-Smuggling.pdf
+* https://www.slideshare.net/apijay/http-requesting-smuggling
+* https://portswigger.net/daily-swig/ancient-technique-tears-a-hole-through-modern-web-stacks-at-black-hat-2019
