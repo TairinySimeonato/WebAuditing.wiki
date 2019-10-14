@@ -150,9 +150,8 @@ Content-Length: 6
 
 X
 
-
-    * Front-end server uses the Transfer-Encoding header, it will forward only part of this request, omitting the X. 
-    * The back-end server uses the Content-Length header, expects more content in the message body, and waits for the remaining content to arrive.
+* Front-end server uses the Transfer-Encoding header, it will forward only part of this request, omitting the X. 
+* The back-end server uses the Content-Length header, expects more content in the message body, and waits for the remaining content to arrive.
 
 # Prevention
 * Each back-end request is sent over a separate network connection.
