@@ -184,3 +184,4 @@ X
 * https://www.slideshare.net/apijay/http-requesting-smuggling
 * https://portswigger.net/daily-swig/ancient-technique-tears-a-hole-through-modern-web-stacks-at-black-hat-2019
 * https://en.wikipedia.org/wiki/Chunked_transfer_encoding
+* https://portswigger.net/web-security/request-smuggling/exploiting
