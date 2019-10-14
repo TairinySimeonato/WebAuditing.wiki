@@ -119,11 +119,10 @@ Transfer-Encoding
 : chunked
 ```
 
-# Finding 
-* Techniques:
-    * Timing
-    * Differential responses
+# Finding HTTP Request smuggling vulnerabilities
+
 * **Finding HTTP request smuggling vulnerabilities using timing techniques**
+
     * Finding CL.TE vulnerabilities using timing techniques
         * front end uses Content-Length header, so the X is going to be out of the request. 
         * The back-end server uses the Transfer-Encoding header, processes the first chunk, and then waits for the next chunk to come. 
@@ -138,6 +137,21 @@ Content-Length: 4
 A
 X
 ```
+
+    * **Finding TE.CL vulnerabilities using timing techniques**
+```
+POST / HTTP/1.1
+Host: vulnerable-website.com
+Transfer-Encoding: chunked
+Content-Length: 6
+
+0
+
+X
+```
+
+    * Front-end server uses the Transfer-Encoding header, it will forward only part of this request, omitting the X. 
+    * The back-end server uses the Content-Length header, expects more content in the message body, and waits for the remaining content to arrive.
 
 # Prevention
 * Each back-end request is sent over a separate network connection.
