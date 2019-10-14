@@ -36,6 +36,29 @@ Content-Length: 11
 q=smuggling
 ```
 
+* **Transfer-Encoding** header can be used to specify that the body uses chunked encoding. 
+*  Each chunk consists of the chunk size in bytes (expressed in hexadecimal), followed by a newline, followed by the chunk contents. 
+* The message is terminated with a chunk of size zero. For example:
+```
+POST /search HTTP/1.1
+Host: normal-website.com
+Content-Type: application/x-www-form-urlencoded
+Transfer-Encoding: chunked
+
+b
+q=smuggling
+0
+```
+
+*  A single message can use both methods at same time, such that they conflict with each other. 
+*  if both the Content-Length and Transfer-Encoding headers are present, then the Content-Length header should be ignored.
+* This can avoid ambiguity on a single server website, but not when there are multiples servers chained together, for two reasons:
+    * Some servers do not support the Transfer-Encoding header in requests.
+    * Some servers that support the Transfer-Encoding header can not to process it if the header is obfuscated in some way.
+
+# Performing a  HTTP Request Smuggling Attack
+
+
 # Reports
 * https://hackerone.com/reports/526880
 * https://hackerone.com/reports/510152
