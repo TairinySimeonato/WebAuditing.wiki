@@ -58,6 +58,11 @@ q=smuggling
 
 # Performing a  HTTP Request Smuggling Attack
 
+* Basically, by placing both the Content-Length header and the Transfer-Encoding header into a single HTTP request and manipulating these so that the front-end and back-end servers process the request differently.
+* The attack will depend on the behavior of the two servers:
+* **CL.TE** --> front-end: Content-Length and back-end: Transfer-Encoding 
+* **TE.CL** --> front-end:Transfer-Encoding and back-end: Content-Length 
+
 
 # Reports
 * https://hackerone.com/reports/526880
