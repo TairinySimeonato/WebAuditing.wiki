@@ -13,8 +13,7 @@
 * XPath Injection 
 * [Authentication and Session Management](https://github.com/TairinySimeonato/WebAuditing/wiki/Authentication-and-Session-Management)
 * [Clickjacking](https://github.com/TairinySimeonato/WebAuditing/wiki/Clickjacking)
-
-* Security misconfiguration - TODO-  specific to the app
+* [Security misconfiguration](https://github.com/TairinySimeonato/WebAuditing/wiki/Security-Misconfiguration)
 * [Insecure storage/transmission of sensitive data](https://github.com/TairinySimeonato/WebAuditing/wiki/Insecure-storage-of-sensitive-data)
 * [Open Redirection](https://github.com/TairinySimeonato/WebAuditing/wiki/Open-Redirection)
 * [Denial of Service](https://github.com/TairinySimeonato/WebAuditing/wiki/Denial-of-Service)
