@@ -1,4 +1,4 @@
-# Vulns
+# Vulnerabilities
 * [XSS](https://github.com/TairinySimeonato/WebAuditing/wiki/XSS)
 * [Open Redirection](https://github.com/TairinySimeonato/WebAuditing/wiki/Open-Redirection)
 * [CSRF/XSRF](https://github.com/TairinySimeonato/WebAuditing/wiki/CSRF)
@@ -41,28 +41,29 @@
 
 # Tools
 * Burp
-* Dir buster / dirb
+* Dir buster / dirb /dirsearch
 * nikto
 * sqlmap
 * hydra
 * nmap
+* wfuzz
+* dotdotpwn
 
 
 # Defense
 * Insufficient attack protection
 
 # Questions
-* What are the vulns classes?
-* How to find the vuln?
-* How to exploit?
-* How to mitigate?
+* What are the vulnerabilities classes?
+* How to find them?
+* How to exploit them?
+* How to mitigate them?
 
 
 # Virtual Host Enumeration
 * What is the target's hostname?
 * What are the target's domain?
 
-# Interview Questions
 
 # OWASP Top 10 2017
 * Injection*
