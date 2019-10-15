@@ -15,7 +15,7 @@
 * [Clickjacking](https://github.com/TairinySimeonato/WebAuditing/wiki/Clickjacking)
 
 * Security misconfiguration - TODO-  specific to the app
-* (Insecure storage/transmission of sensitive data](https://github.com/TairinySimeonato/WebAuditing/wiki/Insecure-storage-of-sensitive-data)
+* [Insecure storage/transmission of sensitive data](https://github.com/TairinySimeonato/WebAuditing/wiki/Insecure-storage-of-sensitive-data)
 * [Open Redirection](https://github.com/TairinySimeonato/WebAuditing/wiki/Open-Redirection)
 * [Denial of Service](https://github.com/TairinySimeonato/WebAuditing/wiki/Denial-of-Service)
 * [HTTP Request Smuggling](https://github.com/TairinySimeonato/WebAuditing/wiki/HTTP-Request-Smuggling)
