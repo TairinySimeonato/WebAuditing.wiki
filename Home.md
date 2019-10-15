@@ -18,7 +18,8 @@
 * [Open Redirection](https://github.com/TairinySimeonato/WebAuditing/wiki/Open-Redirection)
 * [Denial of Service](https://github.com/TairinySimeonato/WebAuditing/wiki/Denial-of-Service)
 * [HTTP Request Smuggling](https://github.com/TairinySimeonato/WebAuditing/wiki/HTTP-Request-Smuggling)
-* Directory listing
+* [Directory listing](https://github.com/TairinySimeonato/WebAuditing/wiki/Directory-Listing)
+https://portswigger.net/kb/issues/00600100_directory-listing
 * Using vulnerable components
 * [Deserialization](https://github.com/TairinySimeonato/WebAuditing/wiki/Deserialization)
 
