@@ -1,7 +1,6 @@
-Any web application that has a SQL database can be vulnerable to SQL injection attacks, if the user input isn't validated.
-Via client input, the attacker can injects a SQL statement and access the application's database. 
-This attack is more attach in older applications .  
-This attack is more attach in older applications that use PHP or ASP.
+* Any web application that has a SQL database can be vulnerable to SQL injection attacks, if the user input isn't validated.
+* Via client input, the attacker can injects a SQL statement and access the application's database. 
+* This attack is more common in older applications that use PHP or ASP.
 
 # Impacts
 
