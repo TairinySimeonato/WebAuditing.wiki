@@ -35,6 +35,8 @@
 # Sources
 * https://medium.com/swlh/ssrf-in-the-wild-e2c598900434
 * https://medium.com/@vickieli/bypassing-ssrf-protection-e111ae70727b
+* https://medium.com/@vickieli/intro-to-ssrf-f0a55c754f5a
+*https://medium.com/@vickieli/exploiting-ssrfs-b3a29dd7437
 * https://www.owasp.org/index.php/Server_Side_Request_Forgery
 * https://www.acunetix.com/blog/articles/server-side-request-forgery-vulnerability/
 * https://www.netsparker.com/blog/web-security/server-side-request-forgery-vulnerability-ssrf/
