@@ -34,6 +34,8 @@ ___________________________________________
 * Some applications need to keep information or status about each user for the duration of multiple requests
 * Session can identify the user on any subsequent requests and can apply appropriate security access controls, authorized access to the user private data, etc
 * Session can be implemented before and after a user is authenticated
+* After a authenticated session is established, the session ID (or token) is temporarily equivalent to the strongest authentication method used by the application ( such as credentials, fingerprint, etc)
+
 
 
 ### References
