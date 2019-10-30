@@ -1,5 +1,6 @@
+# Authentication
 
-# Registration Process
+### Registration Process
 
 * Password needs to be complex
   * minimum length
@@ -12,7 +13,7 @@
   * stored in database server (application server should be separate)
 * Web page should be HTTPS, not HTTP 
 
-# Login Process
+### Login Process
 
 * Do not transmit credentials or session cookies over HTTP
   * Secureflag - this flag prevents a cookie for being transmitted over HTTP
@@ -22,3 +23,18 @@
 * Session ID should not be submitted in GET request
 * Session timeout: If period of inactivity, website should expire your session
 * 2 factor authentication can improve security
+
+### References 
+* https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html
+___________________________________________
+
+# Session Management
+
+* A web session is a sequence of HTTP requests and responses related to the same client
+* Some applications need to keep information or status about each user for the duration of multiple requests
+* Session can identify the user on any subsequent requests and can apply appropriate security access controls, authorized access to the user private data, etc
+* Session can be implemented before and after a user is authenticated
+
+
+### References
+* https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html
