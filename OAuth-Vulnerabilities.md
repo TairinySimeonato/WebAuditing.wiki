@@ -13,3 +13,4 @@
 - References
 * https://tools.ietf.org/id/draft-ietf-oauth-security-topics-05.html
 * https://tools.ietf.org/html/rfc6819
+* https://www.owasp.org/images/d/d4/OWASP-NL_Chapter_Meeting201501015_OAuth_Jim_Manico.pdf
