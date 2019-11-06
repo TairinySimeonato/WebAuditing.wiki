@@ -31,6 +31,7 @@
 * [Same Origin Policy](https://github.com/TairinySimeonato/WebAuditing/wiki/Same-Origin-Policy)
 * [Access Control](https://github.com/TairinySimeonato/WebAuditing/wiki/Access-Control)
 
+### OAuth
 ### HTTP Headers
 * HTTP Methods
 * [HTTP Headers](https://github.com/TairinySimeonato/WebAuditing/wiki/HTTP-Headers)
