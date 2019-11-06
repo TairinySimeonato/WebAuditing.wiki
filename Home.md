@@ -30,10 +30,10 @@
 * [Same Origin Policy](https://github.com/TairinySimeonato/WebAuditing/wiki/Same-Origin-Policy)
 * [Access Control](https://github.com/TairinySimeonato/WebAuditing/wiki/Access-Control)
 
-### OAuth
+### OAuth Protocol
 * https://github.com/TairinySimeonato/WebAuditing/wiki/OAuth - in progress
 
-### HTTP Headers
+### HTTP Protocol
 * HTTP Methods
 * [HTTP Headers](https://github.com/TairinySimeonato/WebAuditing/wiki/HTTP-Headers)
 * [Cookies](https://github.com/TairinySimeonato/WebAuditing/wiki/Cookies)
