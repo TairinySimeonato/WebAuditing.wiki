@@ -23,7 +23,6 @@
 * [Directory listing](https://github.com/TairinySimeonato/WebAuditing/wiki/Directory-Listing)
 * Using vulnerable components
 * [Deserialization](https://github.com/TairinySimeonato/WebAuditing/wiki/Deserialization)
-* [OAuth Vulnerabilities](https://github.com/TairinySimeonato/WebAuditing/wiki/OAuth-Vulnerabilities) - In progress
 
 ### Security Policies
 * [CORS Violation](https://github.com/TairinySimeonato/WebAuditing/wiki/CORS-Violation)
@@ -32,6 +31,8 @@
 * [Access Control](https://github.com/TairinySimeonato/WebAuditing/wiki/Access-Control)
 
 ### OAuth
+* https://github.com/TairinySimeonato/WebAuditing/wiki/OAuth - in progress
+
 ### HTTP Headers
 * HTTP Methods
 * [HTTP Headers](https://github.com/TairinySimeonato/WebAuditing/wiki/HTTP-Headers)
