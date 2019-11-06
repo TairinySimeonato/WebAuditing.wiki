@@ -1,4 +1,4 @@
-# WebApp Testing Methodology [TODO]
+### [WebApp Pentest Methodology](https://github.com/TairinySimeonato/WebAuditing/wiki/WebApp-Pentest-Methodology)
 
 # Vulnerabilities
 * [XSS](https://github.com/TairinySimeonato/WebAuditing/wiki/XSS)
