@@ -1,6 +1,6 @@
 ### [WebApp Pentest Methodology](https://github.com/TairinySimeonato/WebAuditing/wiki/WebApp-Pentest-Methodology)
 
-# Vulnerabilities
+### Vulnerabilities
 * [XSS](https://github.com/TairinySimeonato/WebAuditing/wiki/XSS)
 * [Open Redirection](https://github.com/TairinySimeonato/WebAuditing/wiki/Open-Redirection)
 * [CSRF/XSRF](https://github.com/TairinySimeonato/WebAuditing/wiki/CSRF)
@@ -25,20 +25,20 @@
 * [Deserialization](https://github.com/TairinySimeonato/WebAuditing/wiki/Deserialization)
 * [OAuth Vulnerabilities](https://github.com/TairinySimeonato/WebAuditing/wiki/OAuth-Vulnerabilities) - In progress
 
-# Security Policies
+### Security Policies
 * [CORS Violation](https://github.com/TairinySimeonato/WebAuditing/wiki/CORS-Violation)
 * [Content Security Policy](https://github.com/TairinySimeonato/WebAuditing/wiki/Content-Security-Policy)
 * [Same Origin Policy](https://github.com/TairinySimeonato/WebAuditing/wiki/Same-Origin-Policy)
 * [Access Control](https://github.com/TairinySimeonato/WebAuditing/wiki/Access-Control)
 
-# HTTP Headers
+### HTTP Headers
 * HTTP Methods
 * [HTTP Headers](https://github.com/TairinySimeonato/WebAuditing/wiki/HTTP-Headers)
 * [Cookies](https://github.com/TairinySimeonato/WebAuditing/wiki/Cookies)
 * HTTP Headers Attacks
 
 
-# Tools
+### Tools
 * Burp
 * Dir buster / dirb /dirsearch
 * nikto
@@ -48,23 +48,7 @@
 * wfuzz
 * dotdotpwn
 
-
-# Defense
-* Insufficient attack protection
-
-# Questions
-* What are the vulnerabilities classes?
-* How to find them?
-* How to exploit them?
-* How to mitigate them?
-
-
-# Virtual Host Enumeration
-* What is the target's hostname?
-* What are the target's domain?
-
-
-# OWASP Top 10 2017
+### OWASP Top 10 2017
 * Injection*
 * Broken Authentication*
 * Sensitive Data Exposure
@@ -78,7 +62,7 @@
 
 https://www.owasp.org/images/7/72/OWASP_Top_10-2017_%28en%29.pdf.pdf
 
-# Resources
+### Resources
 * https://www.owasp.org/index.php/OWASP_Vulnerable_Web_Applications_Directory_Project
 * https://microcorruption.com/ 
 * https://google-gruyere.appspot.com/
