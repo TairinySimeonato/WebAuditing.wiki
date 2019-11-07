@@ -1,11 +1,11 @@
-# What is CORS?
+### What is CORS?
 
 * CORS allows a website to access resources in other websites. 
 * CORS uses HTTP headers to tell browser to let a page have permission to access selected content from another domain.
 * CORS is a mechanism that allows restricted resources on a website to be requested from another domain. 
 * CORS define a way which browser and server can interact to determine wether or not it is safe to allow the cross origin request.
 
-# Relevant HTTP headers
+### Relevant HTTP headers
 
 **Request**
 * Origin
@@ -20,14 +20,15 @@
 * Access-Control-Allow-Methods
 * Access-Control-Allow-Header
 
-# What does a wildcard (*) CORS policy allows an attacker to do?
+### What does a wildcard (*) CORS policy allows an attacker to do?
 * If you validate the website has a wildcard for CORS, you can change the value of Origin in the request to an attacker controlled website. 
 * If backend server code has something like ```*example.com```, it should enable cross origin between all the subdomains of example.com. However, if the attacker possesses an website called ```attackerexample.com```, this would accepted as well.
 * Using XSS  
 
-# Wildcard CORS policy
+### Wildcard CORS policy
 A wildcard same-origin policy is appropriately used when a page or API response is considered completely public content and it is intended to be accessible to everyone. 
-# How CORS works?
+
+### How CORS works?
 
 1. Browser sends a OPTIONS request with ```Origin``` HTTP header, which value is going to be the parent domain.
 For example, if ```www.test.com``` wants to access data in ```www.example.com```, the Origin HTTP header sent to ```www.example.com``` would be : 
@@ -59,7 +60,7 @@ Victim
 
   * Wildcard CORS vs CSRF - TODO
 
-# Resources
+### Resources
 * liveoverflow [CSRF + same origin policy](https://www.youtube.com/watch?v=KaEj_qZgiKY)
 * https://en.wikipedia.org/wiki/List_of_HTTP_header_fields
 * https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS
