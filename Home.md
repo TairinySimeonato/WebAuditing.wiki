@@ -31,7 +31,7 @@
 * [Access Control](https://github.com/TairinySimeonato/WebAuditing/wiki/Access-Control)
 
 ### OAuth Protocol
-* https://github.com/TairinySimeonato/WebAuditing/wiki/OAuth - in progress
+* [OAuth](https://github.com/TairinySimeonato/WebAuditing/wiki/OAuth) - in progress
 
 ### HTTP Protocol
 * HTTP Methods
