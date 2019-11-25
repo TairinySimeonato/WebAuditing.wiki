@@ -18,9 +18,27 @@ OAuth has 4 different roles:
 ![](https://www.researchgate.net/profile/Gianluigi_Ferrari/publication/279063057/figure/fig5/AS:391776062984203@1470418100803/Interaction-between-the-four-roles-of-the-OAuth-protocol-flow.png)
 
 ### OAuth Tokens
+* The resource server needs a token from the client application in order to allow the client to access user resources. 
+* The authorization server is responsible to issue this token as a random string. 
+* There are two types of tokens: access tokens and refresh tokens:
 
+* **Access tokens**: * This token allows a 3rd party application to access user data on a resource server. 
+* This is sent by the client (3rd party app) either as a URL parameter or a HTTP request header to the resource server. 
+* This token should have an expiration date and should not be leaked.
+* This token can be used to limit the scope of what the client can access. 
+* The user should be warned of what permissions an application is request and the user will decide if they can proceed or not. 
+* Access tokens are used by applications to make API requests in behalf of a user. It basically represents the power an application has in accessing user information. 
+* This value should be confidential both in transit and storage. Only the client, authorization server, and the resource server should have access to the access token. 
+* The token should be only used over HTTPS communication. 
+* The access token should be short lived and refresh tokens should be long lived. 
+
+### OAuth Grant types
 
 ### Reports (migrate this to oauth security page)
+https://www.oauth.com/oauth2-servers/access-tokens/access-token-lifetime/
+https://www.oauth.com/oauth2-servers/access-tokens/
+
+- topics: oauth tokens security, csrf, redirection, mix up
 * https://hackerone.com/reports/405100
 * https://bit.ly/2rcz2wj
 * https://medium.com/@Jacksonkv22/oauth-misconfiguration-lead-to-complete-account-takeover-c8e4e89a96a
