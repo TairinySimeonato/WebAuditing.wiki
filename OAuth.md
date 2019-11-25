@@ -91,19 +91,14 @@ code=Yzk5ZDczMzRlNDEwY
 &client_id=mRkZGFjM
 &client_secret=ZGVmMjMz
 ```
-The authorization server will respond with 
-
+The authorization server will respond with:
 ```
-The authorization server validates the request and responds with an access token and optional refresh token in case the access token expires.
-Response:
-
 {
   "access_token": "AYjcyMzY3ZDhiNmJkNTY",
   "refresh_token": "RjY2NjM5NzA2OWJjuE7c",
   "token_type": "bearer",
   "expires": 3600
 }
-
 ``` 
 Now the application is authorized to use user's information, limited to the scope of access.  It may use the token to access the user’s account via the service API until the token expires or is revoked. If a refresh token was issued, it may be used to request new access tokens if the original token has expired.
 
