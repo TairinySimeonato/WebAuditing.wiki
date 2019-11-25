@@ -70,6 +70,7 @@ where:
 When the user clicks the link, they need to log in in the resource server to authenticate their identity.  The user can auhthorize or deny the client to access their account. The server will let the user know what permissions the client is requesting. In the example above, Quora is asking permission for viewing email addresses, profile info and managing contacts from zgrossbart gmail account. If the user approves the request, they will be redirected back to the app along with the auth code and state parameters.
 
 **3) The service redirects the user back to the client and the client receives the authorization code**
+
 The service redirects the user back to the client that made the request. The redirect will include a “code”, which is the authorization code in the URL and the original “state” value.
 
 ```
@@ -106,7 +107,7 @@ Response:
 ``` 
 Now the application is authorized to use user's information, limited to the scope of access.  It may use the token to access the user’s account via the service API until the token expires or is revoked. If a refresh token was issued, it may be used to request new access tokens if the original token has expired.
 
-# Implicit grant flow
+## Implicit grant flow
 
 
 # Reports (migrate this to oauth security page)
