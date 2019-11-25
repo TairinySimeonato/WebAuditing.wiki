@@ -64,9 +64,9 @@ where:
 * **redirect_url**: this is an optional parameter, however is highly recommended. This is the URL where you want the user to be redirected after the authorization is complete. This must match the redirect URL that you have previously registered with the auth server.
 
 **2)  User Authorizes Application**
-![](https://developer.box.com/static/a5ff0003885016ee36c12541f5eb5878/d1946/oauth2-grant.png)
+![](https://cloud.netlifyusercontent.com/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/f51e0026-51da-4347-bd7a-8931262eb112/6-quora-auth-preview-opt.png)
 
-When the user clicks the link, they need to log in in the resource server to authenticate their identity.  The user can auhthorize or deny the client to access their account.
+When the user clicks the link, they need to log in in the resource server to authenticate their identity.  The user can auhthorize or deny the client to access their account. The server will let the user know what permissions the client is requesting. In the example above, Quora is aking permission for viewing email addresses, profile info and managing contacts from zgrossbart gmail account. 
 
 # Reports (migrate this to oauth security page)
 https://www.oauth.com/oauth2-servers/access-tokens/access-token-lifetime/
