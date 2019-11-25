@@ -40,7 +40,7 @@ OAuth has 4 different roles:
 
 * The authorization code is a temporary code that the client (3rd party app) exchanges for an access token. The authorization server is responsible for giving the code and the user will be prompted with what information is being requested by the client, and they can allow or block the request. When a user authorizes a certain client to access their information, they are redirected back to the client with a code in the URL. The client then changes the code to an access token. During the request for an access token, the request is authenticated with the client secret. This decreases the risk of a malicious attacker to intercept the authorization code and use it in their behalf. The users will never see the access tokens, so this is the safest way to return the token to the client.
 
-
+![](https://docs.wso2.com/download/attachments/92523215/OAuth%20grant%20types%20-%20AuthorizationCode%20%281%29.png?version=1&modificationDate=1515735103000&api=v2)
 ### Reports (migrate this to oauth security page)
 https://www.oauth.com/oauth2-servers/access-tokens/access-token-lifetime/
 https://www.oauth.com/oauth2-servers/access-tokens/
