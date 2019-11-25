@@ -36,7 +36,7 @@ OAuth has 4 different roles:
 4)	Resource owner password credentials flow
 5)	Refresh token flow
 
-## **Authorization Code Grant Flow**
+### **Authorization Code Grant Flow**
 
 * The authorization code is a temporary code that the client (3rd party app) exchanges for an access token. The authorization server is responsible for giving the code and the user will be prompted with what information is being requested by the client, and they can allow or block the request. When a user authorizes a certain client to access their information, they are redirected back to the client with a code in the URL. The client then changes the code to an access token. During the request for an access token, the request is authenticated with the client secret. This decreases the risk of a malicious attacker to intercept the authorization code and use it in their behalf. The users will never see the access tokens, so this is the safest way to return the token to the client.
 
