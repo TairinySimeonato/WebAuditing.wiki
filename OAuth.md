@@ -103,16 +103,18 @@ The authorization server will respond with:
 Now the application is authorized to use user's information, limited to the scope of access.  It may use the token to access the user’s account via the service API until the token expires or is revoked. If a refresh token was issued, it may be used to request new access tokens if the original token has expired.
 
 **When to use the Authorization Code flow?**
-This flow is best used in web and mobile applications. This flow provides an extra step of exchanging the auth code for an access token as an extra security layer, unlike the implicit flow, which doesn't  have this feature. The authorization code flow should be used with a PKCE extension. Whithout the PKCE, the application is susceptible to interception attacks. 
+This flow is best used in web and mobile applications. This flow provides an extra step of exchanging the auth code for an access token as an extra security layer, unlike the implicit flow, which doesn't  have this feature. The authorization code flow should be used with a PKCE extension. Whithout the PKCE, the application is susceptible to authorization code interception attacks. 
 
 ## Implicit grant flow
+
+![](https://assets.digitalocean.com/articles/oauth/implicit_flow.png)
 
 
 # Reports (migrate this to oauth security page)
 https://www.oauth.com/oauth2-servers/access-tokens/access-token-lifetime/
 https://www.oauth.com/oauth2-servers/access-tokens/
 
-- topics: oauth tokens security, csrf, redirection, mix up
+- topics: oauth tokens security, csrf, redirection, mix up, interception attacks
 * https://hackerone.com/reports/405100
 * https://bit.ly/2rcz2wj
 * https://medium.com/@Jacksonkv22/oauth-misconfiguration-lead-to-complete-account-takeover-c8e4e89a96a
