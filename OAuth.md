@@ -64,9 +64,32 @@ where:
 * **redirect_url**: this is an optional parameter, however is highly recommended. This is the URL where you want the user to be redirected after the authorization is complete. This must match the redirect URL that you have previously registered with the auth server.
 
 **2)  User Authorizes Application**
+
 ![](https://cloud.netlifyusercontent.com/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/f51e0026-51da-4347-bd7a-8931262eb112/6-quora-auth-preview-opt.png)
 
-When the user clicks the link, they need to log in in the resource server to authenticate their identity.  The user can auhthorize or deny the client to access their account. The server will let the user know what permissions the client is requesting. In the example above, Quora is aking permission for viewing email addresses, profile info and managing contacts from zgrossbart gmail account. 
+When the user clicks the link, they need to log in in the resource server to authenticate their identity.  The user can auhthorize or deny the client to access their account. The server will let the user know what permissions the client is requesting. In the example above, Quora is asking permission for viewing email addresses, profile info and managing contacts from zgrossbart gmail account. If the user approves the request, they will be redirected back to the app along with the auth code and state parameters.
+
+** 3) The service redirects the user back to the client and the client receives the authorization code**
+The service redirects the user back to the client that made the request. The redirect will include a “code”, which is the authorization code in the URL and the original “state” value.
+
+```
+https://example-app.com/cb?code=Yzk5ZDczMzRlNDEwY&state=5ca75bd30
+```
+
+** 4) The client changes the authorization code for an access token**
+
+The application requests an access token from the resource server, by inserting the authorization code with authentication details to the API token endpoint. The client uses the authorization code to get an access token by making a POST request to the authorization server, as seen below:
+
+```
+POST /oauth/token HTTP/1.1
+Host: authorization-server.com
+ 
+code=Yzk5ZDczMzRlNDEwY
+&grant_type=code
+&redirect_uri=https://example-app.com/cb
+&client_id=mRkZGFjM
+&client_secret=ZGVmMjMz
+```
 
 # Reports (migrate this to oauth security page)
 https://www.oauth.com/oauth2-servers/access-tokens/access-token-lifetime/
