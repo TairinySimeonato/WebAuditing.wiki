@@ -64,6 +64,9 @@ where:
 * **redirect_url**: this is an optional parameter, however is highly recommended. This is the URL where you want the user to be redirected after the authorization is complete. This must match the redirect URL that you have previously registered with the auth server.
 
 **2)  User Authorizes Application**
+![](https://developer.box.com/static/a5ff0003885016ee36c12541f5eb5878/d1946/oauth2-grant.png)
+
+When the user clicks the link, they need to log in in the resource server to authenticate their identity.  The user can auhthorize or deny the client to access their account.
 
 # Reports (migrate this to oauth security page)
 https://www.oauth.com/oauth2-servers/access-tokens/access-token-lifetime/
