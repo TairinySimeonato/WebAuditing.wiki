@@ -43,11 +43,25 @@ OAuth has 4 different roles:
 
 See the detailed steps below:
 
-**1) Authorization code link**
+## **1) Authorization code link**
 
 Firstly, the user is given an authorization link that looks like this: 
-```https://authorization-server.com/v1/oauth/authorize?response_type=code&client_id=CLIENT_ID&redirect_uri=CALLBACK_URL&scope=read```
 
+```
+https://authorization-server.com/oauth/authorize
+?client_id=a33c21ed
+&response_type=code
+&state=58975bd30
+&redirect_uri=https%3A%2F%2Fexample-app.com%2Fauth
+```
+
+where:
+
+* **https://authorization-server.com/v1/oauth/authorize** : is the API authorization endpoint
+* **client_id** : application identifier. When a developer register the application, a client_id is received from the authorization server
+* **response_type=code**: the value 'code' indicates that you want an authorization code as the response
+* **state**: this parameter is recommended and has two purposes. It works as a session key by including the state parameter in the redirect and persisting data between auth server and the user and also protects against CSRF attacks. When the user is redirected back to the application the state parameter should match the original value, this way an attacker won't be able to intercept the traffic.
+* **redirect_url**: this is an optional parameter, however is highly recommended. This is the URL where you want the user to be redirected after the authorization is complete. This must match the redirect URL that you have previously registered with the auth server.
 
 ### Reports (migrate this to oauth security page)
 https://www.oauth.com/oauth2-servers/access-tokens/access-token-lifetime/
