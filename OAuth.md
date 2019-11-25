@@ -1,4 +1,4 @@
-### What is OAuth?
+# What is OAuth?
 
 * OAuth is an authorization protocol that allows a user’s account information to be used by a third-party service, such as Facebook or Google, without the user typing the password. 
 * OAuth provides an access token that allows some user information to be shared with the service. This data can be username, date of birth and profile picture, for example. 
@@ -8,7 +8,7 @@
 * Because any application can access some user data (some sensitive data too), the Authorization Server needs to give the application an access token beforehand. 
 * OAuth can also be used for authentication, however it needs to be carefully implemented, since it can be very easy to commit mistakes.
 
-### OAuth Roles
+# OAuth Roles
 OAuth has 4 different roles:
 * **Authorization Server** – the server that authorizes user information to be shared with a 3rd party application (client). Responsible to issue access token to the client. Example: Google
 * **Resource Server** – server that hosts protected resources. Example: Gmail
@@ -17,7 +17,7 @@ OAuth has 4 different roles:
 
 ![](https://www.researchgate.net/profile/Gianluigi_Ferrari/publication/279063057/figure/fig5/AS:391776062984203@1470418100803/Interaction-between-the-four-roles-of-the-OAuth-protocol-flow.png)
 
-### OAuth Tokens
+# OAuth Tokens
 * The resource server needs a token from the client application in order to allow the client to access user resources. 
 * The authorization server is responsible to issue this token as a random string. 
 * There are two types of tokens: access tokens and refresh tokens:
@@ -27,7 +27,7 @@ OAuth has 4 different roles:
 
 * **Refresh tokens** : This token is issued with the access token, but it is not sent in every request. This token Is used when an access token expires so the session can keep alive. The lifetime of this token is longer than the access token. This refresh token is used to generate a new access token. A user needs a refresh token when the user accesses a resource for the first time, or the previous access token got expired. They should not be leaked, and they can be revoked by the authorization server. Implicit grant flow can’t use a refresh token (we’ll talk about this later). A single page app should never receive a refresh token, because usually single page apps use the implicit grant flow. 
 
-### OAuth Grant Types
+# OAuth Grant Types
 
 * There are 5 different grant types:
 1)	Authorization code flow
@@ -36,14 +36,14 @@ OAuth has 4 different roles:
 4)	Resource owner password credentials flow
 5)	Refresh token flow
 
-### **Authorization Code Grant Flow**
+## **Authorization Code Grant Flow**
 
 * The authorization code is a temporary code that the client (3rd party app) exchanges for an access token. The authorization server is responsible for giving the code and the user will be prompted with what information is being requested by the client, and they can allow or block the request. When a user authorizes a certain client to access their information, they are redirected back to the client with a code in the URL. The client then changes the code to an access token. During the request for an access token, the request is authenticated with the client secret. This decreases the risk of a malicious attacker to intercept the authorization code and use it in their behalf. The users will never see the access tokens, so this is the safest way to return the token to the client.It is recommended that all clients use the PKCE (Proof Key for Code Exchange) extension with this flow as well to provide better security.
 ![](https://docs.wso2.com/download/attachments/92523215/OAuth%20grant%20types%20-%20AuthorizationCode%20%281%29.png?version=1&modificationDate=1515735103000&api=v2)
 
 See the detailed steps below:
 
-## **1) Authorization code link**
+**1) Authorization code link**
 
 Firstly, the user is given an authorization link that looks like this: 
 
@@ -63,7 +63,9 @@ where:
 * **state**: this parameter is recommended and has two purposes. It works as a session key by including the state parameter in the redirect and persisting data between auth server and the user and also protects against CSRF attacks. When the user is redirected back to the application the state parameter should match the original value, this way an attacker won't be able to intercept the traffic.
 * **redirect_url**: this is an optional parameter, however is highly recommended. This is the URL where you want the user to be redirected after the authorization is complete. This must match the redirect URL that you have previously registered with the auth server.
 
-### Reports (migrate this to oauth security page)
+**2)  User Authorizes Application**
+
+# Reports (migrate this to oauth security page)
 https://www.oauth.com/oauth2-servers/access-tokens/access-token-lifetime/
 https://www.oauth.com/oauth2-servers/access-tokens/
 
@@ -73,7 +75,7 @@ https://www.oauth.com/oauth2-servers/access-tokens/
 * https://medium.com/@Jacksonkv22/oauth-misconfiguration-lead-to-complete-account-takeover-c8e4e89a96a
 
 
-### References
+# References
 * https://tools.ietf.org/id/draft-ietf-oauth-security-topics-05.html
 * https://tools.ietf.org/html/rfc6819
 * https://www.owasp.org/images/d/d4/OWASP-NL_Chapter_Meeting201501015_OAuth_Jim_Manico.pdf
