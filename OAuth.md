@@ -22,17 +22,20 @@ OAuth has 4 different roles:
 * The authorization server is responsible to issue this token as a random string. 
 * There are two types of tokens: access tokens and refresh tokens:
 
-* **Access tokens**: * This token allows a 3rd party application to access user data on a resource server. 
-* This is sent by the client (3rd party app) either as a URL parameter or a HTTP request header to the resource server. 
-* This token should have an expiration date and should not be leaked.
-* This token can be used to limit the scope of what the client can access. 
-* The user should be warned of what permissions an application is request and the user will decide if they can proceed or not. 
-* Access tokens are used by applications to make API requests in behalf of a user. It basically represents the power an application has in accessing user information. 
-* This value should be confidential both in transit and storage. Only the client, authorization server, and the resource server should have access to the access token. 
-* The token should be only used over HTTPS communication. 
-* The access token should be short lived and refresh tokens should be long lived. 
+* **Access tokens**: This token allows a 3rd party application to access user data on a resource server. This is sent by the client (3rd party app) either as a URL parameter or a HTTP request header to the resource server. This token should have an expiration date and should not be leaked. This token can be used to limit the scope of what the client can access. 
+ The user should be warned of what permissions an application is request and the user will decide if they can proceed or not. Access tokens are used by applications to make API requests in behalf of a user. It basically represents the power an application has in accessing user information. This value should be confidential both in transit and storage. Only the client, authorization server, and the resource server should have access to the access token. The token should be only used over HTTPS communication. The access token should be short lived and refresh tokens should be long lived. 
 
-### OAuth Grant types
+* **Refresh tokens** : This token is issued with the access token, but it is not sent in every request. This token Is used when an access token expires so the session can keep alive. The lifetime of this token is longer than the access token. This refresh token is used to generate a new access token. A user needs a refresh token when the user accesses a resource for the first time, or the previous access token got expired. They should not be leaked, and they can be revoked by the authorization server. Implicit grant flow can’t use a refresh token (we’ll talk about this later). A single page app should never receive a refresh token, because usually single page apps use the implicit grant flow. 
+
+### OAuth Grant Types
+
+* There are 5 different grant types:
+1)	Authorization code flow
+2)	Implicit flow
+3)	Client credentials flow
+4)	Resource owner password credentials flow
+5)	Refresh token flow
+
 
 ### Reports (migrate this to oauth security page)
 https://www.oauth.com/oauth2-servers/access-tokens/access-token-lifetime/
@@ -49,4 +52,7 @@ https://www.oauth.com/oauth2-servers/access-tokens/
 * https://tools.ietf.org/html/rfc6819
 * https://www.owasp.org/images/d/d4/OWASP-NL_Chapter_Meeting201501015_OAuth_Jim_Manico.pdf
 * https://ldapwiki.com/wiki/OAuth%202.0%20Vulnerabilities
+* https://medium.com/@bantic/more-oauth-2-0-surprises-the-refresh-token-1831d71f4af6
+* https://www.oauth.com/oauth2-servers/access-tokens/refreshing-access-tokens/
+* https://auth0.com/learn/refresh-tokens/
 
