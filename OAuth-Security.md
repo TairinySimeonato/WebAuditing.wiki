@@ -1,6 +1,6 @@
 # Protect Redirect-Based Flow
 
-* clients should avoid forwarding the user's browser to a page gotten from a url parameter
+* clients should avoid forwarding the user's browser to a page obtained from a URL parameter
 * clients must prevent CSRF
 * Each auth response should be accepted only once
 * state parameter should be random and unique (acts like a csrf token)
