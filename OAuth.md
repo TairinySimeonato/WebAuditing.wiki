@@ -173,7 +173,12 @@ grant_type=client_credentials&client_id={your_client_id}&client_secret={your_cli
 ## Refresh token flow
 
 ![](https://i.stack.imgur.com/BPJjA.png)
-A client application presents a refresh token to a token endpoint and gets a new access token.
+* A client application presents a refresh token to a token endpoint and gets a new access token.
+* to obtain a new access token, the client will perform a POST request to the authorization server with the following parameters:
+    * grant_type=refresh_token
+    * refresh_token=xxxxxxxxxxx
+    * client_id=xxxxxxxxxx
+    * client_secret=xxxxxxxxxx
 
 # Reports (migrate this to oauth security page)
 https://www.oauth.com/oauth2-servers/access-tokens/access-token-lifetime/
@@ -201,5 +206,6 @@ https://www.oauth.com/oauth2-servers/access-tokens/
 * https://developer.okta.com/blog/2018/05/24/what-is-the-oauth2-implicit-grant-type
 * https://docs.microsoft.com/en-us/linkedin/shared/authentication/client-credentials-flow
 * https://www.oreilly.com/library/view/getting-started-with/9781449317843/ch04.html
+* https://www.oauth.com/oauth2-servers/making-authenticated-requests/refreshing-an-access-token/
 
 
