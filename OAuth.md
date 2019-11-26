@@ -108,7 +108,16 @@ This flow is best used in web and mobile applications. This flow provides an ext
 ## Implicit grant flow
 
 ![](https://assets.digitalocean.com/articles/oauth/implicit_flow.png)
-* used for single page
+* used best for single page apps (SPA)
+* SPAs are Web apps that load a single HTML page and dynamically update that page as the user interacts with the app
+* In this flow, there is no code exchange and the access token is returned to the client immediately
+* SPas are unable to securely store information such as the client secret.
+* The issued tokens are short lived and refresh tokens are not available in this flow
+* Implicit flows are rarely necessary in real life, since SPAs can also use the authoritization code flow
+* For a  SPA to use the authorization code flow, it needs to make a POST request to the auth server. If the auth server is in a different domain, the server will need to set CORS to attend this situation. If the CORS does not allow it, then the client can use the implicit flow
+* The state parameter must be used and the redirect URL needs to be restricted to trusted clients.
+
+
 ## Client credentials flow
 
 ## Resource owner password credentials flow
