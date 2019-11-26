@@ -32,7 +32,7 @@
 
 ### OAuth Protocol
 * [OAuth](https://github.com/TairinySimeonato/WebAuditing/wiki/OAuth) - in progress
-* OAuth Security
+* [OAuth Security](https://github.com/TairinySimeonato/WebAuditing/wiki/OAuth-Security)
 
 ### HTTP Protocol
 * HTTP Methods
