@@ -151,6 +151,25 @@ grant_type=client_credentials&client_id={your_client_id}&client_secret={your_cli
 
 ## Resource owner password credentials flow
 
+![](https://www.oreilly.com/library/view/getting-started-with/9781449317843/httpatomoreillycomsourceoreillyimages986441.png)
+
+* This flow allows exchanging the username and password of a user for an access token and, optionally, a refresh token. 
+* This flow has significantly different security properties the user’s password is accessible to the application. This requires strong trust of the application by the user.
+* It is recommended only for first-party “official” applications released by the API provider
+
+**Step by step**
+
+* Ask the user for their credentials
+* Exchange the credentials for an access token by performing a  POST request to the auth server containing the following parameters:
+     * grant_type="password"
+     * scope : optional
+     * client_id : optional
+     * client_secret
+     * username
+     * password
+* Call the API
+        
+
 ## Refresh token flow
 
 # Reports (migrate this to oauth security page)
@@ -178,4 +197,6 @@ https://www.oauth.com/oauth2-servers/access-tokens/
 * https://auth0.com/docs/flows/concepts/implicit
 * https://developer.okta.com/blog/2018/05/24/what-is-the-oauth2-implicit-grant-type
 * https://docs.microsoft.com/en-us/linkedin/shared/authentication/client-credentials-flow
+* https://www.oreilly.com/library/view/getting-started-with/9781449317843/ch04.html
+
 
