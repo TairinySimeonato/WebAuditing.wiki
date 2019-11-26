@@ -9,6 +9,8 @@
 * https://hackerone.com/reports/405100
 * https://bit.ly/2rcz2wj
 * https://medium.com/@Jacksonkv22/oauth-misconfiguration-lead-to-complete-account-takeover-c8e4e89a96a
+* https://ngailong.wordpress.com/2017/08/07/uber-login-csrf-open-redirect-account-takeover/
+* https://www.arneswinnen.net/2017/06/authentication-bypass-on-airbnb-via-oauth-tokens-theft/
 
 # References
 * https://tools.ietf.org/id/draft-ietf-oauth-security-topics-05.html
