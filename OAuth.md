@@ -172,6 +172,9 @@ grant_type=client_credentials&client_id={your_client_id}&client_secret={your_cli
 
 ## Refresh token flow
 
+![](https://i.stack.imgur.com/BPJjA.png)
+A client application presents a refresh token to a token endpoint and gets a new access token.
+
 # Reports (migrate this to oauth security page)
 https://www.oauth.com/oauth2-servers/access-tokens/access-token-lifetime/
 https://www.oauth.com/oauth2-servers/access-tokens/
