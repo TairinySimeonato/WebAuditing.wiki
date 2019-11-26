@@ -2,9 +2,12 @@
 
 * clients should avoid forwarding the user's browser to a page obtained from a URL parameter
 * clients must prevent CSRF
-* Each auth response should be accepted only once
+* Each authorization response should be accepted only once
 * state parameter should be random and unique (acts like a csrf token)
-
+* client should have least privileges possible within an user's  account
+* connection should be over https and end to end TLS
+* 307 redirect 
+* Session fixation: A web application authenticates a user without first invalidating the existing session, thereby continuing to use the session already associated with the user. An attacker is able to force a known session identifier on a user so that, once the user authenticates, the attacker has access to the authenticated session.
 # Reports 
 * https://hackerone.com/reports/405100
 * https://bit.ly/2rcz2wj
