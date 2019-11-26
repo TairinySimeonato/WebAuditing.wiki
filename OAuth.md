@@ -108,7 +108,7 @@ This flow is best used in web and mobile applications. This flow provides an ext
 ## Implicit grant flow
 
 ![](https://assets.digitalocean.com/articles/oauth/implicit_flow.png)
-
+* used for single page
 ## Client credentials flow
 
 ## Resource owner password credentials flow
@@ -136,5 +136,6 @@ https://www.oauth.com/oauth2-servers/access-tokens/
 
 * https://developer.okta.com/blog/2018/04/10/oauth-authorization-code-grant-type
 * https://tools.ietf.org/html/rfc7636
+* https://auth0.com/docs/flows/concepts/implicit
 
 
