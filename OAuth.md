@@ -127,7 +127,25 @@ This flow is best used in web and mobile applications. This flow provides an ext
 
 ![](https://cdn.auth0.com/docs/media/articles/api-auth/client-credentials-grant.png)
 
-*
+* Used when applications request an access token to access their own resources, not for a user.
+* The client can request an access token using only its client credentials (or other supported means of authentication) when the client is requesting access to the protected resources under its control
+* The client credentials grant type MUST only be used by confidential clients.
+* The following steps are the following:
+    * Get the client  id: Each application is assigned a unique Client ID (also known as Consumer key or API key) and 
+      Client Secret.
+    * Generate an access token via POST request and the response will return an access token
+```
+POST /oauth/v2/accessToken HTTP/1.1
+Host: www.linkedin.com
+Content-Type: application/x-www-form-urlencoded
+
+grant_type=client_credentials&client_id={your_client_id}&client_secret={your_client_secret}
+```
+    * make API requests including an Authorization header with your token
+* The following parameters are included in the request:
+    * grant_type: required parameter. The value must be set to "client_credentials"
+    * scope: optional. 
+    * client authentication: required. This is divided in "client_id" and "client_secret" parameters or these values can be lcoated in the HTTP basic auth header. 
 
 ## Resource owner password credentials flow
 
@@ -151,10 +169,11 @@ https://www.oauth.com/oauth2-servers/access-tokens/
 * https://medium.com/@bantic/more-oauth-2-0-surprises-the-refresh-token-1831d71f4af6
 * https://www.oauth.com/oauth2-servers/access-tokens/refreshing-access-tokens/
 * https://auth0.com/learn/refresh-tokens/
-
+* https://tools.ietf.org/html/rfc6749#section-4.4
+* https://www.oauth.com/oauth2-servers/single-page-apps/#implicit
 * https://developer.okta.com/blog/2018/04/10/oauth-authorization-code-grant-type
 * https://tools.ietf.org/html/rfc7636
 * https://auth0.com/docs/flows/concepts/implicit
 * https://developer.okta.com/blog/2018/05/24/what-is-the-oauth2-implicit-grant-type
-
+* https://docs.microsoft.com/en-us/linkedin/shared/authentication/client-credentials-flow
 
