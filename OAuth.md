@@ -141,11 +141,13 @@ Content-Type: application/x-www-form-urlencoded
 
 grant_type=client_credentials&client_id={your_client_id}&client_secret={your_client_secret}
 ```
+    
     * make API requests including an Authorization header with your token
+
 * The following parameters are included in the request:
     * grant_type: required parameter. The value must be set to "client_credentials"
     * scope: optional. 
-    * client authentication: required. This is divided in "client_id" and "client_secret" parameters or these values can be lcoated in the HTTP basic auth header. 
+    * client authentication: required. This is divided in "client_id" and "client_secret" parameters or these values can be located in the HTTP basic auth header. 
 
 ## Resource owner password credentials flow
 
