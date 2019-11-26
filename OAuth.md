@@ -109,6 +109,11 @@ This flow is best used in web and mobile applications. This flow provides an ext
 
 ![](https://assets.digitalocean.com/articles/oauth/implicit_flow.png)
 
+## Client credentials flow
+
+## Resource owner password credentials flow
+
+## Refresh token flow
 
 # Reports (migrate this to oauth security page)
 https://www.oauth.com/oauth2-servers/access-tokens/access-token-lifetime/
@@ -128,4 +133,8 @@ https://www.oauth.com/oauth2-servers/access-tokens/
 * https://medium.com/@bantic/more-oauth-2-0-surprises-the-refresh-token-1831d71f4af6
 * https://www.oauth.com/oauth2-servers/access-tokens/refreshing-access-tokens/
 * https://auth0.com/learn/refresh-tokens/
+
+* https://developer.okta.com/blog/2018/04/10/oauth-authorization-code-grant-type
+* https://tools.ietf.org/html/rfc7636
+
 
