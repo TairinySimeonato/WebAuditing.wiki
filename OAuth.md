@@ -125,6 +125,10 @@ This flow is best used in web and mobile applications. This flow provides an ext
 
 ## Client credentials flow
 
+![](https://cdn.auth0.com/docs/media/articles/api-auth/client-credentials-grant.png)
+
+*
+
 ## Resource owner password credentials flow
 
 ## Refresh token flow
