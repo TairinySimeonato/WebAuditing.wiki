@@ -116,6 +116,11 @@ This flow is best used in web and mobile applications. This flow provides an ext
 * Implicit flows are rarely necessary in real life, since SPAs can also use the authoritization code flow
 * For a  SPA to use the authorization code flow, it needs to make a POST request to the auth server. If the auth server is in a different domain, the server will need to set CORS to attend this situation. If the CORS does not allow it, then the client can use the implicit flow
 * The state parameter must be used and the redirect URL needs to be restricted to trusted clients.
+* The Implicit Grant flow starts out by creating a link and directing the user’s browser to that URL. 
+* The flow has the following steps:
+     * The application opens a browser to send the user to the OAuth server
+     * The user sees the authorization prompt and approves the app’s request
+     * The user is redirected back to the application with an access token in the URL fragment
 
 
 ## Client credentials flow
@@ -146,5 +151,6 @@ https://www.oauth.com/oauth2-servers/access-tokens/
 * https://developer.okta.com/blog/2018/04/10/oauth-authorization-code-grant-type
 * https://tools.ietf.org/html/rfc7636
 * https://auth0.com/docs/flows/concepts/implicit
+* https://developer.okta.com/blog/2018/05/24/what-is-the-oauth2-implicit-grant-type
 
 
