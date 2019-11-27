@@ -30,7 +30,7 @@
 * [Same Origin Policy](https://github.com/TairinySimeonato/WebAuditing/wiki/Same-Origin-Policy)
 * [Access Control](https://github.com/TairinySimeonato/WebAuditing/wiki/Access-Control)
 
-### OAuth Protocol
+### OAuth Framework
 * [OAuth](https://github.com/TairinySimeonato/WebAuditing/wiki/OAuth)
 * [OAuth Security](https://github.com/TairinySimeonato/WebAuditing/wiki/OAuth-Security)
 
