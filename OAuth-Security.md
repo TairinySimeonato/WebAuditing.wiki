@@ -8,6 +8,9 @@
 * connection should be over https and end to end TLS
 * 307 redirect 
 * Session fixation: A web application authenticates a user without first invalidating the existing session, thereby continuing to use the session already associated with the user. An attacker is able to force a known session identifier on a user so that, once the user authenticates, the attacker has access to the authenticated session.
+* watch out for ssrf (https://hackerone.com/reports/398799)
+
+
 # Reports 
 * https://hackerone.com/reports/405100
 * https://bit.ly/2rcz2wj
