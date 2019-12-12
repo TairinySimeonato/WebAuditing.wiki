@@ -1,3 +1,10 @@
+# OAuth Storage
+
+* The encryption key that is used to encrypt OAuth tokens, before they are stored in the database, must be stored and backed by a physical HSM module. 
+* Some recommendations arE:  AWS KMS/Secrets Manager or GCP Cloud HSM. 
+* Also, physical HSM (Yubikey has an HSM thats cost effective) also works
+
+
 # Protect Redirect-Based Flow
 
 * clients should avoid forwarding the user's browser to a page obtained from a URL parameter
