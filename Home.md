@@ -11,6 +11,7 @@
 * [Brute Force](https://github.com/TairinySimeonato/WebAuditing/wiki/Brute-Force)
 * Path transversal (?)
 * [LFI/RFI](https://github.com/TairinySimeonato/WebAuditing/wiki/File-Inclusion)
+* [Type Juggling](https://github.com/TairinySimeonato/WebAuditing/wiki/Type-Juggling) 
 * XXE
 * XPath Injection 
 * [Authentication and Session Management](https://github.com/TairinySimeonato/WebAuditing/wiki/Authentication-and-Session-Management)
