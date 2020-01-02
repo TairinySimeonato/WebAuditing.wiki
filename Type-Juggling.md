@@ -8,7 +8,7 @@
 * PHP attempts to extract the integer from the string, so the comparison will be True.
 * If we compare a string to without a integer and a integer type, the string is converted to 0.
 
-````
+```
 (“cats” == 0) -> True
 ```
 * "Zero-like" - an expression that PHP will loosely compare to int(0)
