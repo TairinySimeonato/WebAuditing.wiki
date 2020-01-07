@@ -80,6 +80,8 @@ if ((select user) = 'sa' OR (select user) = 'dbo') select 1 else select 1/0 (S)
 ps: This will divide by zero  if logged user is not "sa" or "dbo".
 
 _________________________________________________________________________
+# Stacked Queries
+
 
 # DVWA examples
 
