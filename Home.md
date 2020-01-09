@@ -43,7 +43,6 @@
 
 
 ### Tools
-* TODO - explain briefly what each tool does
 * Burp
 * Dir buster / dirb /dirsearch
 * nikto
