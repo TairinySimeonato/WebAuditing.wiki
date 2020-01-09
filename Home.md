@@ -67,6 +67,8 @@
 
 https://www.owasp.org/images/7/72/OWASP_Top_10-2017_%28en%29.pdf.pdf
 
+* Wordpress vulns: https://www.ripstech.com/php-security-calendar-2018/
+
 ### Resources
 * https://www.owasp.org/index.php/OWASP_Vulnerable_Web_Applications_Directory_Project
 * https://microcorruption.com/ 
