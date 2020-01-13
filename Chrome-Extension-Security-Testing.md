@@ -11,6 +11,8 @@ See source code at:
 * Interesting files
     * .exe, .elf --> if present, they should be reverse because they have high chances to be flawed.
 
+* Keep in mind: Permissions!
+
 ### References
 
 * https://courses.csail.mit.edu/6.857/2016/files/24.pdf
