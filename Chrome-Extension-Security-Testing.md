@@ -1,13 +1,17 @@
-- See source code at:
+See source code at:
 
-* Windows
-    * file:///C:/Users/<username>/AppData/Local/Google/Chrome/User/Data/Default/Extensions/<extension_id>
+* Windows:
 
-* Linux
-    * ~/.config/google-chrome/Default/Extensions/
+``file:///C:/Users/<username>/AppData/Local/Google/Chrome/User/Data/Default/Extensions/<extension_id>``
 
-- Interesting files
+* Linux:
+
+``* ~/.config/google-chrome/Default/Extensions/``
+
+* Interesting files
     * .exe, .elf --> if present, they should be reverse because they have high chances to be flawed.
 
-### Refenrences
+### References
 
+* https://courses.csail.mit.edu/6.857/2016/files/24.pdf
+* https://stackoverflow.com/questions/14543896/where-does-chrome-store-extensions
