@@ -90,6 +90,10 @@ application/xhtml+xml
 	* $_FILES
 
 
+# Reports
+* https://hackerone.com/reports/304098 : uses "," to bypass the file extension
+```any, text/html``` -> ```text/html```
+
 # Resources
 
 * https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/MIME_types/Complete_list_of_MIME_types
