@@ -28,7 +28,7 @@
 ### Security Policies
 * [CORS Violation](https://github.com/TairinySimeonato/WebAuditing/wiki/CORS-Violation)
 * [Content Security Policy (CSP)](https://github.com/TairinySimeonato/WebAuditing/wiki/Content-Security-Policy)
-* [Same Origin Policy](https://github.com/TairinySimeonato/WebAuditing/wiki/Same-Origin-Policy)
+* [Same Origin Policy (SOP)](https://github.com/TairinySimeonato/WebAuditing/wiki/Same-Origin-Policy)
 * [Access Control](https://github.com/TairinySimeonato/WebAuditing/wiki/Access-Control)
 
 ### OAuth Framework
