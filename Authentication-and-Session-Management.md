@@ -35,6 +35,8 @@ ___________________________________________
 * Session can identify the user on any subsequent requests and can apply appropriate security access controls, authorized access to the user private data, etc
 * Session can be implemented before and after a user is authenticated
 * After a authenticated session is established, the session ID (or token) is temporarily equivalent to the strongest authentication method used by the application ( such as credentials, fingerprint, etc)
+* 
+If you get the same session ID many times when logging in: there is a problem! If you log in from a clean browser, you should never get the same cookies twice.
 
 
 
