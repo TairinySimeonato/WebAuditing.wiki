@@ -24,6 +24,7 @@
 * [Directory listing](https://github.com/TairinySimeonato/WebAuditing/wiki/Directory-Listing)
 * Using vulnerable components
 * [Deserialization](https://github.com/TairinySimeonato/WebAuditing/wiki/Deserialization)
+* [DNS Rebinding](https://github.com/TairinySimeonato/WebAuditing/wiki/DNS-Rebinding)
 
 ### Security Policies
 * [CORS Violation](https://github.com/TairinySimeonato/WebAuditing/wiki/CORS-Violation)
